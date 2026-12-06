@@ -13,3 +13,6 @@ secret.md
 *secret*.txt
 *.pem
 *.key
+
+# ipk のビルド生成物 (配布は feed/ と gh-pages)
+ipk-build/packages/*/*.ipk

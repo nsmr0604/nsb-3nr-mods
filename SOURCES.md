@@ -15,6 +15,7 @@
 | `openssh-modern` 10.2p1-2 | OpenSSH 10.2p1 portable (openbsd.org) + OpenSSL 3.5.4 | ISC/BSD | なし | `musl/build-openssh.sh` |
 | `musl-tools` 1.0-4 | busybox 1.36.1 (GPLv2) / bash 5.2 (GPLv3) / curl 8.11.1 (curl) | 同左 | なし（bash はビルド時の `ar d strtoimax.o` のみ） | `musl/build-opt.sh` |
 | `tailscale` 1.106.4-1 | Tailscale 1.106.4 公式 static (arm) | BSD-3-Clause | なし（`strip` のみ） | `tailscale/pack.sh` |
+| `nasmiruagentD` 1.0-2 | 本リポジトリのスタブ（NASみる無効化） | MIT | ― | `nasmiru/pack.sh` |
 | `musl-runtime` 1.2.5-1 | musl 1.2.5（クロスツールチェーン付属の `libc.so`） | MIT | なし | ツールチェーン由来 |
 | `idle3-tools` 0.9.1-1 | idle3-tools 0.9.1 (sourceforge) | GPLv3 | なし（`LDFLAGS=-static` のみ） | `idle3/build-idle3.sh` |
 | `openssl-uclibc-bp` 1.0.2u-2 | OpenSSL 1.0.2u + Debian LTS のバックポート 23 本 | OpenSSL/SSLeay | パッチ適用（Debian） | `ssl/` |
