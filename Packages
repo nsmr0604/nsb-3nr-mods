@@ -26,6 +26,34 @@ MD5sum: fee5781de8dd2e4b11346156773e0ee4
 SHA256sum: eafd49732ca83b44063e9ef2503216998b6c27a6828923859d8507f3afdbbe02
 Description: idle3ctl (idle3-tools 0.9.1, musl static): read/disable WD IntelliPark idle3 timer. Read-only use recommended.
 
+Package: musl-nginx
+Version: 1.28.0-1
+Depends: musl-openssl
+Section: net
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 1256
+Filename: bin/musl-nginx_1.28.0-1_arm_cortex-a9_neon.ipk
+Size: 574888
+MD5sum: 3567089350757d94477be101534b57c9
+SHA256sum: 488324d7691a52caeed2a9a80029e62106c81e1a6cd2b459e193f38dc00c22de
+Description: nginx 1.28.0 for /opt (dynamic OpenSSL 3.5 shared; config is shared with /etc/nginx)
+
+Package: musl-openssl
+Version: 3.5.10-1
+Depends: musl-runtime
+Section: libs
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 5324
+Filename: bin/musl-openssl_3.5.10-1_arm_cortex-a9_neon.ipk
+Size: 2490092
+MD5sum: a77fde49b8f61274824ed6905a7a2e9a
+SHA256sum: 1651d8bc27304af78e9c5e4438793ecfef3e41ec26b8f6d78193656759dadced
+Description: OpenSSL 3.5.10 (LTS) shared libs for musl (/usr/local/lib) + /opt/bin/openssl
+
 Package: musl-runtime
 Version: 1.2.5-1
 Depends: 
