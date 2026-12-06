@@ -2,18 +2,20 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>nsb-3nr-mods opkg feed</title>
 <style>
-body { font-family: sans-serif; max-width: 860px; margin: 2em auto; padding: 0 1em; line-height: 1.6; }
+body { font-family: system-ui, sans-serif; max-width: 900px; margin: 2em auto; padding: 0 1em; line-height: 1.6; }
 pre { background: #f4f4f4; padding: 1em; overflow-x: auto; }
 code { background: #f4f4f4; padding: 0 .3em; }
 table { border-collapse: collapse; width: 100%; }
 th, td { border: 1px solid #ccc; padding: .4em .6em; text-align: left; }
+.note { background: #fff8e1; border-left: 4px solid #f0ad4e; padding: .8em 1em; }
 </style>
 </head>
 <body>
 <h1>nsb-3nr-mods — opkg feed</h1>
-<p>Elecom NSB-3NR (OpenWrt/uClibc ARMv7) 用の自作 ipk 配布ページです。
+<p>Elecom NSB-3NR (OpenWrt/uClibc ARMv7 / Cortina CS752x) 用の独自 ipk 配布ページです。
 ソースとドキュメントは <a href="https://github.com/nsmr0604/nsb-3nr-mods">GitHub リポジトリ</a> を参照してください。</p>
 
 <h2>NAS での設定</h2>
@@ -22,18 +24,32 @@ th, td { border: 1px solid #ccc; padding: .4em .6em; text-align: left; }
 src/gz nsb3nr https://nsmr0604.github.io/nsb-3nr-mods/
 
 opkg update
-opkg list | grep openssl-uclibc-bp
-opkg install openssl-uclibc-bp
+opkg list | grep -E 'nginx|musl|openssh|idle3'
 </pre>
 
-<h2>公開中のパッケージ</h2>
+<h2>公開パッケージ</h2>
 <table>
-<tr><th>Package</th><th>Version</th><th>Arch</th><th>説明</th></tr>
-<tr><td>hello-nas</td><td>1.0-1</td><td>arm_cortex-a9_neon</td><td>動作確認用 (musl static)</td></tr>
-<tr><td>openssl-uclibc-bp</td><td>1.0.2u-2</td><td>g2</td><td>OpenSSL 1.0.2u + Debian LTS セキュリティバックポート</td></tr>
+<tr><th>Package</th><th>Version</th><th>Arch</th><th>内容</th></tr>
+<tr><td>nginx</td><td>1.28.0-1</td><td>arm_cortex-a9_neon</td><td>nginx 1.28.0 (SSL + HTTP/2, OpenSSL 3.5.4 静的)。既存 0.7.67 を upgrade</td></tr>
+<tr><td>openssh-modern</td><td>10.2p1-2</td><td>arm_cortex-a9_neon</td><td>OpenSSH 10.2p1 (musl 静的)。2222 で併存起動</td></tr>
+<tr><td>musl-tools</td><td>1.0-4</td><td>arm_cortex-a9_neon</td><td>busybox 1.36.1 / bash 5.2 / curl 8.11.1 を /opt/bin に</td></tr>
+<tr><td>musl-runtime</td><td>1.2.5-1</td><td>arm_cortex-a9_neon</td><td>musl ローダ + libc（/lib、uClibc とは別 soname）</td></tr>
+<tr><td>idle3-tools</td><td>0.9.1-1</td><td>arm_cortex-a9_neon</td><td>idle3ctl（読み取り専用の利用を推奨）</td></tr>
+<tr><td>openssl-uclibc-bp</td><td>1.0.2u-2</td><td>g2</td><td>OpenSSL 1.0.2u + Debian LTS バックポート（soname 互換）</td></tr>
+<tr><td>hello-nas</td><td>1.0-1</td><td>arm_cortex-a9_neon</td><td>ipk ビルド確認用サンプル</td></tr>
 </table>
 
 <p>インデックス: <a href="Packages">Packages</a> / <a href="Packages.gz">Packages.gz</a></p>
-<p><strong>注意</strong>: openssl-uclibc-bp はシステムの libssl を置き換えます。導入前にバックアップしてください。</p>
+
+<div class="note">
+<strong>注意</strong>
+<ul>
+<li><code>openssl-uclibc-bp</code> はシステムの <code>libssl.so.1.0.0</code> を置き換えます。事前にバックアップしてください。</li>
+<li><code>openssh-modern</code> は <code>/etc/init.d/sshd</code> を併存版（legacy:22 / modern:2222）に差し替えます。旧バイナリは残ります。</li>
+<li>バイナリは上流ソースを無改変でビルドしています。版・ハッシュ・ビルド手順は
+    <a href="https://github.com/nsmr0604/nsb-3nr-mods/blob/main/SOURCES.md">SOURCES.md</a>、
+    ライセンスは <code>LICENSES/</code> を参照してください。</li>
+</ul>
+</div>
 </body>
 </html>

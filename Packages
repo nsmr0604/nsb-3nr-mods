@@ -12,6 +12,76 @@ MD5sum: ff45a8d32d3a78e646a3408060261229
 SHA256sum: 02ea4a80db232c0489cc765c2c1d25129bcb91faf6999c3b34b274db7351fe90
 Description: 動作確認用の最小パッケージ (musl static / Cortex-A9)
 
+Package: idle3-tools
+Version: 0.9.1-1
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 52
+Filename: bin/idle3-tools_0.9.1-1_arm_cortex-a9_neon.ipk
+Size: 21422
+MD5sum: fee5781de8dd2e4b11346156773e0ee4
+SHA256sum: eafd49732ca83b44063e9ef2503216998b6c27a6828923859d8507f3afdbbe02
+Description: idle3ctl (idle3-tools 0.9.1, musl static): read/disable WD IntelliPark idle3 timer. Read-only use recommended.
+
+Package: musl-runtime
+Version: 1.2.5-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 1568
+Filename: bin/musl-runtime_1.2.5-1_arm_cortex-a9_neon.ipk
+Size: 887174
+MD5sum: 63c4e35159cbd31bf25fcbe1115ae83b
+SHA256sum: 44ce5fba6ec22c092ac728dbd2121f711a7a02d20d11e5dad69827e76c0c2f06
+Description: musl libc runtime (ld-musl-armhf.so.1 + libc.so) for dynamically linked musl binaries
+
+Package: musl-tools
+Version: 1.0-4
+Depends: musl-runtime
+Section: utils
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 8036
+Filename: bin/musl-tools_1.0-4_arm_cortex-a9_neon.ipk
+Size: 3923936
+MD5sum: 86b35a21fa6084b13182adea992951ee
+SHA256sum: efde7e229672f09ea6e0d1c59c271b0b77c8041fee1aff4f148909fc038627f3
+Description: musl builds of busybox 1.36.1, bash 5.2 and curl 8.11.1 (OpenSSL 3.5.4) installed under /opt
+
+Package: nginx
+Version: 1.28.0-1
+Depends: 
+Section: net
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 10412
+Filename: bin/nginx_1.28.0-1_arm_cortex-a9_neon.ipk
+Size: 4727538
+MD5sum: d4c0dc77775f96f68ce49b2fe900a82e
+SHA256sum: 0cf3b18e14b336ad30c894968adfeea01fa91739f7285b65edf1ca845ef4bd94
+Description: nginx 1.28.0 static musl build with http_ssl and http_v2, OpenSSL 3.5.4, PCRE2 10.45, zlib 1.3.1
+
+Package: openssh-modern
+Version: 10.2p1-2
+Depends: 
+Section: net
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 14924
+Filename: bin/openssh-modern_10.2p1-2_arm_cortex-a9_neon.ipk
+Size: 7228584
+MD5sum: e445ec139d43018efeac50ea76ee1d02
+SHA256sum: b0fac5769565e02a93c71a7d45712b2e97544a2e6847ce5cb3cb03530a00bf06
+Description: OpenSSH 10.2p1 (musl static + OpenSSL 3.5.4) on 2222; builtin sshd keeps 22 (dual mode)
+
 Package: openssl-uclibc-bp
 Version: 1.0.2u-2
 Depends: libc, libgcc
