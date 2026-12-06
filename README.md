@@ -12,12 +12,14 @@ Elecom **NSB-3NR** (Cortina CS752x / ARMv7 Cortex-A9 / OpenWrt 系 / uClibc 0.9.
 | パス | 内容 |
 |---|---|
 | `nginx-1.28/` | **nginx 1.28.0 + OpenSSL 3.5.4 の静的ビルドと ipk 化**（TLS + HTTP/2） |
+| `musl-nginx/` | **nginx 1.28.0 の /opt 版**。`musl-openssl` に動的リンクし、`/opt/sbin/nginx` に配置 |
+| `musl-openssl/` | **OpenSSL 3.5.10 LTS の共有ライブラリ**。`/usr/local/lib` に置き `/opt/bin/openssl` を提供 |
 | `musl/` | **musl 静的スタック**（OpenSSH 10.2p1 / busybox 1.36.1 / bash 5.2 / curl 8.11.1）のビルドと ipk 化 |
 | `idle3/` | idle3-tools (idle3ctl) の静的ビルドと ipk 化（読み取り専用の利用を推奨） |
 | `ssl/` | OpenSSL 1.0.2u + Debian LTS バックポートのビルド、監査スクリプト、stunnel/lighttpd 設定、ipk |
 | `nginx/` | nginx / lighttpd の実機設定と proxy 設定例 |
 | `quickjs/` | QuickJS の musl ARM 静的ビルド手順と CGI サンプル |
-| `ipk-build/` | opkg (.ipk) を組む共通ツール (`mkpkg.sh` 等) |
+| `ipk-build/` | opkg (.ipk) を組む共通ツール (`mkpkg.sh`) と、導入済みパッケージから復元する `salvage-ipk.sh` |
 | `docs/` | 実測ナレッジ (nas.md, ssl-audit.md, network-topology.md 等) |
 | `tools/make-index.py` | opkg フィードの `Packages` インデックス生成 |
 | `feed/` | GitHub Pages で配信する `Packages` / `Packages.gz` と `.ipk` 本体 |
@@ -29,6 +31,8 @@ Elecom **NSB-3NR** (Cortina CS752x / ARMv7 Cortex-A9 / OpenWrt 系 / uClibc 0.9.
 | パッケージ | 版 | 内容 |
 |---|---|---|
 | `nginx` | 1.28.0-1 | nginx 1.28.0（SSL + HTTP/2、OpenSSL 3.5.4 静的）。既存 0.7.67 を upgrade |
+| `musl-nginx` | 1.28.0-1 | nginx 1.28.0 の `/opt` 版。`musl-openssl` に動的リンク（`/opt/sbin/nginx`） |
+| `musl-openssl` | 3.5.10-1 | OpenSSL 3.5.10 LTS の共有ライブラリ（`/usr/local/lib`）+ `/opt/bin/openssl` |
 | `openssh-modern` | 10.2p1-2 | OpenSSH 10.2p1（musl 静的）。**2222 で起動**、ビルトインは 22 のまま |
 | `musl-tools` | 1.0-4 | busybox 1.36.1 / bash 5.2 / curl 8.11.1 を `/opt/bin` に |
 | `musl-runtime` | 1.2.5-1 | musl のローダ + libc（`/lib`、uClibc とは別 soname） |
@@ -70,14 +74,18 @@ opkg install openssh-modern   # sshd 10.2p1 を 2222 で併存
 ## ドキュメント規約
 
 - **文字コードは UTF-8**、ただし**使用する文字は Shift_JIS に収まるものだけ**にする
-  （Windows の各ツール／古いエディタ／埋め込み機器の表示で化けないため）
-- 禁止例: `—`(U+2014) `✅` `❌` `⚠` `↔` `↗` `✔` `✓` `・`(U+00B7) `～`(U+FF5E) `①` などの絵文字・記号・異体字
-- 代替: `―`(U+2015) `○` `×` `⇔` `→` `・`(U+30FB) `〜`(U+301C) `(1)` など
-- 検査と一括置換:
+  （Windows の各ツール / 古いエディタ / 組み込み機器の表示で化けないため）
+- 禁止: 絵文字、U+2460〜 の丸数字、U+2014（EM DASH）、U+FF5E（全角チルダ）、
+  U+00B7（中黒）、U+2714 などのチェック記号、簡体字、ハングル
+- 代替: U+2015（水平線）、U+301C（波ダッシュ）、U+30FB（中黒）、`(1)`、`○`、`×`、`※`
+- 詳細な対応表は `docs/` ではなく `ipk-build/README.md` と
+  グローバル knowledge の `doc-style.md` を参照
+- 検査と一括修正:
 
 ```sh
-python3 tools/check-charset.py .        # 非対応文字の一覧
-python3 tools/fix-charset.py .          # 既知の置換表で修正
+python3 tools/charset.py check .        # 非対応文字の一覧 (0 件なら適合)
+python3 tools/charset.py fix .          # 既知の置換表で修正
+python3 tools/charset.py report .       # 文脈つきレポート
 ```
 
 

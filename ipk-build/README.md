@@ -52,3 +52,66 @@ wsl bash /mnt/v/NAS/setup/fetch-toolchain.sh
 - 実機 `/etc/opkg.conf` に `src/gz snapshots` の重複行があり、opkg 実行ごとに警告が出ます
   (動作には影響なし。直すなら 1 行削除)
 - 実機の opkg は古いため、`data.tar.xz` ではなく **gzip** で固めています
+
+## インストール済みパッケージの復元 (`salvage-ipk.sh`)
+
+配布元のフィードが失われた機種（本機の `g2` など）で、`/usr/lib/opkg/info` に残る
+control / list / conffiles / postinst から `.ipk` を再構築します。
+
+```sh
+scp salvage-ipk.sh root@nas:/tmp/
+ssh root@nas 'sh /tmp/salvage-ipk.sh -a -o /volNAS/Disk1/salvage -i'
+```
+
+| オプション | 内容 |
+|---|---|
+| `-o DIR` | 出力先（既定 `./salvage`） |
+| `-w DIR` | 作業ディレクトリ（既定 `/tmp/salvage-work`） |
+| `-a` | インストール済みの全パッケージ |
+| `-f` | 既存 `.ipk` も作り直す（既定はスキップ） |
+| `-s` | `.list` が空のパッケージをスキップ |
+| `-n` | ドライラン（何が作られるか表示） |
+| `-i` | 復元 + `Packages` / `Packages.gz` を生成 |
+| `-I` | `Packages` の生成だけ |
+| `-q` | 進捗表示を抑制 |
+| `-k` | 失敗時に作業ディレクトリを残す |
+
+設計上の要点:
+
+- 出力先に `.salvage.lock` を作り、**二重起動を拒否**（同じ作業ディレクトリを壊し合わない）
+- レポートは **package 単位で集約**（再実行しても重複行が残らない）
+- 中断時は `trap` で作業ディレクトリとロックを掃除
+- `.list` の相対パスや `..` を含む行は**拒否**して `MISSING` に計上
+- `gzip -n` でタイムスタンプを埋め込まない
+
+### 2018 年版スクリプトからの修正点
+
+| 問題 | 修正 |
+|---|---|
+| `cd $OLDPD`（`$OLDPWD` の誤記）で出力先が HOME になる | `ar` をサブシェルで実行し cwd を変更しない |
+| `cp` がシンボリックリンクを実体化（`/etc/resolv.conf` など） | `cp -a` でリンク・モード・所有者・mtime を保持 |
+| control に opkg 追記の `Status:` 行が混入 | 生成時に除去 |
+| `.list` が空のパッケージが空 ipk になる | 検出して報告（`-s` で除外可） |
+| 消えたファイルが黙って欠落 | `MISSING` として件数報告 |
+| 出力名が `name.pkg` で opkg の命名規則外 | `<name>_<version>_<arch>.ipk` |
+| 生成物の検証が無い | ar メンバー / control / data 件数を自動検証 |
+| レポートが無い | `salvage-report.tsv` に結果を出力 |
+
+### 制約
+
+- conffiles は**現在の内容**で固める（利用者が編集した設定も入る）
+- ハードリンクは通常ファイルとして復元
+- パッケージ導入後に削除されたファイルは復元不可（`MISSING`）
+- 復元物は「インストール済み状態のスナップショット」であり、上流の原本と同一ではない
+
+### 実測 (2026-12-07 / 本機)
+
+| 項目 | 結果 |
+|---|---|
+| 対象 | インストール済み 473 パッケージ |
+| 結果 | 成功 473 / 失敗 0（`salvage-report.tsv` で個別確認） |
+| シンボリックリンク | `alsa-lib` の `libasound.so.2 -> libasound.so.2.0.0`、`base-files` の `/etc/resolv.conf -> /tmp/resolv.conf` を保持 |
+| 実行ビット | `base-files` の `/bin/*.sh` が 0755 のまま |
+| opkg の解釈 | `opkg install --noaction` でサンプルが "Installing ... to root..." まで到達 |
+| 空 list | `hostapd` などは control のみの ipk として生成 |
+| 既知の欠落 | `base-files` の `/init` `/rom/note`、旧 `bash` の `/bin/bash`（元から存在しない） |
