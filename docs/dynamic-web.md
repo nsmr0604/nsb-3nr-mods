@@ -1,6 +1,6 @@
 ---
 type: Guide
-title: NSB-3NR を Web サーバーとして使う — 動的サイト公開の手段
+title: NSB-3NR を Web サーバーとして使う ― 動的サイト公開の手段
 description: nginx 0.7.67 + fcgiwrap の実測構成、CGI/FastCGI/リバースプロキシ/PHP の比較と、公開 URL・権限・セキュリティ上の注意
 generated: { by: agent, at: 2026-11-19T14:20:00Z }
 status: draft
@@ -60,7 +60,7 @@ method=GET  uri=/__dyn_test.cgi  server=nginx/0.7.67
 | 2 | **Perl FastCGI (`CGI::Fast`)** | 常駐アプリ + 専用 socket + nginx location 追加 | 中〜高 | 中程度のトラフィック向け |
 | 3 | **Python WSGI / CGI + nginx proxy** | 別ポートでアプリを起動し `proxy_pass` | 中 | 既存 Django (:8001) と分離すれば安全 |
 | 4 | **静的 HTML + CGI で JSON 生成 + JS fetch** | 1 と同じ | 高(キャッシュ可) | 参照系ダッシュボードに最適。`data.json`(781KB) の活用例 |
-| 5 | **PHP** | php-cgi の導入が必要 | — | **非推奨**。下記注意参照 |
+| 5 | **PHP** | php-cgi の導入が必要 | ― | **非推奨**。下記注意参照 |
 | 6 | 外部バックエンド (Cloudflare Workers / VPS) | nginx `proxy_pass` で中継 | 高 | NAS に処理を載せたくない場合 |
 
 # 推奨の実装パターン
@@ -126,7 +126,7 @@ Django 開発サーバをそのまま公開せず、アプリ側でバインド�
 - **CGI としても公開成功**:
   - `/volNAS/Disk1/share/public_html/.qjs/` に qjs と JS を配置
   - ラッパー `jshello.cgi` (`#!/bin/sh` + `exec .../qjs .../hello.js`) を chmod +x
-  - `http://nullpower.ddns.net/jshello.cgi` → **HTTP 200**、動的時刻・HTML を出力 ✅
+  - `http://nullpower.ddns.net/jshello.cgi` → **HTTP 200**、動的時刻・HTML を出力 ○
 - **注意**: fcgiwrap 経由では `std.getenv('REQUEST_URI')` 等が `undefined` になった
   (shell CGI からは env が見えているので QuickJS 側の問題)。実用では
   ラッパーから `exec qjs script.js "$REQUEST_URI" "$REQUEST_METHOD"` と
@@ -179,7 +179,7 @@ Django 開発サーバをそのまま公開せず、アプリ側でバインド�
   LAN 内通信は通る(実測で NAS からルータ SSH 到達済み)
 - Node アプリは **LAN 側アドレス `192.168.2.254` にバインド**し、WAN 側へは出さないこと
 - 注意: ルータは RAM 489MB のうち既に 70MB 程度を使用。Node + npm を常駐させると
-  余裕がさらに減るため、軽量な API 处理に留めるのが安全。重い処理は外部 VPS / Workers へ
+  余裕がさらに減るため、軽量な API 処理に留めるのが安全。重い処理は外部 VPS / Workers へ
 
 # Cloudflare Workers への `proxy_pass` 検討 (2026-11-20)
 
@@ -203,7 +203,7 @@ Django 開発サーバをそのまま公開せず、アプリ側でバインド�
 `proxy_pass https://<worker>.<account>.workers.dev/` は **そのままでは使えない**
 (HTTPS も SNI も不可)。対策:
 
-1. **ルータ上の Node.js を TLS 対応リバースプロキシにする**(推奨) —
+1. **ルータ上の Node.js を TLS 対応リバースプロキシにする**(推奨) ―
    Node の https モジュールは SNI を自動処理。`NAS nginx --HTTP--> router Node --HTTPS(SNI)--> Worker`
 2. nginx を SSL/SNI 対応で静的ビルドし直す(工数中)
 3. ユーザーを直接 Worker のカスタムドメインへ飛ばし、Worker 側から Cloudflare Tunnel で

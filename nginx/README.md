@@ -2,11 +2,11 @@
 
 `*.conf` は実機から取得した設定のコピーです。
 
-- `nginx.conf` — nginx 0.7.67 本体 (`/etc/nginx/nginx.conf`)
-- `nullpower.conf` — `server_name x00.f5.si ...` の公開サイト (`:80`)
-- `Disk1-html.conf` — default server (`:80`)、`root /volNAS/Disk1/.html`
-- `ms-cgi.conf` — `/www-ms` メディアサーバ (`:9090`)
-- `lighttpd.conf` / `nullpower-inc.conf` — lighttpd 本体と HTTPS (`:443`) の設定
+- `nginx.conf` ― nginx 0.7.67 本体 (`/etc/nginx/nginx.conf`)
+- `nullpower.conf` ― `server_name x00.f5.si ...` の公開サイト (`:80`)
+- `Disk1-html.conf` ― default server (`:80`)、`root /volNAS/Disk1/.html`
+- `ms-cgi.conf` ― `/www-ms` メディアサーバ (`:9090`)
+- `lighttpd.conf` / `nullpower-inc.conf` ― lighttpd 本体と HTTPS (`:443`) の設定
 
 ## NAS Web UI を 80 番に戻さず公開する
 

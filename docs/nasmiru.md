@@ -1,6 +1,6 @@
 ---
 type: Reference
-title: NASみる (nasumiru) エージェント解析 — NSB-3NR の遠隔監視機構
+title: NASみる (nasumiru) エージェント解析 ― NSB-3NR の遠隔監視機構
 description: 実機に搭載された NASみる (クラウド遠隔管理) の構成・ファイル・API・テレメトリ/イベント・セキュリティ上の所見と現在の稼働状態
 generated: { by: agent, at: 2026-11-19T08:10:00Z }
 status: stable
@@ -130,7 +130,7 @@ stale_after: 2027-02-17T00:00:00Z
   **公式・非公式を問わず移植は事実上不可能** (OS/ABI/アーキテクチャが異なる QTS QPKG、
   クラウド側もサポート対象外で登録できない)
 - 現実的な選択肢:
-  1. **完全一致を諦めて代替監視を自作** — 本セッションの `ipk-build.md` の環境で
+  1. **完全一致を諦めて代替監視を自作** ― 本セッションの `ipk-build.md` の環境で
      同等のステータス/イベント収集エージェントを作り、自前のサーバへ送る (推奨)
   2. アドミリンク対応機 (NSB-5A/7A) へ本体を交換
   3. 何もしない (旧エージェントは死亡したクラウド向けに何も送信していないため実害は少ない)
@@ -139,9 +139,9 @@ stale_after: 2027-02-17T00:00:00Z
 
 # 成果物 (V:\NAS\analysis\nasmiru)
 
-- `nasmiru/` — エージェント Python 一式 + JSON 設定 (機密値はマスキング)
-- `nasmiruagentD.py` / `nasmiruagentD` / `nasmiruagentD.control` — デーモン本体と opkg 情報
-- `www-ms/` — Web UI (Perl CGI + Template Toolkit、nginx :9090 / lighttpd :880,443)。
+- `nasmiru/` ― エージェント Python 一式 + JSON 設定 (機密値はマスキング)
+- `nasmiruagentD.py` / `nasmiruagentD` / `nasmiruagentD.control` ― デーモン本体と opkg 情報
+- `www-ms/` ― Web UI (Perl CGI + Template Toolkit、nginx :9090 / lighttpd :880,443)。
   NASみる本体とは別のメディアサーバアプリで、README には `grabber.pl` での
   メタデータ DB 構築手順が書かれている
-- `extract_secrets.ps1` — 資格情報を `secret.md` へ隔離しローカルコピーをマスキングしたスクリプト
+- `extract_secrets.ps1` ― 資格情報を `secret.md` へ隔離しローカルコピーをマスキングしたスクリプト

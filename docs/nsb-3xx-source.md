@@ -20,7 +20,7 @@ stale_after: 2027-02-17T00:00:00Z
 # 収録範囲 (実測)
 
 収録されているもの:
-- OpenWrt パッケージのソース約 130 個 — samba 3.5.6 / netatalk 3.0.1 / proftpd 1.3.3 /
+- OpenWrt パッケージのソース約 130 個 ― samba 3.5.6 / netatalk 3.0.1 / proftpd 1.3.3 /
   vsftpd 3.0.2 / minidlna / transmission 2.20 / mdadm 2.6.7.2 / LVM2 / xfsprogs 3.1.7 /
   ntfs-3g / smartmontools 5.40 / nut 2.7.2 / p910nd / perl 5.10 + CGI 群 / mini_httpd 1.19 /
   openvpn 2.1.3 / libreswan 3.9 / accel-ppp 1.7.3 / udev / fuse + exfat / rsync / lsyncd
@@ -28,7 +28,7 @@ stale_after: 2027-02-17T00:00:00Z
 - ビルド生成物の一部: `linux-3.4/.config` (76KB) と `linux-3.4/include/config/*` (kconfig ヘッダ)
 
 **欠落 (このソースだけではファームは作れない)**:
-- OpenWrt ビルドシステム本体 — `target/` `package/` `include/` `tools/` `scripts/`
+- OpenWrt ビルドシステム本体 ― `target/` `package/` `include/` `tools/` `scripts/`
   `rules.mk` `Config.in` が **すべて 0 件** (フラットに展開されたパッケージソースのみ)
 - ターゲットプロファイル / イメージ生成 (A/B パッケージ・署名) スクリプト
 - ベンダ固有アプリと Web UI のソース (`/nasmiru`, `/www-ms`, `/etc/config/csmi` 等)
@@ -38,10 +38,10 @@ stale_after: 2027-02-17T00:00:00Z
 
 | 項目 | 値 (ソース / 実機) |
 |---|---|
-| SoC | Cortina **CS752x** ("G2") — `CONFIG_CS752X`, `CONFIG_MACH_CORTINA_G2` |
+| SoC | Cortina **CS752x** ("G2") ― `CONFIG_CS752X`, `CONFIG_MACH_CORTINA_G2` |
 | CPU | ARMv7 **Cortex-A9 ×2** (CPU part `0xc09` rev 1 / NEON / VFPv3 / SMP PREEMPT) |
 | RAM | 1GB (`MemTotal: 890000 kB`) |
-| ボード | Cortina "goldengate" リファレンス — `CONFIG_ARCH_GOLDENGATE` |
+| ボード | Cortina "goldengate" リファレンス ― `CONFIG_ARCH_GOLDENGATE` |
 | カーネル | 3.4.86 (`Linux version 3.4.86 ... gcc 4.5.2 20101126 (Linaro)`, SMP PREEMPT) |
 | libc | uClibc 0.9.32 |
 | NIC | GMAC0/1/2 RGMII 1000 + GMAC1→外部スイッチ。HW アクセラレーション (IPsec / L2TP / PPTP / RTP proxy / NAT) |
@@ -76,7 +76,7 @@ stale_after: 2027-02-17T00:00:00Z
   署名検証。実機にも `/dump_sadb` (`dump_sadb`, `cfg_pe_fab.sh`, `r1.txt`, `r2.txt`) が存在し、
   SADB (secure area DB) 運用が生きている
 
-# 実機の NAND レイアウト (cmdline 実測 — 512MB)
+# 実機の NAND レイアウト (cmdline 実測 ― 512MB)
 
 ```
 mtdparts=cs752x_nand_flash:1024K@0x00100000(uboot-env0),1024K@0x00300000(uboot-env1),

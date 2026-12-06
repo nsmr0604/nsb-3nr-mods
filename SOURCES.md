@@ -1,4 +1,4 @@
-# ビルド元 (SOURCES) — GPL 対応
+# ビルド元 (SOURCES) ― GPL 対応
 
 本リポジトリが配布する `.ipk` は、以下の**上流ソースから再現可能にビルド**したものです。
 **ソースコードの改変は行っていません**（ビルド手順・設定・パッケージ定義のみ）。
@@ -12,7 +12,7 @@
 | `musl-runtime` 1.2.5-1 | musl 1.2.5（クロスツールチェーン付属の `libc.so`） | MIT | なし | ツールチェーン由来 |
 | `idle3-tools` 0.9.1-1 | idle3-tools 0.9.1 (sourceforge) | GPLv3 | なし（`LDFLAGS=-static` のみ） | `idle3/build-idle3.sh` |
 | `openssl-uclibc-bp` 1.0.2u-2 | OpenSSL 1.0.2u + Debian LTS のバックポート 23 本 | OpenSSL/SSLeay | パッチ適用（Debian） | `ssl/` |
-| `hello-nas` 1.0-1 | 本リポジトリのサンプル | MIT | — | `ipk-build/` |
+| `hello-nas` 1.0-1 | 本リポジトリのサンプル | MIT | ― | `ipk-build/` |
 
 ## 上流 tarball とハッシュ (SHA-256)
 

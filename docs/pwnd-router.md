@@ -40,7 +40,7 @@ stale_after: 2027-02-17T00:00:00Z
 | **2222/tcp** | **OPEN** | **SSH-2.0-dropbear** (OpenWrt 定番の代替 SSH ポート。利用者の習慣どおり) |
 | **7681/tcp** | **OPEN** | **ttyd/1.7.3 (libwebsockets/4.3.3) の Web ターミナル**。`server: ttyd/1.7.3 (libwebsockets/4.3.3-unknown)`、`GET /` = 200 / `<title>ttyd - Terminal</title>` (664KB HTML)。Basic 認証なしでページが返るため、到達できる者が Web からシェルを使える可能性 → 要注意 |
 | 1900/udp (SSDP) | 応答なし | UPnP 無効の可能性 |
-| 8080 / 9090 | closed | — |
+| 8080 / 9090 | closed | ― |
 
 **ポートスキャン (2026-11-19)**: `1-10000` を並列 TCP スキャン + 代表的な高位ポート
 (8000/8080/8443/8888/9000/9090/10000/22222 など) を probe → 開いているのは
@@ -87,7 +87,7 @@ TP-Link (PPPoE, 192.168.0.0/24) ── NAS eth0 192.168.0.222
 - `lan`: `br-lan`(lan1〜lan4)、`192.168.2.254/24`、`ip6assign 64` + `ip6hint 1`
   → ULA **`fdaf:8f93:d1f1:1::/64`** (観測値と一致)
 - `wan6`: device `wan` / proto `dhcpv6` / `reqaddress try` / `ip6ifaceid eui64` / `extendprefix 1`
-- `wan`: **proto `map` / `map-e`** — peeraddr `2001:380:a120::9`、ipaddr `153.151.80.0`、
+- `wan`: **proto `map` / `map-e`** ― peeraddr `2001:380:a120::9`、ipaddr `153.151.80.0`、
   ip4prefixlen 20、ip6prefix `2400:4052:3400::/38`、ealen 18 / psidlen 6 / offset 6、
   mtu 1460、tunlink `wan6`、DNS 1.1.1.1/8.8.8.8
 - `ipoe`: proto `dslite`、peeraddr `ksk01-aftr01-ngnintf.i.open.ad.jp`、**`auto 0` = 無効**
@@ -115,7 +115,7 @@ TP-Link (PPPoE, 192.168.0.0/24) ── NAS eth0 192.168.0.222
 - defaults: input REJECT / output ACCEPT / forward REJECT、synflood、flow offloading(hw)
 - `lan` ゾーン: input/output/forward すべて ACCEPT
 - `wan` ゾーン: input REJECT、masq 1、mtu_fix 1(`wan6`/`ipoe`/`wan`)、lan→wan forwarding 許可
-- `tailscale` ゾーン: ACCEPT / masq、lan↔tailscale 双方向 forwarding 許可
+- `tailscale` ゾーン: ACCEPT / masq、lan⇔tailscale 双方向 forwarding 許可
 - `192.168.0.0/24` 向けの許可ルール・ルートは無し
 - `dropbear`: **Port 2222 / Interface lan / PasswordAuth on**
 - `ttyd`: `interface @lan` / **`command /bin/login root`**

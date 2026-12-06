@@ -3,11 +3,11 @@
 NAS の Node.js は glibc 前提で動かせないため、軽量な QuickJS を
 musl ARM クロスで静的ビルドし、fcgiwrap 経由で CGI として動かします。
 
-- `build-qjs.sh` — quickjs-2024-01-13 を `arm-linux-musleabihf-gcc` でビルド
+- `build-qjs.sh` ― quickjs-2024-01-13 を `arm-linux-musleabihf-gcc` でビルド
   (`-latomic` は **LIBS** 側に指定するのがポイント)
-- `bin/qjs` — ビルド済み ARM 静的バイナリ (4.4MB、実機で動作確認済み)
-- `js-hello.js` / `jshello.cgi` — 公開 Web サーバで動くサンプル (`/jshello.cgi`)
-- `dyn_test.cgi` / `qjs-test.js` — Perl CGI との比較用
+- `bin/qjs` ― ビルド済み ARM 静的バイナリ (4.4MB、実機で動作確認済み)
+- `js-hello.js` / `jshello.cgi` ― 公開 Web サーバで動くサンプル (`/jshello.cgi`)
+- `dyn_test.cgi` / `qjs-test.js` ― Perl CGI との比較用
 
 ## 実機への配置例
 

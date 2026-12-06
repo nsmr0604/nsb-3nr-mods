@@ -20,7 +20,7 @@ stale_after: 2027-02-17T00:00:00Z
 | 項目 | 値 |
 |---|---|
 | ホスト | WSL2 Ubuntu 24.04.3 (`wsl -e bash`)、既定ユーザー root |
-| ツールチェーン | `~/opt/cross/arm-linux-musleabihf-cross` — **gcc 11.2.1 (musl)** |
+| ツールチェーン | `~/opt/cross/arm-linux-musleabihf-cross` ― **gcc 11.2.1 (musl)** |
 | 取得 | `https://musl.cc/arm-linux-musleabihf-cross.tgz` (102,391,022 bytes) |
 | セットアップ | `wsl bash /mnt/v/NAS/setup/fetch-toolchain.sh` (レジューム付き再試行) |
 | ターゲット flags | `-O2 -pipe -mcpu=cortex-a9 -mfpu=neon -mfloat-abi=hard -static -no-pie` |

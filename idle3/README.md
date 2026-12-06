@@ -1,4 +1,4 @@
-# idle3-tools (idle3ctl) — musl 静的ビルド
+# idle3-tools (idle3ctl) ― musl 静的ビルド
 
 WD の IntelliPark（idle3 タイマー）を読み書きする `idle3ctl` を、NSB-3NR 向けに
 musl で静的ビルドして ipk 化します。

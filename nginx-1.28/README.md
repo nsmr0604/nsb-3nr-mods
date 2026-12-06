@@ -1,4 +1,4 @@
-# nginx 1.28.0 (SSL + HTTP/2) — musl 静的ビルド
+# nginx 1.28.0 (SSL + HTTP/2) ― musl 静的ビルド
 
 標準の nginx 0.7.67 は `--with-http_ssl_module` を持たず、TLS を張れません。
 そこで **nginx 1.28.0 + OpenSSL 3.5.4 + PCRE2 10.45 + zlib 1.3.1 を完全静的**でビルドし、

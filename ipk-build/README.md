@@ -10,7 +10,7 @@ OpenWrt の `opkg` (実機 0.1.8) 用 `.ipk` に固める環境です。
 | クロスコンパイラ | `~/opt/cross/arm-linux-musleabihf-cross` (gcc 11.2.1 / musl / hard-float) |
 | ターゲット | Cortex-A9 ×2 / NEON / VFPv3 (`-mcpu=cortex-a9 -mfpu=neon -mfloat-abi=hard`) |
 | リンク | `-static -no-pie` (実機 uClibc 0.9.32 に依存しない) |
-| パッケージ化 | `mkpkg.sh` — `ar`(debian-binary + control.tar.gz + data.tar.gz) |
+| パッケージ化 | `mkpkg.sh` ― `ar`(debian-binary + control.tar.gz + data.tar.gz) |
 | 実機 Arch | `arm_cortex-a9_neon` (実機 opkg.conf の許容値。機種固有は `g2` も可) |
 
 初回セットアップ(WSL 内):
@@ -35,12 +35,12 @@ wsl bash /mnt/v/NAS/setup/fetch-toolchain.sh
 
 `ipk-build\packages\<name>\` を作り、以下を置きます。
 
-- `meta` (必須) — `PKG_NAME` / `PKG_VERSION` / `PKG_DESC` / 必要なら
+- `meta` (必須) ― `PKG_NAME` / `PKG_VERSION` / `PKG_DESC` / 必要なら
   `PKG_ARCH`(既定 `arm_cortex-a9_neon`) / `PKG_DEPENDS` / `PKG_SECTION`
-- `build.sh` (任意) — `$CC $CFLAGS` でコンパイルし `$PKG_ROOT` 配下へ配置。
+- `build.sh` (任意) ― `$CC $CFLAGS` でコンパイルし `$PKG_ROOT` 配下へ配置。
   `$LDFLAGS` は必ず付ける(静的リンク)
-- `files/` (任意) — `build.sh` が無い場合のファイル一式
-- `postinst` / `prerm` / `conffiles` (任意) — そのまま `control.tar.gz` に入る
+- `files/` (任意) ― `build.sh` が無い場合のファイル一式
+- `postinst` / `prerm` / `conffiles` (任意) ― そのまま `control.tar.gz` に入る
 
 例は `packages\hello-nas\` を参照。
 

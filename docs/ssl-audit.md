@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: NSB-3NR の SSL/TLS セキュリティ監査 (2026-11-20)
-description: 公开 HTTPS(:443 lighttpd) と NAS 管理 HTTPS(:8443 stunnel) のプロトコル・暗号・証明書・SSH ホスト鍵の実測監査と対策余地
+description: 公開 HTTPS(:443 lighttpd) と NAS 管理 HTTPS(:8443 stunnel) のプロトコル・暗号・証明書・SSH ホスト鍵の実測監査と対策余地
 generated: { by: agent, at: 2026-11-20T00:00:00Z }
 status: stable
 stale_after: 2027-02-17T00:00:00Z
@@ -13,12 +13,12 @@ stale_after: 2027-02-17T00:00:00Z
 
 | 項目 | :443 (公開 / lighttpd) | :8443 (NAS 管理 / stunnel) |
 |---|---|---|
-| TLS 1.0 / 1.1 | **拒否** ✅ | **拒否** ✅ |
-| TLS 1.2 | 使用可、Cipher `AES256-GCM-SHA384` ✅ | 使用可、`ECDHE-RSA-AES256-GCM-SHA384` (P-256 ECDHE、前方秘密) ✅ |
+| TLS 1.0 / 1.1 | **拒否** ○ | **拒否** ○ |
+| TLS 1.2 | 使用可、Cipher `AES256-GCM-SHA384` ○ | 使用可、`ECDHE-RSA-AES256-GCM-SHA384` (P-256 ECDHE、前方秘密) ○ |
 | TLS 1.3 | 拒否(実機 OpenSSL 1.0.2f が非対応) | 同左 |
-| RC4 / 3DES / MD5 / DES | cipher-list で明示除外 ✅ | stunnel `options = NO_SSLv2` + sslVersion=all |
-| 証明書 | **期限切れ(2022-04-02)** ❌ | **期限切れ(2019-03-20)** ❌ |
-| 署名アルゴリズム | sha384WithRSA / 2048bit ✅ | **sha1WithRSA / 1024bit** ❌❌ |
+| RC4 / 3DES / MD5 / DES | cipher-list で明示除外 ○ | stunnel `options = NO_SSLv2` + sslVersion=all |
+| 証明書 | **期限切れ(2022-04-02)** × | **期限切れ(2019-03-20)** × |
+| 署名アルゴリズム | sha384WithRSA / 2048bit ○ | **sha1WithRSA / 1024bit** ×× |
 | 発行者 | ZeroSSL RSA Domain Secure Site CA (実在 CA) | 自己署名(Elecom Inc) |
 | CN / SAN | `nullpower.f5.si` + www (SAN あり) | `http://www.elecom.co.jp/...` (意味不明、SAN なし) |
 
@@ -26,7 +26,7 @@ stale_after: 2027-02-17T00:00:00Z
 
 ## OpenSSL / 実装
 
-- 実機 OpenSSL **1.0.2f (2016)** — 古く、TLS 1.3 非対応、既知 CVE 多数
+- 実機 OpenSSL **1.0.2f (2016)** ― 古く、TLS 1.3 非対応、既知 CVE 多数
   (Heartbleed は 1.0.1 系なので本DLLには直接影響しないが、1.0.2 系にも多数の修正後 CVE)
 - lighttpd `nullpower-inc.conf` に硬めの cipher-list:
   `EECDH+AESGCM:EDH+AESGCM:AES128+EECDH:AES128+EDH:HIGH:!aNULL:!eNULL:!EXPORT:!DES:!MD5:!PSK:!RC4:!SSLv3`
@@ -70,12 +70,12 @@ Public-Key: 1024 bit / sha1WithRSA  ← 現在の基準で完全に脆弱
 
 # 推奨対策 (優先順)
 
-1. **:443 の証明書を更新** — ZeroSSL/ACME で `nullpower.f5.si` の証明書を再取得。
+1. **:443 の証明書を更新** ― ZeroSSL/ACME で `nullpower.f5.si` の証明書を再取得。
    lighttpd の `ssl.pemfile` / `ssl.ca-file` を差し替え、`ssl.use-sslv3 = "disable"` の
    コメントを外す
-2. **:8443 の stunnel 証明書を作り直す** — RSA 2048 + SHA256、CN を `homenas` 等に。
+2. **:8443 の stunnel 証明書を作り直す** ― RSA 2048 + SHA256、CN を `homenas` 等に。
    できれば stunnel を `sslVersion = TLSv1.2` 固定にする
-3. **SSH を modern 化** — 可能なら OpenSSH 9.x を静的ビルドして配置
+3. **SSH を modern 化** ― 可能なら OpenSSH 9.x を静的ビルドして配置
    (Ed25519 ホスト鍵 + rsa-sha2-256/512)。不可能なら DSA ホスト鍵を削除し、
    `HostKey /etc/ssh/ssh_host_rsa_key` に限定するだけでも改善
 4. 可能なら nginx を SSL/SNI 対応で再ビルドし、公開口を統一 (dynamic-web.md 参照)
@@ -110,7 +110,7 @@ Public-Key: 1024 bit / sha1WithRSA  ← 現在の基準で完全に脆弱
   - SONAME は既存と同じ `libssl.so.1.0.0` / `libcrypto.so.1.0.0`
   - NEEDED: `libc.so.0`, `libgcc_s.so.1`, `libdl.so.0` ( Nas に存在確認済み )
 - **ステージング検証**: `/tmp/ossl-bp` に配置し `LD_LIBRARY_PATH=/tmp/ossl-bp curl --version`
-  → `OpenSSL/1.0.2u` をロードして動作 ✅ (soname 互換を実証)
+  → `OpenSSL/1.0.2u` をロードして動作 ○ (soname 互換を実証)
 - 一時ステージングディレクトリは削除済み
 
 ## 成果物 (未インストール)

@@ -16,11 +16,11 @@ uClibc / Cortex-A9 向けにビルドした soname 互換 (`libssl.so.1.0.0`) �
 
 ビルド手順は `*.sh` を上から実行してください:
 
-1. `get-uclibc-toolchain.sh` — Gateworks OpenWrt 14.08 imx6 ツールチェーン
-2. `get-debian-backports.sh` — Debian `openssl1.0 1.0.2u-1~deb9u7` のパッチ
-3. `apply-backports.sh` — セキュリティパッチ適用 (23/23 成功)
-4. `build-backported.sh` — クロスビルド
-5. `stage-backported.sh` — ステージング用ファイルを `openssl-bp-out/` に出力
+1. `get-uclibc-toolchain.sh` ― Gateworks OpenWrt 14.08 imx6 ツールチェーン
+2. `get-debian-backports.sh` ― Debian `openssl1.0 1.0.2u-1~deb9u7` のパッチ
+3. `apply-backports.sh` ― セキュリティパッチ適用 (23/23 成功)
+4. `build-backported.sh` ― クロスビルド
+5. `stage-backported.sh` ― ステージング用ファイルを `openssl-bp-out/` に出力
 
 ## 注意
 

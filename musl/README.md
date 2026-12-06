@@ -6,9 +6,9 @@ uClibc のファームウェアには手を入れず、**musl でビルドした
 
 | パッケージ | 内容 | 依存 |
 |---|---|---|
-| `musl-runtime` | `/lib/ld-musl-armhf.so.1`, `/lib/libc.so`（uClibc の `libc.so.0` とは別 soname） | — |
+| `musl-runtime` | `/lib/ld-musl-armhf.so.1`, `/lib/libc.so`（uClibc の `libc.so.0` とは別 soname） | ― |
 | `musl-tools` | `/opt/bin/{busybox,bash,curl,where}` + `/etc/profile.d/musl-tools.sh` | musl-runtime |
-| `openssh-modern` | `/opt/openssh/{sbin/sshd, libexec/sshd-*, libexec/sftp-server, bin/ssh-keygen}` | — |
+| `openssh-modern` | `/opt/openssh/{sbin/sshd, libexec/sshd-*, libexec/sftp-server, bin/ssh-keygen}` | ― |
 
 ## インストール
 
