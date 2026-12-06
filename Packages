@@ -82,6 +82,20 @@ MD5sum: 86b35a21fa6084b13182adea992951ee
 SHA256sum: efde7e229672f09ea6e0d1c59c271b0b77c8041fee1aff4f148909fc038627f3
 Description: musl builds of busybox 1.36.1, bash 5.2 and curl 8.11.1 (OpenSSL 3.5.4) installed under /opt
 
+Package: nasmiruagentD
+Version: 1.0-2
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: nsmr0604
+Architecture: g2
+Installed-Size: 16
+Filename: bin/nasmiruagentD_1.0-2_g2.ipk
+Size: 1444
+MD5sum: 458a64d9016bf1ba42e693bd2ba55016
+SHA256sum: b0ac2ecc01dfe75eac355cf9383803db33deb7d5cea152f2c8bb8ed6dfd7c456
+Description: Disables the NASmiru agent (drop-in replacement for nasmiruagentD 1.0-1)
+
 Package: nginx
 Version: 1.28.0-1
 Depends: 
