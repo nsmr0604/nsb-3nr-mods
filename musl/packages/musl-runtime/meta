@@ -1,0 +1,9 @@
+PKG_NAME=musl-runtime
+PKG_VERSION=1.2.5-1
+PKG_ARCH=arm_cortex-a9_neon
+PKG_SECTION=libs
+PKG_PRIORITY=optional
+PKG_MAINTAINER=nsmr0604
+PKG_DEPENDS=
+PKG_PROVIDES=
+PKG_DESC="musl libc runtime (ld-musl-armhf.so.1 + libc.so) for dynamically linked musl binaries"

@@ -1,0 +1,6 @@
+#!/bin/sh
+APPLETS="ls cat cp mv rm mkdir rmdir ln chmod chown touch stat find grep egrep fgrep sed awk cut sort uniq head tail tr wc diff tar gzip gunzip bzip2 xz unzip tee du df vi less wget nc ping date sleep seq xargs which basename dirname md5sum sha256sum base64 env id whoami uname printf test expr od hexdump strings timeout"
+for a in $APPLETS; do
+  [ -L "/opt/bin/$a" ] && rm -f "/opt/bin/$a"
+done
+exit 0

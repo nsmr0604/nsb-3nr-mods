@@ -1,0 +1,9 @@
+PKG_NAME=idle3-tools
+PKG_VERSION=0.9.1-1
+PKG_ARCH=arm_cortex-a9_neon
+PKG_SECTION=utils
+PKG_PRIORITY=optional
+PKG_MAINTAINER=nsmr0604
+PKG_DEPENDS=
+PKG_PROVIDES=
+PKG_DESC="idle3ctl (idle3-tools 0.9.1, musl static): read/disable WD IntelliPark idle3 timer. Read-only use recommended."

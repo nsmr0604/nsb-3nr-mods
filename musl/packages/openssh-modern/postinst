@@ -1,0 +1,77 @@
+#!/bin/sh
+# legacy sshd (builtin, /usr/sbin/sshd) を 22、modern (OpenSSH 10) を 2222 で併存させる
+CFG=/etc/ssh/sshd_config
+LEG=/etc/ssh/sshd_config.legacy
+
+mkdir -p /opt/openssh/etc /var/empty
+chmod 700 /var/empty
+
+# --- host keys (ed25519 / rsa) ---
+[ -f /opt/openssh/etc/ssh_host_ed25519_key ] || /opt/openssh/bin/ssh-keygen -t ed25519 -N '' -f /opt/openssh/etc/ssh_host_ed25519_key >/dev/null 2>&1
+[ -f /opt/openssh/etc/ssh_host_rsa_key ] || /opt/openssh/bin/ssh-keygen -t rsa -b 3072 -N '' -f /opt/openssh/etc/ssh_host_rsa_key >/dev/null 2>&1
+chmod 600 /opt/openssh/etc/ssh_host_*_key 2>/dev/null
+
+# --- modern config (2222) ---
+[ -f "$CFG" ] || : > "$CFG"
+[ -f "$CFG.pre-modern" ] || cp -a "$CFG" "$CFG.pre-modern"
+sed -i '/^[[:space:]]*RSAAuthentication/d' "$CFG"
+grep -q '^Port ' "$CFG" || sed -i '1i Port 2222' "$CFG"
+grep -q '^PidFile' "$CFG" || sed -i '1i PidFile /var/run/sshd.pid' "$CFG"
+grep -q '^HostKey /opt/openssh' "$CFG" || sed -i '1i HostKey /opt/openssh/etc/ssh_host_ed25519_key' "$CFG"
+
+# --- legacy config (22) ---
+if [ ! -f "$LEG" ]; then
+  cat > "$LEG" <<'EOC'
+Port 22
+PidFile /var/run/sshd22.pid
+HostKey /etc/ssh/ssh_host_rsa_key
+RSAAuthentication yes
+PubkeyAuthentication yes
+AuthorizedKeysFile .ssh/authorized_keys
+AllowUsers root .backup
+PasswordAuthentication yes
+PermitRootLogin yes
+UseDNS no
+EOC
+fi
+
+# --- init script (dual) ---
+if ! grep -q 'sshd_config.legacy' /etc/init.d/sshd 2>/dev/null; then
+  [ -f /etc/init.d/sshd.pre-modern ] || cp -a /etc/init.d/sshd /etc/init.d/sshd.pre-modern 2>/dev/null || true
+  cat > /etc/init.d/sshd <<'EOS'
+#!/bin/sh /etc/rc.common
+# dual sshd: legacy on 22 (/usr/sbin/sshd), modern on 2222 (/opt/openssh/sbin/sshd)
+START=50
+STOP=50
+
+start() {
+	mkdir -p /var/empty
+	chmod 0700 /var/empty
+	[ -x /usr/sbin/sshd ] && /usr/sbin/sshd -f /etc/ssh/sshd_config.legacy
+	[ -x /opt/openssh/sbin/sshd ] && /opt/openssh/sbin/sshd -f /etc/ssh/sshd_config
+}
+
+stop() {
+	[ -f /var/run/sshd22.pid ] && kill $(cat /var/run/sshd22.pid) 2>/dev/null
+	[ -f /var/run/sshd.pid ] && kill $(cat /var/run/sshd.pid) 2>/dev/null
+	true
+}
+
+restart() {
+	stop
+	sleep 2
+	start
+}
+
+shutdown() {
+	killall sshd 2>/dev/null
+}
+EOS
+  chmod 0755 /etc/init.d/sshd
+fi
+
+# --- syntax check, then restart only if both pass ---
+if /opt/openssh/sbin/sshd -t -f "$CFG" 2>/dev/null && [ -x /usr/sbin/sshd ] && /usr/sbin/sshd -t -f "$LEG" 2>/dev/null; then
+  /etc/init.d/sshd restart >/dev/null 2>&1
+fi
+exit 0

@@ -11,6 +11,9 @@ Elecom **NSB-3NR** (Cortina CS752x / ARMv7 Cortex-A9 / OpenWrt 系 / uClibc 0.9.
 
 | パス | 内容 |
 |---|---|
+| `nginx-1.28/` | **nginx 1.28.0 + OpenSSL 3.5.4 の静的ビルドと ipk 化**（TLS + HTTP/2） |
+| `musl/` | **musl 静的スタック**（OpenSSH 10.2p1 / busybox 1.36.1 / bash 5.2 / curl 8.11.1）のビルドと ipk 化 |
+| `idle3/` | idle3-tools (idle3ctl) の静的ビルドと ipk 化（読み取り専用の利用を推奨） |
 | `ssl/` | OpenSSL 1.0.2u + Debian LTS バックポートのビルド、監査スクリプト、stunnel/lighttpd 設定、ipk |
 | `nginx/` | nginx / lighttpd の実機設定と proxy 設定例 |
 | `quickjs/` | QuickJS の musl ARM 静的ビルド手順と CGI サンプル |
@@ -18,6 +21,20 @@ Elecom **NSB-3NR** (Cortina CS752x / ARMv7 Cortex-A9 / OpenWrt 系 / uClibc 0.9.
 | `docs/` | 実測ナレッジ (nas.md, ssl-audit.md, network-topology.md 等) |
 | `tools/make-index.py` | opkg フィードの `Packages` インデックス生成 |
 | `feed/` | GitHub Pages で配信する `Packages` / `Packages.gz` と `.ipk` 本体 |
+| `LICENSES/` | 同梱バイナリのライセンス全文 |
+| `SOURCES.md` | **ビルド元・版・ハッシュ・改変の有無（GPL 対応の根拠）** |
+
+## 配布パッケージ
+
+| パッケージ | 版 | 内容 |
+|---|---|---|
+| `nginx` | 1.28.0-1 | nginx 1.28.0（SSL + HTTP/2、OpenSSL 3.5.4 静的）。既存 0.7.67 を upgrade |
+| `openssh-modern` | 10.2p1-2 | OpenSSH 10.2p1（musl 静的）。**2222 で起動**、ビルトインは 22 のまま |
+| `musl-tools` | 1.0-4 | busybox 1.36.1 / bash 5.2 / curl 8.11.1 を `/opt/bin` に |
+| `musl-runtime` | 1.2.5-1 | musl のローダ + libc（`/lib`、uClibc とは別 soname） |
+| `idle3-tools` | 0.9.1-1 | `idle3ctl`（読み取り推奨） |
+| `openssl-uclibc-bp` | 1.0.2u-2 | システム libssl の soname 互換バックポート |
+| `hello-nas` | 1.0-1 | ipk ビルド確認用サンプル |
 
 ## opkg フィードの使い方 (NAS 側)
 
@@ -26,17 +43,30 @@ Elecom **NSB-3NR** (Cortina CS752x / ARMv7 Cortex-A9 / OpenWrt 系 / uClibc 0.9.
 src/gz nsb3nr https://nsmr0604.github.io/nsb-3nr-mods/
 
 opkg update
-opkg list | grep openssl-uclibc-bp
-opkg install openssl-uclibc-bp
+opkg list | grep nsb3nr        # 何が配布されているか確認
+opkg install musl-runtime musl-tools
+opkg install nginx            # 80/443 を nginx が受ける構成へ
+opkg install openssh-modern   # sshd 10.2p1 を 2222 で併存
 ```
 
-**注意**: `openssl-uclibc-bp` はシステムの `libssl.so.1.0.0` / `libcrypto.so.1.0.0`
-を置き換えます。導入前に必ずバックアップしてください (詳細 `docs/ssl-audit.md`):
+**注意**:
 
-```sh
-cp /usr/lib/libssl.so.1.0.0 /usr/lib/libssl.so.1.0.0.bak
-cp /usr/lib/libcrypto.so.1.0.0 /usr/lib/libcrypto.so.1.0.0.bak
-```
+- `openssl-uclibc-bp` はシステムの `libssl.so.1.0.0` / `libcrypto.so.1.0.0`
+  を置き換えます。導入前に必ずバックアップしてください (詳細 `docs/ssl-audit.md`):
+  ```sh
+  cp /usr/lib/libssl.so.1.0.0 /usr/lib/libssl.so.1.0.0.bak
+  cp /usr/lib/libcrypto.so.1.0.0 /usr/lib/libcrypto.so.1.0.0.bak
+  ```
+- `nginx` は既存パッケージを **upgrade** します（設定は同梱しているので消えません）
+- `openssh-modern` は `/etc/init.d/sshd` を**併存版**に差し替えます
+  （旧 `/usr/sbin/sshd` は残るので、`/etc/init.d/sshd.pre-modern` で戻せます）
+
+## ライセンス / GPL 対応
+
+- バイナリは**上流ソースを無改変でビルド**しています（設定・ビルド手順のみ当リポジトリ）
+- 正確な版・SHA-256・改変の有無は `SOURCES.md`、ライセンス全文は `LICENSES/`
+- GPL の対応ソースは、記載の tarball とビルドスクリプトで完全に再現できます
+
 
 ## パッケージを追加したとき
 

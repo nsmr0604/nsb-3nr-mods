@@ -1,0 +1,9 @@
+PKG_NAME=openssh-modern
+PKG_VERSION=10.2p1-2
+PKG_ARCH=arm_cortex-a9_neon
+PKG_SECTION=net
+PKG_PRIORITY=optional
+PKG_MAINTAINER=nsmr0604
+PKG_DEPENDS=
+PKG_PROVIDES=openssh-server
+PKG_DESC="OpenSSH 10.2p1 (musl static + OpenSSL 3.5.4) on 2222; builtin sshd keeps 22 (dual mode)"

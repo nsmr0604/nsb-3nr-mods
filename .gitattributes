@@ -1,0 +1,11 @@
+# スクリプト/インデックスは LF 固定（Windows での checkout でも壊さない）
+* text=auto eol=lf
+
+# バイナリ
+*.ipk binary
+*.gz binary
+*.png binary
+*.jpg binary
+*.tgz binary
+*.tar.gz binary
+*.tar.bz2 binary
