@@ -26,6 +26,20 @@ MD5sum: fee5781de8dd2e4b11346156773e0ee4
 SHA256sum: eafd49732ca83b44063e9ef2503216998b6c27a6828923859d8507f3afdbbe02
 Description: idle3ctl (idle3-tools 0.9.1, musl static): read/disable WD IntelliPark idle3 timer. Read-only use recommended.
 
+Package: luci-i18n-japanese
+Version: 1.0-2
+Depends: luci-lib-lmo
+Section: luci
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 88
+Filename: bin/luci-i18n-japanese_1.0-2_arm_cortex-a9_neon.ipk
+Size: 33306
+MD5sum: 6164acbaa290e72f40da44aa52b67825
+SHA256sum: 0227909fe231476c85f9337655943dd8612c632d93ef2081d5803f5438dbc3b3
+Description: Japanese translation pack for LuCI on Elecom NSB-3NR (built from the installed en catalogs; stock strings merged with LuCI ja.po).
+
 Package: musl-nginx
 Version: 1.28.0-1
 Depends: musl-openssl
