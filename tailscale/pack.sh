@@ -44,31 +44,46 @@ PIDF=/opt/var/run/tailscaled.pid
 
 start() {
   mkdir -p /opt/var/lib/tailscale /opt/var/run /opt/var/log
+  if pidof tailscaled >/dev/null 2>&1; then
+    return 0
+  fi
+  rm -f "$SOCK" "$PIDF"
   /opt/bin/tailscaled \
     --state=/opt/var/lib/tailscale/tailscaled.state \
     --statedir=/opt/var/lib/tailscale \
     --socket="$SOCK" \
     --port=41641 >/opt/var/log/tailscaled.log 2>&1 &
   echo $! > "$PIDF"
+  i=0
+  while [ $i -lt 10 ] && [ ! -S "$SOCK" ]; do
+    sleep 1
+    i=$((i + 1))
+  done
 }
 
 stop() {
   [ -x /opt/bin/tailscale ] && /opt/bin/tailscale --socket="$SOCK" down 2>/dev/null
   [ -f "$PIDF" ] && kill "$(cat "$PIDF")" 2>/dev/null
   pkill -f '/opt/bin/tailscaled' 2>/dev/null
-  rm -f "$PIDF"
+  sleep 1
+  rm -f "$PIDF" "$SOCK"
   return 0
 }
 
 status() {
-  /opt/bin/tailscale --socket="$SOCK" status 2>&1
+  if pidof tailscaled >/dev/null 2>&1; then
+    echo "running"
+    return 0
+  fi
+  echo "stopped"
+  return 1
 }
 EOF
 chmod 0755 "$P/files/etc/init.d/tailscale"
 
 cat > "$P/meta" <<EOF
 PKG_NAME=tailscale
-PKG_VERSION=${VER}-1
+PKG_VERSION=${VER}-4
 PKG_ARCH=arm_cortex-a9_neon
 PKG_SECTION=net
 PKG_PRIORITY=optional

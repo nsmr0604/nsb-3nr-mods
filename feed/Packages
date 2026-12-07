@@ -26,6 +26,20 @@ MD5sum: fee5781de8dd2e4b11346156773e0ee4
 SHA256sum: eafd49732ca83b44063e9ef2503216998b6c27a6828923859d8507f3afdbbe02
 Description: idle3ctl (idle3-tools 0.9.1, musl static): read/disable WD IntelliPark idle3 timer. Read-only use recommended.
 
+Package: luci-app-tailscale
+Version: 1.0-2
+Depends: luci-lib-core
+Section: luci
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 16
+Filename: bin/luci-app-tailscale_1.0-2_arm_cortex-a9_neon.ipk
+Size: 5668
+MD5sum: 5363f5ee246bfcc6338c51b44aa86557
+SHA256sum: 8bed7e30d013e0a337105768a837521e3697569578e306f14fa8f736c94de3fb
+Description: Tailscale status and settings for LuCI 0.11 (port of the official app to the NSB-3NR).
+
 Package: luci-i18n-japanese
 Version: 1.0-2
 Depends: luci-lib-lmo
@@ -167,15 +181,15 @@ SHA256sum: 2326969f420dea7caf1cae1c7276c01b75695907b29fe86a162be806da505d5b
 Description: OpenSSL 1.0.2u + Debian LTS security backports (CVE-2020-1968/1971, CVE-2021-23840/23841/3712, CVE-2022-0778) for NSB-3NR
 
 Package: tailscale
-Version: 1.106.4-1
+Version: 1.106.4-4
 Depends: 
 Section: net
 Priority: optional
 Maintainer: nsmr0604
 Architecture: arm_cortex-a9_neon
 Installed-Size: 48092
-Filename: bin/tailscale_1.106.4-1_arm_cortex-a9_neon.ipk
-Size: 18971424
-MD5sum: 130090065b25f9631d5c42a3ebefc46b
-SHA256sum: 8006d8011fdc95cf0f61eb27424051b8059de5415d35ccb5b7cab217824842c1
+Filename: bin/tailscale_1.106.4-4_arm_cortex-a9_neon.ipk
+Size: 18971522
+MD5sum: 4bb94b247477ce7e8d3c4b51c812cf24
+SHA256sum: 92461185e8e9cd1d42bf6ffcd606bde775c987f132cb61caa7d0fbf28eb14941
 Description: Tailscale 1.106.4 (official static arm build; /opt/bin + /etc/init.d/tailscale)
