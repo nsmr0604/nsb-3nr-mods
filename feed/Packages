@@ -40,6 +40,20 @@ MD5sum: 6164acbaa290e72f40da44aa52b67825
 SHA256sum: 0227909fe231476c85f9337655943dd8612c632d93ef2081d5803f5438dbc3b3
 Description: Japanese translation pack for LuCI on Elecom NSB-3NR (built from the installed en catalogs; stock strings merged with LuCI ja.po).
 
+Package: luci-theme-nas
+Version: 1.0-1
+Depends: luci-lib-core
+Section: luci
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 24
+Filename: bin/luci-theme-nas_1.0-1_arm_cortex-a9_neon.ipk
+Size: 8008
+MD5sum: cceb3e0341c6cbf3a54c16ad11abcbee
+SHA256sum: 5752452fa872a78c6c89622182062c1d11b6defb12a261cf5ed5fd840012ab0d
+Description: Modern responsive theme for LuCI 0.11 on Elecom NSB-3NR (cards, mobile drawer, dark mode).
+
 Package: musl-nginx
 Version: 1.28.0-1
 Depends: musl-openssl

@@ -44,6 +44,7 @@ Elecom **NSB-3NR** (Cortina CS752x / ARMv7 Cortex-A9 / OpenWrt 系 / uClibc 0.9.
 | `openssl-uclibc-bp` | 1.0.2u-2 | システム libssl の soname 互換バックポート |
 | `hello-nas` | 1.0-1 | ipk ビルド確認用サンプル |
 | `luci-i18n-japanese` | 1.0-2 | LuCI (880) の日本語化。`lang=ja` を設定し 18 ドメインの `*.ja.lmo` を導入 |
+| `luci-theme-nas` | 1.0-1 | LuCI のモダンなレスポンシブテーマ（カード UI・モバイルドロワー・ダークモード） |
 
 ## opkg フィードの使い方 (NAS 側)
 
