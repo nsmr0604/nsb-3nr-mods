@@ -1,13 +1,14 @@
 #!/bin/bash
 # quickjs-ng を musl ARM 向けに「動的」ビルドして ipk にする
 #  - libc は /lib/ld-musl-armhf.so.1 (musl-runtime) に動的リンク
-#  - libatomic は 64bit アトミックのため静的取り込み
-#  - 配置は /opt ではなく標準の /usr/bin (upstream に /opt の埋め込みパスは無い)
+#  - libatomic も動的 (/opt/lib/libatomic.so.1, musl-openssl 提供)。
+#    /etc/ld-musl-armhf.path に /opt/lib を入れて解決する
+#  - 配置は管理用の /opt/bin
 set -euo pipefail
 
 VER=0.18.0
 TAG=v${VER}
-PKGVER=3
+PKGVER=4
 CROSS=/root/opt/cross/arm-linux-musleabihf-cross/bin/arm-linux-musleabihf-
 SRC=${SRC:-/root/opt/quickjs-ng/quickjs-${TAG}}
 HERE=$(cd "$(dirname "$0")" && pwd)
@@ -31,7 +32,7 @@ cmake -B build-dyn \
   -DCMAKE_SYSTEM_PROCESSOR=arm \
   -DCMAKE_C_COMPILER="${CROSS}gcc" \
   -DCMAKE_BUILD_TYPE=Release \
-  -DCMAKE_C_STANDARD_LIBRARIES="-Wl,-Bstatic -latomic -Wl,-Bdynamic" \
+  -DCMAKE_C_STANDARD_LIBRARIES="-latomic" \
   -DQJS_BUILD_EXAMPLES=OFF
 cmake --build build-dyn -j2
 "${CROSS}strip" build-dyn/qjs build-dyn/qjsc
@@ -40,26 +41,26 @@ readelf -d build-dyn/qjs | grep NEEDED
 
 W=/tmp/pkg-${PKG}
 rm -rf "$W"
-mkdir -p "$W/data/usr/bin" "$W/control"
-cp build-dyn/qjs build-dyn/qjsc "$W/data/usr/bin/"
-chmod 0755 "$W/data/usr/bin/qjs" "$W/data/usr/bin/qjsc"
+mkdir -p "$W/data/opt/bin" "$W/control"
+cp build-dyn/qjs build-dyn/qjsc "$W/data/opt/bin/"
+chmod 0755 "$W/data/opt/bin/qjs" "$W/data/opt/bin/qjsc"
 SZ=$(du -sk "$W/data" | awk '{print $1}')
 
 cat > "$W/control/control" <<EOF
 Package: ${PKG}
 Version: ${VER}-${PKGVER}
-Depends: musl-runtime
+Depends: musl-runtime, musl-openssl
 Source: https://github.com/quickjs-ng/quickjs
 Section: utils
 Priority: optional
 Maintainer: nsmr0604
 Architecture: ${ARCH}
 Installed-Size: ${SZ}
-Description: QuickJS-ng ${VER} (dynamic musl ARM, libatomic static) in /usr/bin; use --std for std/os/bjson.
+Description: QuickJS-ng ${VER} (dynamic musl ARM, libatomic static) in /opt/bin; use --std for std/os/bjson.
 EOF
 cat > "$W/control/postinst" <<'EOF'
 #!/bin/sh
-/usr/bin/qjs --version 2>/dev/null | sed 's/^/quickjs-ng: /'
+/opt/bin/qjs --version 2>/dev/null | sed 's/^/quickjs-ng: /'
 exit 0
 EOF
 chmod 0755 "$W/control/postinst"
