@@ -1,21 +1,30 @@
-# quickjs-ng (musl static)
+# quickjs-ng (動的 musl)
 
-`quickjs-ng` を **musl ARM 静的**でビルドし、`/opt/bin/qjs` と `/opt/bin/qjsc` を
-opkg で入れるためのパッケージ。従来の `quickjs` (2024-01-13) の後継。
+`quickjs-ng` を **musl ARM 向けに動的リンク**でビルドし、`/opt/bin/qjs` と
+`/opt/bin/qjsc` を opkg で入れるパッケージ。従来の `quickjs` (2024-01-13) の後継。
 
 - 上流: https://github.com/quickjs-ng/quickjs (MIT)
-- 版: 0.18.0
+- 版: 0.18.0 / パッケージ 0.18.0-2
+- リンク方式:
+  - **libc は動的**: interpreter `/lib/ld-musl-armhf.so.1`、`NEEDED libc.so`
+    (`musl-runtime` に依存)
+  - **libatomic は静的取り込み**: ARMv7 の 64bit アトミック用。`musl-openssl` の
+    `/usr/local/lib/libatomic.so.1` に依存しないようにしている
 - ビルド: WSL + `arm-linux-musleabihf-gcc` 11.2.1 + cmake
-  - `-DCMAKE_EXE_LINKER_FLAGS="-static"` / `-DCMAKE_C_STANDARD_LIBRARIES="-latomic"`
-  - ARMv7 では 64bit アトミックに `libatomic` が必要
-- 生成物: `qjs` / `qjsc` (約 1.2MB、static-pie、strip 済み)
+  ```
+  cmake -B build-dyn -DCMAKE_SYSTEM_NAME=Linux -DCMAKE_SYSTEM_PROCESSOR=arm \
+    -DCMAKE_C_COMPILER=<cross gcc> -DCMAKE_BUILD_TYPE=Release \
+    -DCMAKE_C_STANDARD_LIBRARIES="-Wl,-Bstatic -latomic -Wl,-Bdynamic" \
+    -DQJS_BUILD_EXAMPLES=OFF
+  ```
+- 生成物: `qjs` / `qjsc` (約 1.1MB、strip 済み)
 
 ## 実機での注意
 
 - **`std` / `os` / `bjson` は既定でグローバルではない**。`--std` を付けると
   従来と同じように `std.getenv()` などが使える
 - CGI で使うときは `qjs --std app.js "$REQUEST_URI"` のように起動する
-- 旧 quickjs のスクリプトを移すときは `--std` の追加だけでほぼ動く
+- `musl-runtime` を消すと動かない (Depends で入る)
 
 ## ビルド
 
