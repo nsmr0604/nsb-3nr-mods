@@ -20,6 +20,7 @@
 | `idle3-tools` 0.9.1-1 | idle3-tools 0.9.1 (sourceforge) | GPLv3 | なし（`LDFLAGS=-static` のみ） | `idle3/build-idle3.sh` |
 | `openssl-uclibc-bp` 1.0.2u-2 | OpenSSL 1.0.2u + Debian LTS のバックポート 23 本 | OpenSSL/SSLeay | パッチ適用（Debian） | `ssl/` |
 | `hello-nas` 1.0-1 | 本リポジトリのサンプル | MIT | ― | `ipk-build/` |
+| `luci-i18n-japanese` 1.0-2 | 端末の `*.en.lmo` から msgid を抽出し、LuCI 公式 `base.ja.po` (0.11.1) の訳をハッシュで突き合わせ。残りは本リポジトリで翻訳 | Apache-2.0 (LuCI 由来) | 訳文のみ（コード改変なし） | `analysis/luci/build_ja.py` (V:\NAS) |
 
 ## 上流 tarball とハッシュ (SHA-256)
 
