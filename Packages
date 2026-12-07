@@ -27,17 +27,17 @@ SHA256sum: eafd49732ca83b44063e9ef2503216998b6c27a6828923859d8507f3afdbbe02
 Description: idle3ctl (idle3-tools 0.9.1, musl static): read/disable WD IntelliPark idle3 timer. Read-only use recommended.
 
 Package: luci-app-tailscale
-Version: 1.0-3
+Version: 1.0-4
 Depends: luci-lib-core
 Section: luci
 Priority: optional
 Maintainer: nsmr0604
 Architecture: arm_cortex-a9_neon
 Installed-Size: 16
-Filename: bin/luci-app-tailscale_1.0-3_arm_cortex-a9_neon.ipk
-Size: 5700
-MD5sum: 99958f0e28ff7f6ea3e908c2fd740401
-SHA256sum: 4a5ad226f25ae186210233715c4ef6739a9c976d50f68a2347e26f49e4a61c6c
+Filename: bin/luci-app-tailscale_1.0-4_arm_cortex-a9_neon.ipk
+Size: 5702
+MD5sum: 5415278f406717fda67a2f99c1cc174c
+SHA256sum: 43be67edc74c79ad4d65e8438d73bce781bf25b5c532cb120558cee5bb71d8a9
 Description: Tailscale status and settings for LuCI 0.11 (port of the official app to the NSB-3NR).
 
 Package: luci-i18n-japanese
@@ -83,17 +83,17 @@ SHA256sum: 488324d7691a52caeed2a9a80029e62106c81e1a6cd2b459e193f38dc00c22de
 Description: nginx 1.28.0 for /opt (dynamic OpenSSL 3.5 shared; config is shared with /etc/nginx)
 
 Package: musl-openssl
-Version: 3.5.10-1
+Version: 3.5.10-2
 Depends: musl-runtime
 Section: libs
 Priority: optional
 Maintainer: nsmr0604
 Architecture: arm_cortex-a9_neon
 Installed-Size: 5324
-Filename: bin/musl-openssl_3.5.10-1_arm_cortex-a9_neon.ipk
-Size: 2490092
-MD5sum: a77fde49b8f61274824ed6905a7a2e9a
-SHA256sum: 1651d8bc27304af78e9c5e4438793ecfef3e41ec26b8f6d78193656759dadced
+Filename: bin/musl-openssl_3.5.10-2_arm_cortex-a9_neon.ipk
+Size: 2490178
+MD5sum: 4827caa3a28ff223b327732d57893585
+SHA256sum: 7ee781af0f63b37c846524aa5b859055eb73d7c37c6cd3445d84dd4f1302bf63
 Description: OpenSSL 3.5.10 (LTS) shared libs for musl (/usr/local/lib) + /opt/bin/openssl
 
 Package: musl-runtime
@@ -181,29 +181,29 @@ SHA256sum: 2326969f420dea7caf1cae1c7276c01b75695907b29fe86a162be806da505d5b
 Description: OpenSSL 1.0.2u + Debian LTS security backports (CVE-2020-1968/1971, CVE-2021-23840/23841/3712, CVE-2022-0778) for NSB-3NR
 
 Package: quickjs-ng
-Version: 0.18.0-3
-Depends: musl-runtime
+Version: 0.18.0-4
+Depends: musl-runtime, musl-openssl
 Section: utils
 Priority: optional
 Maintainer: nsmr0604
 Architecture: arm_cortex-a9_neon
 Installed-Size: 2152
-Filename: bin/quickjs-ng_0.18.0-3_arm_cortex-a9_neon.ipk
-Size: 1122606
-MD5sum: ad542fbadb05f1a0553ea3ac99372bc2
-SHA256sum: 6be61fcb5ad71a62bcafd58dbde917fa4a3038c917ff0cd767a03e433a909963
-Description: QuickJS-ng 0.18.0 (dynamic musl ARM, libatomic static) in /usr/bin; use --std for std/os/bjson.
+Filename: bin/quickjs-ng_0.18.0-4_arm_cortex-a9_neon.ipk
+Size: 1122148
+MD5sum: e1785017066f0f12d57e1d3cab0d5f1e
+SHA256sum: 71f2dcf858434dd8b323ea0d8c35abe9cfa520672c6fe6d4e79014435a9512cc
+Description: QuickJS-ng 0.18.0 (dynamic musl ARM, libatomic static) in /opt/bin; use --std for std/os/bjson.
 
 Package: tailscale
-Version: 1.106.4-5
+Version: 1.106.4-6
 Depends: 
 Section: net
 Priority: optional
 Maintainer: nsmr0604
 Architecture: arm_cortex-a9_neon
 Installed-Size: 48092
-Filename: bin/tailscale_1.106.4-5_arm_cortex-a9_neon.ipk
-Size: 18971498
-MD5sum: d59e9e97bf0845b4c9d6047da405c83f
-SHA256sum: 7c6186443976c43d4092e9354158b91a010a7d0bcd4e42140646b8e13c4ec0ed
+Filename: bin/tailscale_1.106.4-6_arm_cortex-a9_neon.ipk
+Size: 18971524
+MD5sum: 289dc72f8fa550e05ed2916ba72809b2
+SHA256sum: 5db3dfa7f2aa41dd67419a28c049c0173f17bd5b08ba79af74d948146d9f9281
 Description: Tailscale 1.106.4 (official static arm build; /opt/bin + /etc/init.d/tailscale)
