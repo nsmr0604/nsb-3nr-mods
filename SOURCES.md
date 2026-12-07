@@ -23,6 +23,7 @@
 | `luci-i18n-japanese` 1.0-2 | 端末の `*.en.lmo` から msgid を抽出し、LuCI 公式 `base.ja.po` (0.11.1) の訳をハッシュで突き合わせ。残りは本リポジトリで翻訳 | Apache-2.0 (LuCI 由来) | 訳文のみ（コード改変なし） | `analysis/luci/build_ja.py` (V:\NAS) |
 | `luci-theme-nas` 1.0-1 | LuCI 0.11 の `themes/openwrt.org` を基に、レスポンシブ CSS とモバイル用 JS を新規作成 | Apache-2.0 (LuCI 由来) | header/footer の改変 + 新規 CSS/JS | `analysis/theme/build_ipk.sh` (V:\NAS) |
 | `luci-app-tailscale` 1.0-2 | 公式 `luci-app-tailscale` の機能を LuCI 0.11 向けに Lua/CBI で再実装 | Apache-2.0 (LuCI 由来) | 新規実装（公式 JS 版の移植） | `analysis/tailscale/build_ipk.sh` (V:\NAS) |
+| `quickjs-ng` 0.18.0-1 | quickjs-ng 0.18.0 (github.com/quickjs-ng/quickjs) | MIT | なし（静的リンク + strip のみ） | `quickjs-ng/build.sh` |
 
 ## 上流 tarball とハッシュ (SHA-256)
 
@@ -37,6 +38,7 @@
 | busybox-1.36.1.tar.bz2 | `b8cc24c9574d809e7279c3be349795c5d5ceb6fdf19ca709f80cde50e47de314` |
 | bash-5.2.tar.gz | `a139c166df7ff4471c5e0733051642ee5556c1cc8a4a78f145583c5c81ab32fb` |
 | curl-8.11.1.tar.gz | `a889ac9dbba3644271bd9d1302b5c22a088893719b72be3487bc3d401e5c4e80` |
+| quickjs-ng v0.18.0 (GitHub tarball) | `6e6f84e3ead8592e1694a67a0993c809204889e67d1ed59a0beda2591f7f6c9b` |
 | idle3-tools-0.9.1.tgz | `9778060c7873ad2c9c40db3a7049d8ca22535427b982ff12f5bd519f703f2a02` |
 | tailscale_1.106.4_arm.tgz | `6ecc5b5f00c904fb2d43c4cde328093e7fce112f3b4a844012d455dc4671550a` |
 
