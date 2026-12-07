@@ -14,7 +14,7 @@
 | `musl-openssl` 3.5.10-2 | OpenSSL 3.5.10 (LTS) + GCC 11.2.1 `libatomic` | Apache-2.0 / GPLv3 + GCC Runtime Library Exception | なし | `musl-openssl/build.sh` |
 | `openssh-modern` 10.2p1-2 | OpenSSH 10.2p1 portable (openbsd.org) + OpenSSL 3.5.4 | ISC/BSD | なし | `musl/build-openssh.sh` |
 | `musl-tools` 1.0-4 | busybox 1.36.1 (GPLv2) / bash 5.2 (GPLv3) / curl 8.11.1 (curl) | 同左 | なし（bash はビルド時の `ar d strtoimax.o` のみ） | `musl/build-opt.sh` |
-| `tailscale` 1.106.4-6 | Tailscale 1.106.4 公式 static (arm) | BSD-3-Clause | なし（`/opt/bin`、状態は `/opt/var/lib/tailscale`） | `tailscale/pack.sh` |
+| `tailscale` 1.106.4-7 | Tailscale 1.106.4 公式 static (arm) | BSD-3-Clause | なし（バイナリ `/opt/bin`、状態 `/etc/tailscale`、socket/log は `/var`） | `tailscale/pack.sh` |
 | `nasmiruagentD` 1.0-2 | 本リポジトリのスタブ（NASみる無効化） | MIT | ― | `nasmiru/pack.sh` |
 | `musl-runtime` 1.2.5-1 | musl 1.2.5（クロスツールチェーン付属の `libc.so`） | MIT | なし | ツールチェーン由来 |
 | `idle3-tools` 0.9.1-1 | idle3-tools 0.9.1 (sourceforge) | GPLv3 | なし（`LDFLAGS=-static` のみ） | `idle3/build-idle3.sh` |
@@ -22,8 +22,8 @@
 | `hello-nas` 1.0-1 | 本リポジトリのサンプル | MIT | ― | `ipk-build/` |
 | `luci-i18n-japanese` 1.0-2 | 端末の `*.en.lmo` から msgid を抽出し、LuCI 公式 `base.ja.po` (0.11.1) の訳をハッシュで突き合わせ。残りは本リポジトリで翻訳 | Apache-2.0 (LuCI 由来) | 訳文のみ（コード改変なし） | `analysis/luci/build_ja.py` (V:\NAS) |
 | `luci-theme-nas` 1.0-1 | LuCI 0.11 の `themes/openwrt.org` を基に、レスポンシブ CSS とモバイル用 JS を新規作成 | Apache-2.0 (LuCI 由来) | header/footer の改変 + 新規 CSS/JS | `analysis/theme/build_ipk.sh` (V:\NAS) |
-| `luci-app-tailscale` 1.0-4 | 公式 `luci-app-tailscale` の機能を LuCI 0.11 向けに Lua/CBI で再実装 | Apache-2.0 (LuCI 由来) | 新規実装（公式 JS 版の移植） | `analysis/tailscale/build_ipk.sh` (V:\NAS) |
-| `quickjs-ng` 0.18.0-4 | quickjs-ng 0.18.0 (github.com/quickjs-ng/quickjs) | MIT | なし（動的 musl、libatomic も動的で `/opt/lib` を使用） | `quickjs-ng/build.sh` |
+| `luci-app-tailscale` 1.0-5 | 公式 `luci-app-tailscale` の機能を LuCI 0.11 向けに Lua/CBI で再実装 | Apache-2.0 (LuCI 由来) | 新規実装（公式 JS 版の移植） | `analysis/tailscale/build_ipk.sh` (V:\NAS) |
+| `quickjs-ng` 0.18.0-5 | quickjs-ng 0.18.0 (github.com/quickjs-ng/quickjs) | MIT | `qjs.c` の `load_std` 既定を 1 に変更（std/os/bjson を既定で有効） | `quickjs-ng/build.sh` |
 
 ## 上流 tarball とハッシュ (SHA-256)
 

@@ -8,7 +8,7 @@ set -euo pipefail
 
 VER=0.18.0
 TAG=v${VER}
-PKGVER=4
+PKGVER=5
 CROSS=/root/opt/cross/arm-linux-musleabihf-cross/bin/arm-linux-musleabihf-
 SRC=${SRC:-/root/opt/quickjs-ng/quickjs-${TAG}}
 HERE=$(cd "$(dirname "$0")" && pwd)
@@ -26,6 +26,8 @@ if [ ! -d "$SRC" ]; then
 fi
 
 cd "$SRC"
+# std/os/bjson を既定でグローバルにする (upstream は --std 指定が必要)
+sed -i 's/int load_std = 0;/int load_std = 1;/' qjs.c
 rm -rf build-dyn
 cmake -B build-dyn \
   -DCMAKE_SYSTEM_NAME=Linux \

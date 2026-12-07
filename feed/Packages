@@ -27,17 +27,17 @@ SHA256sum: eafd49732ca83b44063e9ef2503216998b6c27a6828923859d8507f3afdbbe02
 Description: idle3ctl (idle3-tools 0.9.1, musl static): read/disable WD IntelliPark idle3 timer. Read-only use recommended.
 
 Package: luci-app-tailscale
-Version: 1.0-4
+Version: 1.0-5
 Depends: luci-lib-core
 Section: luci
 Priority: optional
 Maintainer: nsmr0604
 Architecture: arm_cortex-a9_neon
 Installed-Size: 16
-Filename: bin/luci-app-tailscale_1.0-4_arm_cortex-a9_neon.ipk
+Filename: bin/luci-app-tailscale_1.0-5_arm_cortex-a9_neon.ipk
 Size: 5702
-MD5sum: 5415278f406717fda67a2f99c1cc174c
-SHA256sum: 43be67edc74c79ad4d65e8438d73bce781bf25b5c532cb120558cee5bb71d8a9
+MD5sum: 60f28d4c35612fff55d3147f143474bc
+SHA256sum: b3ec36adc3a0d3df7f749e6c31e39f5b3b9bf50ba5882aa0a2e32c7aed635160
 Description: Tailscale status and settings for LuCI 0.11 (port of the official app to the NSB-3NR).
 
 Package: luci-i18n-japanese
@@ -181,29 +181,29 @@ SHA256sum: 2326969f420dea7caf1cae1c7276c01b75695907b29fe86a162be806da505d5b
 Description: OpenSSL 1.0.2u + Debian LTS security backports (CVE-2020-1968/1971, CVE-2021-23840/23841/3712, CVE-2022-0778) for NSB-3NR
 
 Package: quickjs-ng
-Version: 0.18.0-4
+Version: 0.18.0-5
 Depends: musl-runtime, musl-openssl
 Section: utils
 Priority: optional
 Maintainer: nsmr0604
 Architecture: arm_cortex-a9_neon
 Installed-Size: 2152
-Filename: bin/quickjs-ng_0.18.0-4_arm_cortex-a9_neon.ipk
-Size: 1122148
-MD5sum: e1785017066f0f12d57e1d3cab0d5f1e
-SHA256sum: 71f2dcf858434dd8b323ea0d8c35abe9cfa520672c6fe6d4e79014435a9512cc
+Filename: bin/quickjs-ng_0.18.0-5_arm_cortex-a9_neon.ipk
+Size: 1122150
+MD5sum: c492be55e3c884638ccdcb381856f13e
+SHA256sum: d64c0e7f10a268657e52066327b154cc688e9ab4e695c3a6a73291c5b3dd1efa
 Description: QuickJS-ng 0.18.0 (dynamic musl ARM, libatomic static) in /opt/bin; use --std for std/os/bjson.
 
 Package: tailscale
-Version: 1.106.4-6
+Version: 1.106.4-7
 Depends: 
 Section: net
 Priority: optional
 Maintainer: nsmr0604
 Architecture: arm_cortex-a9_neon
 Installed-Size: 48092
-Filename: bin/tailscale_1.106.4-6_arm_cortex-a9_neon.ipk
-Size: 18971524
-MD5sum: 289dc72f8fa550e05ed2916ba72809b2
-SHA256sum: 5db3dfa7f2aa41dd67419a28c049c0173f17bd5b08ba79af74d948146d9f9281
+Filename: bin/tailscale_1.106.4-7_arm_cortex-a9_neon.ipk
+Size: 18971618
+MD5sum: feb6f2399e6bbbfa0ff90a19acc5b302
+SHA256sum: df4b85b1d2ec02253078888e3079a446bcb403d75232548e107f4a7623c249eb
 Description: Tailscale 1.106.4 (official static arm build; /opt/bin + /etc/init.d/tailscale)

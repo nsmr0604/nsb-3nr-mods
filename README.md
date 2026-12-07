@@ -35,8 +35,8 @@ Elecom **NSB-3NR** (Cortina CS752x / ARMv7 Cortex-A9 / OpenWrt 系 / uClibc 0.9.
 | `nginx` | 1.28.0-1 | nginx 1.28.0（SSL + HTTP/2、OpenSSL 3.5.4 静的）。既存 0.7.67 を upgrade |
 | `musl-nginx` | 1.28.0-1 | nginx 1.28.0 の `/opt` 版。`musl-openssl` に動的リンク（`/opt/sbin/nginx`） |
 | `musl-openssl` | 3.5.10-2 | OpenSSL 3.5.10 LTS の共有ライブラリ（`/opt/lib`）+ `/opt/bin/openssl` |
-| `tailscale` | 1.106.4-6 | Tailscale 1.106.4 公式 static (arm)。`/opt/bin` に配置、状態は `/opt/var/lib/tailscale` |
-| `luci-app-tailscale` | 1.0-4 | LuCI (880) の Tailscale メニュー。状態・端末一覧・設定・ログ・再起動/接続/切断 |
+| `tailscale` | 1.106.4-7 | Tailscale 1.106.4 公式 static (arm)。`/opt/bin`、状態は `/etc/tailscale` |
+| `luci-app-tailscale` | 1.0-5 | LuCI (880) の Tailscale メニュー。状態・端末一覧・設定・ログ・再起動/接続/切断 |
 | `nasmiruagentD` | 1.0-2 | NASみるエージェントを無効化する同名・上位版パッケージ（自前スタブ） |
 | `openssh-modern` | 10.2p1-2 | OpenSSH 10.2p1（musl 静的）。**2222 で起動**、ビルトインは 22 のまま |
 | `musl-tools` | 1.0-4 | busybox 1.36.1 / bash 5.2 / curl 8.11.1 を `/opt/bin` に |
@@ -44,7 +44,7 @@ Elecom **NSB-3NR** (Cortina CS752x / ARMv7 Cortex-A9 / OpenWrt 系 / uClibc 0.9.
 | `idle3-tools` | 0.9.1-1 | `idle3ctl`（読み取り推奨） |
 | `openssl-uclibc-bp` | 1.0.2u-2 | システム libssl の soname 互換バックポート |
 | `hello-nas` | 1.0-1 | ipk ビルド確認用サンプル |
-| `quickjs-ng` | 0.18.0-4 | QuickJS-ng（動的 musl、libatomic も動的）。`/opt/bin`、ライブラリは `/opt/lib` |
+| `quickjs-ng` | 0.18.0-5 | QuickJS-ng（動的 musl）。`/opt/bin`、`std`/`os`/`bjson` は既定で有効 |
 | `luci-i18n-japanese` | 1.0-2 | LuCI (880) の日本語化。`lang=ja` を設定し 18 ドメインの `*.ja.lmo` を導入 |
 | `luci-theme-nas` | 1.0-1 | LuCI のモダンなレスポンシブテーマ（カード UI・モバイルドロワー・ダークモード） |
 
