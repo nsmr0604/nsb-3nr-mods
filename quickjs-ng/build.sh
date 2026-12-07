@@ -1,11 +1,13 @@
 #!/bin/bash
 # quickjs-ng を musl ARM 向けに「動的」ビルドして ipk にする
 #  - libc は /lib/ld-musl-armhf.so.1 (musl-runtime) に動的リンク
-#  - libatomic は 64bit アトミックのため静的取り込み (musl-openssl に依存しない)
+#  - libatomic は 64bit アトミックのため静的取り込み
+#  - 配置は /opt ではなく標準の /usr/bin (upstream に /opt の埋め込みパスは無い)
 set -euo pipefail
 
 VER=0.18.0
 TAG=v${VER}
+PKGVER=3
 CROSS=/root/opt/cross/arm-linux-musleabihf-cross/bin/arm-linux-musleabihf-
 SRC=${SRC:-/root/opt/quickjs-ng/quickjs-${TAG}}
 HERE=$(cd "$(dirname "$0")" && pwd)
@@ -38,14 +40,14 @@ readelf -d build-dyn/qjs | grep NEEDED
 
 W=/tmp/pkg-${PKG}
 rm -rf "$W"
-mkdir -p "$W/data/opt/bin" "$W/control"
-cp build-dyn/qjs build-dyn/qjsc "$W/data/opt/bin/"
-chmod 0755 "$W/data/opt/bin/qjs" "$W/data/opt/bin/qjsc"
+mkdir -p "$W/data/usr/bin" "$W/control"
+cp build-dyn/qjs build-dyn/qjsc "$W/data/usr/bin/"
+chmod 0755 "$W/data/usr/bin/qjs" "$W/data/usr/bin/qjsc"
 SZ=$(du -sk "$W/data" | awk '{print $1}')
 
 cat > "$W/control/control" <<EOF
 Package: ${PKG}
-Version: ${VER}-2
+Version: ${VER}-${PKGVER}
 Depends: musl-runtime
 Source: https://github.com/quickjs-ng/quickjs
 Section: utils
@@ -53,17 +55,17 @@ Priority: optional
 Maintainer: nsmr0604
 Architecture: ${ARCH}
 Installed-Size: ${SZ}
-Description: QuickJS-ng ${VER} (dynamic musl ARM, libatomic static). qjs/qjsc in /opt/bin; use --std for std/os/bjson.
+Description: QuickJS-ng ${VER} (dynamic musl ARM, libatomic static) in /usr/bin; use --std for std/os/bjson.
 EOF
 cat > "$W/control/postinst" <<'EOF'
 #!/bin/sh
-/opt/bin/qjs --version 2>/dev/null | sed 's/^/quickjs-ng: /'
+/usr/bin/qjs --version 2>/dev/null | sed 's/^/quickjs-ng: /'
 exit 0
 EOF
 chmod 0755 "$W/control/postinst"
 ( cd "$W/data" && tar czf ../data.tar.gz . )
 ( cd "$W/control" && tar czf ../control.tar.gz ./control ./postinst )
-( cd "$W" && echo 2.0 > debian-binary && ar rc "${PKG}_${VER}-2_${ARCH}.ipk" debian-binary control.tar.gz data.tar.gz )
+( cd "$W" && echo 2.0 > debian-binary && ar rc "${PKG}_${VER}-${PKGVER}_${ARCH}.ipk" debian-binary control.tar.gz data.tar.gz )
 mkdir -p "$OUT"
-cp "$W/${PKG}_${VER}-2_${ARCH}.ipk" "$OUT/"
-ls -l "$OUT/${PKG}_${VER}-2_${ARCH}.ipk"
+cp "$W/${PKG}_${VER}-${PKGVER}_${ARCH}.ipk" "$OUT/"
+ls -l "$OUT/${PKG}_${VER}-${PKGVER}_${ARCH}.ipk"

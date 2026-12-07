@@ -181,18 +181,18 @@ SHA256sum: 2326969f420dea7caf1cae1c7276c01b75695907b29fe86a162be806da505d5b
 Description: OpenSSL 1.0.2u + Debian LTS security backports (CVE-2020-1968/1971, CVE-2021-23840/23841/3712, CVE-2022-0778) for NSB-3NR
 
 Package: quickjs-ng
-Version: 0.18.0-2
+Version: 0.18.0-3
 Depends: musl-runtime
 Section: utils
 Priority: optional
 Maintainer: nsmr0604
 Architecture: arm_cortex-a9_neon
 Installed-Size: 2152
-Filename: bin/quickjs-ng_0.18.0-2_arm_cortex-a9_neon.ipk
+Filename: bin/quickjs-ng_0.18.0-3_arm_cortex-a9_neon.ipk
 Size: 1122606
-MD5sum: bc1db0d1ef229cb683625992964b9767
-SHA256sum: 4848bfba80847ffbe030e09de70ac629d3c7ef13b73d4f8dd8c59a020f75cb49
-Description: QuickJS-ng 0.18.0 (dynamic musl ARM, libatomic static). qjs/qjsc in /opt/bin; use --std for std/os/bjson.
+MD5sum: ad542fbadb05f1a0553ea3ac99372bc2
+SHA256sum: 6be61fcb5ad71a62bcafd58dbde917fa4a3038c917ff0cd767a03e433a909963
+Description: QuickJS-ng 0.18.0 (dynamic musl ARM, libatomic static) in /usr/bin; use --std for std/os/bjson.
 
 Package: tailscale
 Version: 1.106.4-4
