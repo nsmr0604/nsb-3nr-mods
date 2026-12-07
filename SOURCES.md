@@ -14,7 +14,7 @@
 | `musl-openssl` 3.5.10-1 | OpenSSL 3.5.10 (LTS) + GCC 11.2.1 `libatomic` | Apache-2.0 / GPLv3 + GCC Runtime Library Exception | なし | `musl-openssl/build.sh` |
 | `openssh-modern` 10.2p1-2 | OpenSSH 10.2p1 portable (openbsd.org) + OpenSSL 3.5.4 | ISC/BSD | なし | `musl/build-openssh.sh` |
 | `musl-tools` 1.0-4 | busybox 1.36.1 (GPLv2) / bash 5.2 (GPLv3) / curl 8.11.1 (curl) | 同左 | なし（bash はビルド時の `ar d strtoimax.o` のみ） | `musl/build-opt.sh` |
-| `tailscale` 1.106.4-4 | Tailscale 1.106.4 公式 static (arm) | BSD-3-Clause | なし（`strip` のみ。init に socket/pid の後始末と起動待ちを追加） | `tailscale/pack.sh` |
+| `tailscale` 1.106.4-5 | Tailscale 1.106.4 公式 static (arm) | BSD-3-Clause | なし（配置を `/usr/bin`・`/usr/sbin`、状態を `/etc/tailscale` に変更） | `tailscale/pack.sh` |
 | `nasmiruagentD` 1.0-2 | 本リポジトリのスタブ（NASみる無効化） | MIT | ― | `nasmiru/pack.sh` |
 | `musl-runtime` 1.2.5-1 | musl 1.2.5（クロスツールチェーン付属の `libc.so`） | MIT | なし | ツールチェーン由来 |
 | `idle3-tools` 0.9.1-1 | idle3-tools 0.9.1 (sourceforge) | GPLv3 | なし（`LDFLAGS=-static` のみ） | `idle3/build-idle3.sh` |

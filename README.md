@@ -35,8 +35,8 @@ Elecom **NSB-3NR** (Cortina CS752x / ARMv7 Cortex-A9 / OpenWrt 系 / uClibc 0.9.
 | `nginx` | 1.28.0-1 | nginx 1.28.0（SSL + HTTP/2、OpenSSL 3.5.4 静的）。既存 0.7.67 を upgrade |
 | `musl-nginx` | 1.28.0-1 | nginx 1.28.0 の `/opt` 版。`musl-openssl` に動的リンク（`/opt/sbin/nginx`） |
 | `musl-openssl` | 3.5.10-1 | OpenSSL 3.5.10 LTS の共有ライブラリ（`/usr/local/lib`）+ `/opt/bin/openssl` |
-| `tailscale` | 1.106.4-4 | Tailscale 1.106.4 公式 static (arm)。`/opt/bin` に配置、TUN 使用 |
-| `luci-app-tailscale` | 1.0-2 | LuCI (880) の Tailscale メニュー。状態・端末一覧・設定・ログ・再起動/接続/切断 |
+| `tailscale` | 1.106.4-5 | Tailscale 1.106.4 公式 static (arm)。`/usr/bin` + `/usr/sbin`、状態は `/etc/tailscale`（/opt 非依存） |
+| `luci-app-tailscale` | 1.0-3 | LuCI (880) の Tailscale メニュー。状態・端末一覧・設定・ログ・再起動/接続/切断 |
 | `nasmiruagentD` | 1.0-2 | NASみるエージェントを無効化する同名・上位版パッケージ（自前スタブ） |
 | `openssh-modern` | 10.2p1-2 | OpenSSH 10.2p1（musl 静的）。**2222 で起動**、ビルトインは 22 のまま |
 | `musl-tools` | 1.0-4 | busybox 1.36.1 / bash 5.2 / curl 8.11.1 を `/opt/bin` に |
