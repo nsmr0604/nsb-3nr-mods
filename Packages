@@ -26,6 +26,20 @@ MD5sum: fee5781de8dd2e4b11346156773e0ee4
 SHA256sum: eafd49732ca83b44063e9ef2503216998b6c27a6828923859d8507f3afdbbe02
 Description: idle3ctl (idle3-tools 0.9.1, musl static): read/disable WD IntelliPark idle3 timer. Read-only use recommended.
 
+Package: libatomic
+Version: 1.0-1
+Depends: musl-runtime
+Section: libs
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 36
+Filename: bin/libatomic_1.0-1_arm_cortex-a9_neon.ipk
+Size: 6890
+MD5sum: 007e947c826d52a25d38f90232779be5
+SHA256sum: bffde1e7659315cee8412be51711d77532a564c4d4361b28f55bf545961e2dbf
+Description: GCC 11.2.1 libatomic runtime (musl armhf) in /opt/lib; needed by quickjs-ng and python3.
+
 Package: libbz2
 Version: 1.0.8-1
 Depends: musl-runtime
@@ -125,32 +139,32 @@ SHA256sum: 7f5a1c505dafaeaf36eb5d236dd2c7bb08f0dee781b178332d8b177abddfcc4f
 Description: SQLite 3.50.4 shared library for musl (/opt/lib). Named musl-libsqlite3 to avoid the vendor libsqlite3.
 
 Package: musl-nginx
-Version: 1.28.0-1
+Version: 1.28.0-2
 Depends: musl-openssl
 Section: net
 Priority: optional
 Maintainer: nsmr0604
 Architecture: arm_cortex-a9_neon
-Installed-Size: 1256
-Filename: bin/musl-nginx_1.28.0-1_arm_cortex-a9_neon.ipk
-Size: 574888
-MD5sum: 3567089350757d94477be101534b57c9
-SHA256sum: 488324d7691a52caeed2a9a80029e62106c81e1a6cd2b459e193f38dc00c22de
-Description: nginx 1.28.0 for /opt (dynamic OpenSSL 3.5 shared; config is shared with /etc/nginx)
+Installed-Size: 1540
+Filename: bin/musl-nginx_1.28.0-2_arm_cortex-a9_neon.ipk
+Size: 697988
+MD5sum: d049c991967d6e05080e25e0520b106f
+SHA256sum: ca8b80e722f1822924a29465ff3c8597950955d174c10fade3c275c933c743a5
+Description: nginx 1.28.0 for /opt (dynamic OpenSSL 3.5 shared; config shared with /etc/nginx)
 
 Package: musl-openssl
-Version: 3.5.10-2
-Depends: musl-runtime
+Version: 3.5.10-4
+Depends: musl-runtime, libatomic
 Section: libs
 Priority: optional
 Maintainer: nsmr0604
 Architecture: arm_cortex-a9_neon
-Installed-Size: 5324
-Filename: bin/musl-openssl_3.5.10-2_arm_cortex-a9_neon.ipk
-Size: 2490178
-MD5sum: 4827caa3a28ff223b327732d57893585
-SHA256sum: 7ee781af0f63b37c846524aa5b859055eb73d7c37c6cd3445d84dd4f1302bf63
-Description: OpenSSL 3.5.10 (LTS) shared libs for musl (/usr/local/lib) + /opt/bin/openssl
+Installed-Size: 5232
+Filename: bin/musl-openssl_3.5.10-4_arm_cortex-a9_neon.ipk
+Size: 2458348
+MD5sum: 2071723f1c98fe6d600c7e579e8b9d8e
+SHA256sum: 456344c962e1d2c262d4e85fba641b30b45873bb9aeed1e8007b4473401fa1ac
+Description: OpenSSL 3.5.10 LTS shared libs (musl armhf, /opt/lib) + /opt/bin/openssl. Built with OpenWrt-style options (no-engine, no-comp).
 
 Package: musl-runtime
 Version: 1.2.5-1
@@ -167,18 +181,18 @@ SHA256sum: 44ce5fba6ec22c092ac728dbd2121f711a7a02d20d11e5dad69827e76c0c2f06
 Description: musl libc runtime (ld-musl-armhf.so.1 + libc.so) for dynamically linked musl binaries
 
 Package: musl-tools
-Version: 1.0-4
-Depends: musl-runtime
+Version: 1.0-5
+Depends: musl-runtime, musl-openssl
 Section: utils
 Priority: optional
 Maintainer: nsmr0604
 Architecture: arm_cortex-a9_neon
-Installed-Size: 8036
-Filename: bin/musl-tools_1.0-4_arm_cortex-a9_neon.ipk
-Size: 3923936
-MD5sum: 86b35a21fa6084b13182adea992951ee
-SHA256sum: efde7e229672f09ea6e0d1c59c271b0b77c8041fee1aff4f148909fc038627f3
-Description: musl builds of busybox 1.36.1, bash 5.2 and curl 8.11.1 (OpenSSL 3.5.4) installed under /opt
+Installed-Size: 3724
+Filename: bin/musl-tools_1.0-5_arm_cortex-a9_neon.ipk
+Size: 2008276
+MD5sum: 82149911979928906a1375e4f583e188
+SHA256sum: f344cff32bed4ad460cc21aeebb4e8fd2cf2c7736802c8fbb65b59457de179e1
+Description: musl builds of busybox 1.36.1, bash 5.2 and curl 8.11.1 (libssl 3.5.10) installed under /opt; OpenWrt-style cross settings
 
 Package: nasmiruagentD
 Version: 1.0-2
@@ -195,32 +209,32 @@ SHA256sum: b0ac2ecc01dfe75eac355cf9383803db33deb7d5cea152f2c8bb8ed6dfd7c456
 Description: Disables the NASmiru agent (drop-in replacement for nasmiruagentD 1.0-1)
 
 Package: nginx
-Version: 1.28.0-1
+Version: 1.28.0-2
 Depends: 
 Section: net
 Priority: optional
 Maintainer: nsmr0604
 Architecture: arm_cortex-a9_neon
-Installed-Size: 10412
-Filename: bin/nginx_1.28.0-1_arm_cortex-a9_neon.ipk
-Size: 4727538
-MD5sum: d4c0dc77775f96f68ce49b2fe900a82e
-SHA256sum: 0cf3b18e14b336ad30c894968adfeea01fa91739f7285b65edf1ca845ef4bd94
-Description: nginx 1.28.0 static musl build with http_ssl and http_v2, OpenSSL 3.5.4, PCRE2 10.45, zlib 1.3.1
+Installed-Size: 11032
+Filename: bin/nginx_1.28.0-2_arm_cortex-a9_neon.ipk
+Size: 4989608
+MD5sum: 374b04d7832a4e66670c5e31e980aee0
+SHA256sum: ed56d05ad9fa05ba8fc87778168855a359d99e7a6ab24d42a3b86f45c5460af1
+Description: nginx 1.28.0 static musl build with http_ssl and http_v2, OpenSSL 3.5.10, PCRE2 10.45 JIT, zlib 1.3.1; OpenWrt-style modules
 
 Package: openssh-modern
-Version: 10.2p1-2
+Version: 10.2p1-3
 Depends: 
 Section: net
 Priority: optional
 Maintainer: nsmr0604
 Architecture: arm_cortex-a9_neon
-Installed-Size: 14924
-Filename: bin/openssh-modern_10.2p1-2_arm_cortex-a9_neon.ipk
-Size: 7228584
-MD5sum: e445ec139d43018efeac50ea76ee1d02
-SHA256sum: b0fac5769565e02a93c71a7d45712b2e97544a2e6847ce5cb3cb03530a00bf06
-Description: OpenSSH 10.2p1 (musl static + OpenSSL 3.5.4) on 2222; builtin sshd keeps 22 (dual mode)
+Installed-Size: 14864
+Filename: bin/openssh-modern_10.2p1-3_arm_cortex-a9_neon.ipk
+Size: 7235952
+MD5sum: dc7920384e0ce7d497ca85f43d616568
+SHA256sum: 23d57fcc06ac677b5d28fe7ffd50fbd818ca59e128b10b537f9313747354816a
+Description: OpenSSH 10.2p1 (musl static + OpenSSL 3.5.10) under /opt; OpenWrt-style configure (no utmp/wtmp/lastlog, stack protector)
 
 Package: openssl-uclibc-bp
 Version: 1.0.2u-2
@@ -237,32 +251,32 @@ SHA256sum: 2326969f420dea7caf1cae1c7276c01b75695907b29fe86a162be806da505d5b
 Description: OpenSSL 1.0.2u + Debian LTS security backports (CVE-2020-1968/1971, CVE-2021-23840/23841/3712, CVE-2022-0778) for NSB-3NR
 
 Package: python3
-Version: 3.14.10-2
-Depends: musl-runtime, libffi, musl-libsqlite3, liblzma, libbz2
+Version: 3.14.10-3
+Depends: musl-runtime, libatomic, libffi, musl-libsqlite3, liblzma, libbz2
 Section: utils
 Priority: optional
 Maintainer: nsmr0604
 Architecture: arm_cortex-a9_neon
 Installed-Size: 83448
-Filename: bin/python3_3.14.10-2_arm_cortex-a9_neon.ipk
-Size: 30902070
-MD5sum: 9207a16edff03136f0d5472ac7090ef3
-SHA256sum: 48c9a2e61fe8d2a4f3d9c22fdad370fabcd1a35eefa04f9bc3135da5fecf41fe
+Filename: bin/python3_3.14.10-3_arm_cortex-a9_neon.ipk
+Size: 30902086
+MD5sum: 825906c80491690fc235e5812cd2b8a6
+SHA256sum: 19923b0169286d1ea76239c868adcd4e2e39ecb5e97231c824da43b3e1fc486b
 Description: CPython 3.14.10 (musl armhf, built with OpenWrt patches). python3/pip/venv in /opt, no glibc.
 
 Package: quickjs-ng
-Version: 0.18.0-5
-Depends: musl-runtime, musl-openssl
+Version: 0.18.0-6
+Depends: musl-runtime, libatomic
 Section: utils
 Priority: optional
 Maintainer: nsmr0604
 Architecture: arm_cortex-a9_neon
-Installed-Size: 2152
-Filename: bin/quickjs-ng_0.18.0-5_arm_cortex-a9_neon.ipk
-Size: 1122150
-MD5sum: c492be55e3c884638ccdcb381856f13e
-SHA256sum: d64c0e7f10a268657e52066327b154cc688e9ab4e695c3a6a73291c5b3dd1efa
-Description: QuickJS-ng 0.18.0 (dynamic musl ARM, libatomic static) in /opt/bin; use --std for std/os/bjson.
+Installed-Size: 2168
+Filename: bin/quickjs-ng_0.18.0-6_arm_cortex-a9_neon.ipk
+Size: 1139760
+MD5sum: 2ac51e4af9399780a49e1b940653d441
+SHA256sum: d2a486ee961e60049314ba08bd1f6505bf4df17eb099290db2c57f19ccbebf3f
+Description: QuickJS-ng 0.18.0 (dynamic musl ARM, /opt/bin). std/os/bjson enabled by default.
 
 Package: tailscale
 Version: 1.106.4-7
