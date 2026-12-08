@@ -6,10 +6,10 @@
 | | `nginx`（静的） | `musl-nginx`（本パッケージ） |
 |---|---|---|
 | 実行ファイル | `/usr/sbin/nginx` | `/opt/sbin/nginx` |
-| OpenSSL | 静的 3.5.4 を内包 | 動的 3.5.10（`musl-openssl`） |
+| OpenSSL | 静的 3.5.10 を内包 | 動的 3.5.10（`musl-openssl`） |
 | NEEDED | `libc.so` のみ | `libssl.so.3` / `libcrypto.so.3` / `libc.so` |
-| バイナリ | 10.6MB | 1.26MB |
-| ipk | 4.6MB | 562KB |
+| バイナリ | 11MB | 1.2MB |
+| ipk | 4.8MB | 682KB |
 | /opt 依存 | なし | あり |
 
 設定は**共通**（`/etc/nginx/nginx.conf`）。pid も `/tmp/nginx/pid` で共通なので排他。
@@ -45,7 +45,7 @@ configure の要点:
 
 - `--sbin-path=/opt/sbin/nginx`、`--conf-path=/etc/nginx/nginx.conf` は既存設定を共有
 - `--with-cc-opt=-I<shared>/include`
-- `--with-ld-opt="-L<shared>/lib -Wl,-rpath,/usr/local/lib"`（`-static` を付けない）
+- `--with-ld-opt="-L<shared>/lib -Wl,-rpath,/opt/lib"`（`-static` を付けない）
 - PCRE2 / zlib はソースディレクトリ指定で静的ビルド
 
 ## 実測 (2026-12-07)

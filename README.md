@@ -11,9 +11,10 @@ Elecom **NSB-3NR** (Cortina CS752x / ARMv7 Cortex-A9 / OpenWrt 系 / uClibc 0.9.
 
 | パス | 内容 |
 |---|---|
-| `nginx-1.28/` | **nginx 1.28.0 + OpenSSL 3.5.4 の静的ビルドと ipk 化**（TLS + HTTP/2） |
+| `nginx-1.28/` | **nginx 1.28.0 + OpenSSL 3.5.10 の静的ビルドと ipk 化**（TLS + HTTP/2 + PCRE2 JIT） |
 | `musl-nginx/` | **nginx 1.28.0 の /opt 版**。`musl-openssl` に動的リンクし、`/opt/sbin/nginx` に配置 |
-| `musl-openssl/` | **OpenSSL 3.5.10 LTS の共有ライブラリ**。`/usr/local/lib` に置き `/opt/bin/openssl` を提供 |
+| `musl-openssl/` | **OpenSSL 3.5.10 LTS の共有ライブラリ**。`/opt/lib` に置き `/opt/bin/openssl` を提供 |
+| `libatomic/` | **GCC libatomic** を `/opt/lib` に置く独立パッケージ（quickjs-ng / python3 が使用） |
 | `tailscale/` | **Tailscale 1.106.4 公式 static (arm)** を `/opt` に配置（カーネル TUN 使用） |
 | `nasmiru/` | **NASみるエージェントを無効化する同名パッケージ**（`nasmiruagentD` 1.0-2、自前スタブ） |
 | `musl/` | **musl 静的スタック**（OpenSSH 10.2p1 / busybox 1.36.1 / bash 5.2 / curl 8.11.1）のビルドと ipk 化 |
