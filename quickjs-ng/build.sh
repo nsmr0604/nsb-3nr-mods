@@ -1,20 +1,20 @@
 #!/bin/bash
 # quickjs-ng を musl ARM 向けに「動的」ビルドして ipk にする
 #  - libc は /lib/ld-musl-armhf.so.1 (musl-runtime) に動的リンク
-#  - libatomic も動的 (/opt/lib/libatomic.so.1, musl-openssl 提供)。
-#    /etc/ld-musl-armhf.path に /opt/lib を入れて解決する
-#  - 配置は管理用の /opt/bin
+#  - libatomic は libatomic パッケージ (/opt/lib) から動的リンク
+#  - OpenWrt の lang/quickjs に合わせ -D_GNU_SOURCE を付与、ARM 向けに最適化
 set -euo pipefail
 
 VER=0.18.0
 TAG=v${VER}
-PKGVER=5
+PKGVER=6
 CROSS=/root/opt/cross/arm-linux-musleabihf-cross/bin/arm-linux-musleabihf-
 SRC=${SRC:-/root/opt/quickjs-ng/quickjs-${TAG}}
 HERE=$(cd "$(dirname "$0")" && pwd)
 OUT=${OUT:-$HERE/../feed/bin}
 PKG=quickjs-ng
 ARCH=arm_cortex-a9_neon
+CFLAGS_ARM="-O2 -pipe -mcpu=cortex-a9 -mfpu=neon -mfloat-abi=hard -fno-common -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64"
 
 [ -x "${CROSS}gcc" ] || { echo "cross gcc がありません" >&2; exit 1; }
 
@@ -34,15 +34,15 @@ cmake -B build-dyn \
   -DCMAKE_SYSTEM_PROCESSOR=arm \
   -DCMAKE_C_COMPILER="${CROSS}gcc" \
   -DCMAKE_BUILD_TYPE=Release \
+  -DCMAKE_C_FLAGS="$CFLAGS_ARM" \
   -DCMAKE_C_STANDARD_LIBRARIES="-latomic" \
   -DQJS_BUILD_EXAMPLES=OFF
-cmake --build build-dyn -j2
+cmake --build build-dyn -j1
 "${CROSS}strip" build-dyn/qjs build-dyn/qjsc
 readelf -l build-dyn/qjs | grep -A1 INTERP
 readelf -d build-dyn/qjs | grep NEEDED
 
-W=/tmp/pkg-${PKG}
-rm -rf "$W"
+W=$(mktemp -d /tmp/pkg-qjs.XXXXXX)
 mkdir -p "$W/data/opt/bin" "$W/control"
 cp build-dyn/qjs build-dyn/qjsc "$W/data/opt/bin/"
 chmod 0755 "$W/data/opt/bin/qjs" "$W/data/opt/bin/qjsc"
@@ -51,14 +51,14 @@ SZ=$(du -sk "$W/data" | awk '{print $1}')
 cat > "$W/control/control" <<EOF
 Package: ${PKG}
 Version: ${VER}-${PKGVER}
-Depends: musl-runtime, musl-openssl
+Depends: musl-runtime, libatomic
 Source: https://github.com/quickjs-ng/quickjs
 Section: utils
 Priority: optional
 Maintainer: nsmr0604
 Architecture: ${ARCH}
 Installed-Size: ${SZ}
-Description: QuickJS-ng ${VER} (dynamic musl ARM, libatomic static) in /opt/bin; use --std for std/os/bjson.
+Description: QuickJS-ng ${VER} (dynamic musl ARM, /opt/bin). std/os/bjson enabled by default.
 EOF
 cat > "$W/control/postinst" <<'EOF'
 #!/bin/sh
@@ -71,4 +71,6 @@ chmod 0755 "$W/control/postinst"
 ( cd "$W" && echo 2.0 > debian-binary && ar rc "${PKG}_${VER}-${PKGVER}_${ARCH}.ipk" debian-binary control.tar.gz data.tar.gz )
 mkdir -p "$OUT"
 cp "$W/${PKG}_${VER}-${PKGVER}_${ARCH}.ipk" "$OUT/"
+rm -rf "$W"
+rm -f "$OUT/${PKG}_${VER}-5_${ARCH}.ipk"
 ls -l "$OUT/${PKG}_${VER}-${PKGVER}_${ARCH}.ipk"

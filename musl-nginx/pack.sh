@@ -64,7 +64,7 @@ chmod 0755 "$P/files/opt/etc/init.d/nginx-opt"
 
 cat > "$P/meta" <<'EOF'
 PKG_NAME=musl-nginx
-PKG_VERSION=1.28.0-1
+PKG_VERSION=1.28.0-2
 PKG_ARCH=arm_cortex-a9_neon
 PKG_SECTION=net
 PKG_PRIORITY=optional

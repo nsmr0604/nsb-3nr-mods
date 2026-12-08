@@ -1,10 +1,11 @@
 #!/bin/bash
 # /opt 配備物を opkg 用 .ipk にまとめる (WSL 内で組み立て)
+#   前提: build-openssh.sh / build-opt.sh 実行済み
 set -euo pipefail
+HERE=$(cd "$(dirname "$0")" && pwd)
 W=/root/nb
-OUT=/root/ipk-out
+OUT=${OUT:-$HERE/../feed/bin}
 mkdir -p "$OUT"
-rm -rf /root/pkg-musl-runtime /root/pkg-musl-tools /root/pkg-openssh-modern
 
 mk() {
   local name=$1
@@ -13,26 +14,9 @@ mk() {
   cp -f "/root/pkg-$name/out/"*.ipk "$OUT/"
 }
 
-# ---------- musl-runtime ----------
-P=/root/pkg-musl-runtime
-mkdir -p "$P/files/lib"
-cp -fL /root/opt/cross/arm-linux-musleabihf-cross/arm-linux-musleabihf/lib/libc.so "$P/files/lib/ld-musl-armhf.so.1"
-cp -fL /root/opt/cross/arm-linux-musleabihf-cross/arm-linux-musleabihf/lib/libc.so "$P/files/lib/libc.so"
-chmod 0755 "$P/files/lib/"*
-cat > "$P/meta" <<'EOF'
-PKG_NAME=musl-runtime
-PKG_VERSION=1.2.5-1
-PKG_ARCH=arm_cortex-a9_neon
-PKG_SECTION=libs
-PKG_PRIORITY=optional
-PKG_MAINTAINER=nsmr0604
-PKG_DEPENDS=
-PKG_PROVIDES=
-PKG_DESC="musl libc runtime (ld-musl-armhf.so.1 + libc.so) for dynamically linked musl binaries"
-EOF
-
 # ---------- musl-tools ----------
 P=/root/pkg-musl-tools
+rm -rf "$P"
 mkdir -p "$P/files/opt/bin" "$P/files/etc/profile.d"
 cp -f "$W/opt-stage/bin/busybox" "$P/files/opt/bin/busybox"
 cp -f "$W/opt-stage/bin/bash" "$P/files/opt/bin/bash"
@@ -69,20 +53,25 @@ cat > "$P/conffiles" <<'EOF'
 EOF
 cat > "$P/meta" <<'EOF'
 PKG_NAME=musl-tools
-PKG_VERSION=1.0-1
+PKG_VERSION=1.0-5
 PKG_ARCH=arm_cortex-a9_neon
 PKG_SECTION=utils
 PKG_PRIORITY=optional
 PKG_MAINTAINER=nsmr0604
-PKG_DEPENDS=musl-runtime
+PKG_DEPENDS="musl-runtime, musl-openssl"
 PKG_PROVIDES=
-PKG_DESC="musl builds of busybox 1.36.1, bash 5.2 and curl 8.11.1 (OpenSSL 3.5.4) installed under /opt"
+PKG_DESC="musl builds of busybox 1.36.1, bash 5.2 and curl 8.11.1 (libssl 3.5.10) installed under /opt; OpenWrt-style cross settings"
 EOF
 
 # ---------- openssh-modern ----------
 P=/root/pkg-openssh-modern
-mkdir -p "$P/files"
-cp -a "$W/openssh-root/opt" "$P/files/"
+rm -rf "$P"
+mkdir -p "$P/files/opt/openssh/sbin" "$P/files/opt/openssh/bin" "$P/files/opt/openssh/libexec"
+cp -a "$W/openssh-root/opt/openssh/sbin/sshd" "$P/files/opt/openssh/sbin/"
+cp -a "$W/openssh-root/opt/openssh/bin/ssh-keygen" "$P/files/opt/openssh/bin/"
+for f in sshd-auth sshd-session sftp-server; do
+  cp -a "$W/openssh-root/opt/openssh/libexec/$f" "$P/files/opt/openssh/libexec/"
+done
 cat > "$P/postinst" <<'EOF'
 #!/bin/sh
 # sshd を OpenSSH 10 (musl 静的) に切り替える
@@ -113,26 +102,23 @@ EOF
 chmod 0755 "$P/postinst"
 cat > "$P/meta" <<'EOF'
 PKG_NAME=openssh-modern
-PKG_VERSION=10.2p1-1
+PKG_VERSION=10.2p1-3
 PKG_ARCH=arm_cortex-a9_neon
 PKG_SECTION=net
 PKG_PRIORITY=optional
 PKG_MAINTAINER=nsmr0604
 PKG_DEPENDS=
 PKG_PROVIDES=openssh-server
-PKG_DESC="OpenSSH 10.2p1 (musl static + OpenSSL 3.5.4) under /opt; postinst points /etc/init.d/sshd at it"
+PKG_DESC="OpenSSH 10.2p1 (musl static + OpenSSL 3.5.10) under /opt; OpenWrt-style configure (no utmp/wtmp/lastlog, stack protector)"
 EOF
 
-mk musl-runtime
 mk musl-tools
 mk openssh-modern
 
+# 旧版を掃除
+rm -f "$OUT/musl-tools_1.0-4_arm_cortex-a9_neon.ipk" \
+      "$OUT/openssh-modern_10.2p1-2_arm_cortex-a9_neon.ipk"
+
 echo "=== 成果物 ==="
-ls -lh "$OUT"
-rm -rf /mnt/v/NAS/ipk-build/packages/musl-runtime /mnt/v/NAS/ipk-build/packages/musl-tools /mnt/v/NAS/ipk-build/packages/openssh-modern
-mkdir -p /mnt/v/NAS/ipk-build/packages/musl-runtime /mnt/v/NAS/ipk-build/packages/musl-tools /mnt/v/NAS/ipk-build/packages/openssh-modern
-cp -f "$OUT"/musl-runtime_*.ipk /mnt/v/NAS/ipk-build/packages/musl-runtime/
-cp -f "$OUT"/musl-tools_*.ipk /mnt/v/NAS/ipk-build/packages/musl-tools/
-cp -f "$OUT"/openssh-modern_*.ipk /mnt/v/NAS/ipk-build/packages/openssh-modern/
-ls -lh /mnt/v/NAS/ipk-build/packages/*/*.ipk
+ls -lh "$OUT"/musl-tools_*.ipk "$OUT"/openssh-modern_*.ipk
 echo BUILD_IPK_OK

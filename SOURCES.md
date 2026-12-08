@@ -9,11 +9,12 @@
 
 | パッケージ | 上流 / 版 | ライセンス | 改変 | ビルド |
 |---|---|---|---|---|
-| `nginx` 1.28.0-1 | nginx 1.28.0 (nginx.org) + OpenSSL 3.5.4 + PCRE2 10.45 + zlib 1.3.1 | BSD-2-Clause | なし（configure のみ） | `nginx-1.28/build-nginx.sh` |
-| `musl-nginx` 1.28.0-1 | nginx 1.28.0 + OpenSSL 3.5.10（共有） + PCRE2 10.45 + zlib 1.3.1 | BSD-2-Clause / Apache-2.0 | なし | `musl-nginx/build.sh` |
-| `musl-openssl` 3.5.10-2 | OpenSSL 3.5.10 (LTS) + GCC 11.2.1 `libatomic` | Apache-2.0 / GPLv3 + GCC Runtime Library Exception | なし | `musl-openssl/build.sh` |
-| `openssh-modern` 10.2p1-2 | OpenSSH 10.2p1 portable (openbsd.org) + OpenSSL 3.5.4 | ISC/BSD | なし | `musl/build-openssh.sh` |
-| `musl-tools` 1.0-4 | busybox 1.36.1 (GPLv2) / bash 5.2 (GPLv3) / curl 8.11.1 (curl) | 同左 | なし（bash はビルド時の `ar d strtoimax.o` のみ） | `musl/build-opt.sh` |
+| `nginx` 1.28.0-2 | nginx 1.28.0 (nginx.org) + OpenSSL 3.5.10 + PCRE2 10.45 (JIT) + zlib 1.3.1 | BSD-2-Clause | なし（configure のみ） | `nginx-1.28/build-nginx.sh` |
+| `musl-nginx` 1.28.0-2 | nginx 1.28.0 + OpenSSL 3.5.10（共有） + PCRE2 10.45 (JIT) + zlib 1.3.1 | BSD-2-Clause / Apache-2.0 | なし | `musl-nginx/build.sh` |
+| `musl-openssl` 3.5.10-4 | OpenSSL 3.5.10 (LTS) | Apache-2.0 | なし（`no-engine` / `no-legacy` / `no-tests`） | `musl-openssl/build.sh` |
+| `libatomic` 1.0-1 | GCC 11.2.1 の `libatomic.so.1` | GPLv3 + GCC Runtime Library Exception | なし | `libatomic/pack.sh` |
+| `openssh-modern` 10.2p1-3 | OpenSSH 10.2p1 portable (openbsd.org) + OpenSSL 3.5.10 | ISC/BSD | なし（OpenWrt 相当の configure） | `musl/build-openssh.sh` |
+| `musl-tools` 1.0-5 | busybox 1.36.1 (GPLv2) / bash 5.2 (GPLv3) / curl 8.11.1 (curl) | 同左 | なし（bash はビルド時の `ar d strtoimax.o` のみ） | `musl/build-opt.sh` |
 | `tailscale` 1.106.4-7 | Tailscale 1.106.4 公式 static (arm) | BSD-3-Clause | なし（バイナリ `/opt/bin`、状態 `/etc/tailscale`、socket/log は `/var`） | `tailscale/pack.sh` |
 | `nasmiruagentD` 1.0-2 | 本リポジトリのスタブ（NASみる無効化） | MIT | ― | `nasmiru/pack.sh` |
 | `musl-runtime` 1.2.5-1 | musl 1.2.5（クロスツールチェーン付属の `libc.so`） | MIT | なし | ツールチェーン由来 |
@@ -23,12 +24,12 @@
 | `luci-i18n-japanese` 1.0-2 | 端末の `*.en.lmo` から msgid を抽出し、LuCI 公式 `base.ja.po` (0.11.1) の訳をハッシュで突き合わせ。残りは本リポジトリで翻訳 | Apache-2.0 (LuCI 由来) | 訳文のみ（コード改変なし） | `analysis/luci/build_ja.py` (V:\NAS) |
 | `luci-theme-nas` 1.0-1 | LuCI 0.11 の `themes/openwrt.org` を基に、レスポンシブ CSS とモバイル用 JS を新規作成 | Apache-2.0 (LuCI 由来) | header/footer の改変 + 新規 CSS/JS | `analysis/theme/build_ipk.sh` (V:\NAS) |
 | `luci-app-tailscale` 1.0-5 | 公式 `luci-app-tailscale` の機能を LuCI 0.11 向けに Lua/CBI で再実装 | Apache-2.0 (LuCI 由来) | 新規実装（公式 JS 版の移植） | `analysis/tailscale/build_ipk.sh` (V:\NAS) |
-| `python3` 3.14.10-2 | OpenWrt packages `lang/python/python3` 3.14.10 + python.org (musl armhf) | PSF-2.0 | OpenWrt の 7 パッチ適用、strip + テスト削除 | `python3/package.sh` |
+| `python3` 3.14.10-3 | OpenWrt packages `lang/python/python3` 3.14.10 + python.org (musl armhf) | PSF-2.0 | OpenWrt の 7 パッチ適用、strip + テスト削除 | `python3/package.sh` |
 | `musl-libsqlite3` 3.50.4-1 | SQLite 3.50.4 amalgamation (sqlite.org) | Public Domain | なし（musl クロスビルド） | `python3/deps.sh` + `pack-libs.sh` |
 | `libffi` 3.4.6-1 | libffi 3.4.6 (github.com/libffi/libffi) | MIT | なし | 同上 |
 | `liblzma` 5.6.4-1 | XZ Utils 5.6.4 (tukaani.org) | 0BSD / LGPL-2.1 | なし | 同上 |
 | `libbz2` 1.0.8-1 | bzip2 1.0.8 (sourceware.org) | BSD-like | なし | 同上 |
-| `quickjs-ng` 0.18.0-5 | quickjs-ng 0.18.0 (github.com/quickjs-ng/quickjs) | MIT | `qjs.c` の `load_std` 既定を 1 に変更（std/os/bjson を既定で有効） | `quickjs-ng/build.sh` |
+| `quickjs-ng` 0.18.0-6 | quickjs-ng 0.18.0 (github.com/quickjs-ng/quickjs) | MIT | `qjs.c` の `load_std` 既定を 1 に変更（std/os/bjson を既定で有効） | `quickjs-ng/build.sh` |
 
 ## 上流 tarball とハッシュ (SHA-256)
 

@@ -1,51 +1,61 @@
 #!/bin/bash
 # ビルド済み staging から musl-openssl.ipk を作る
 #   前提: build.sh 実行済み (<work>/ssl-shared)
+#   ライブラリは /opt/lib に置く (musl の検索パスに登録済み)
 set -euo pipefail
 
 HERE=$(cd "$(dirname "$0")" && pwd)
 WORK=${WORK:-$HOME/nb}
 STAGE=$WORK/ssl-shared
-P=$WORK/pkg-musl-openssl
-OUTDIR=${OUTDIR:-$HERE/../ipk-build/packages/musl-openssl}
+OUT=${OUT:-$HERE/../feed/bin}
+ARCH=arm_cortex-a9_neon
+PKG=musl-openssl
+VER=3.5.10-4
 
 [ -d "$STAGE/opt/lib" ] || { echo "staging がありません: $STAGE" >&2; exit 1; }
 
-rm -rf "$P"
-mkdir -p "$P/files/usr/local/lib" "$P/files/opt/bin" "$P/files/opt/etc/ssl"
+P=$(mktemp -d /tmp/pkg-openssl.XXXXXX)
+mkdir -p "$P/data/opt/lib" "$P/data/opt/bin" "$P/data/opt/etc/ssl" "$P/control"
+cp -a "$STAGE/opt/lib/"libcrypto.so* "$P/data/opt/lib/"
+cp -a "$STAGE/opt/lib/"libssl.so* "$P/data/opt/lib/"
+cp -a "$STAGE/opt/bin/openssl" "$P/data/opt/bin/"
+cp -a "$STAGE/opt/etc/ssl/openssl.cnf" "$P/data/opt/etc/ssl/"
+chmod 0755 "$P/data/opt/bin/openssl"
 
-cp -a "$STAGE/opt/lib/"libcrypto.so* "$P/files/usr/local/lib/"
-cp -a "$STAGE/opt/lib/"libssl.so* "$P/files/usr/local/lib/"
-cp -a "$STAGE/opt/lib/"libatomic.so.1 "$P/files/usr/local/lib/"
-cp -a "$STAGE/opt/bin/openssl" "$P/files/opt/bin/openssl"
-cp -a "$STAGE/opt/etc/ssl/openssl.cnf" "$P/files/opt/etc/ssl/openssl.cnf"
-
-printf '/opt/etc/ssl/openssl.cnf\n' > "$P/conffiles"
-
-cat > "$P/meta" <<'EOF'
-PKG_NAME=musl-openssl
-PKG_VERSION=3.5.10-1
-PKG_ARCH=arm_cortex-a9_neon
-PKG_SECTION=libs
-PKG_PRIORITY=optional
-PKG_MAINTAINER=nsmr0604
-PKG_DEPENDS=musl-runtime
-PKG_PROVIDES=
-PKG_DESC="OpenSSL 3.5.10 (LTS) shared libs for musl (/usr/local/lib) + /opt/bin/openssl"
+SZ=$(du -sk "$P/data" | awk '{print $1}')
+cat > "$P/control/control" <<EOF
+Package: ${PKG}
+Version: ${VER}
+Depends: musl-runtime, libatomic
+Section: libs
+Priority: optional
+Maintainer: nsmr0604
+Architecture: ${ARCH}
+Installed-Size: ${SZ}
+Description: OpenSSL 3.5.10 LTS shared libs (musl armhf, /opt/lib) + /opt/bin/openssl. Built with OpenWrt-style options (no-engine, no-comp).
 EOF
-
-cat > "$P/postinst" <<'EOF'
+cat > "$P/control/postinst" <<'EOF'
 #!/bin/sh
-if [ -x /opt/bin/openssl ]; then
-  /opt/bin/openssl version 2>/dev/null | sed 's/^/musl-openssl: /'
+# musl のライブラリ検索パスに /opt/lib を追加 (既存の既定パスは維持)
+P=/etc/ld-musl-armhf.path
+if [ ! -f "$P" ]; then
+  echo "/lib:/opt/lib:/usr/local/lib:/usr/lib" > "$P"
+elif ! grep -q '/opt/lib' "$P"; then
+  sed -i 's#^#/opt/lib:#' "$P"
 fi
+[ -x /opt/bin/openssl ] && /opt/bin/openssl version 2>/dev/null | sed 's/^/musl-openssl: /'
 exit 0
 EOF
-chmod 0755 "$P/postinst"
+chmod 0755 "$P/control/postinst"
+printf '/opt/etc/ssl/openssl.cnf\n' > "$P/control/conffiles"
+chmod 0644 "$P/control/conffiles"
 
-rm -rf "$P/out"
-mkdir -p "$OUTDIR"
-sh "$HERE/../ipk-build/mkpkg.sh" "$P" "$P/out"
-cp -f "$P/out/"*.ipk "$OUTDIR/"
-ls -lh "$OUTDIR"/*.ipk
+( cd "$P/data" && tar czf ../data.tar.gz . )
+( cd "$P/control" && tar czf ../control.tar.gz . )
+( cd "$P" && echo 2.0 > debian-binary && ar rc "${PKG}_${VER}_${ARCH}.ipk" debian-binary control.tar.gz data.tar.gz )
+mkdir -p "$OUT"
+cp -f "$P/${PKG}_${VER}_${ARCH}.ipk" "$OUT/"
+rm -rf "$P"
+rm -f "$OUT/${PKG}_3.5.10-2_${ARCH}.ipk" "$OUT/${PKG}_3.5.10-3_${ARCH}.ipk"
+ls -lh "$OUT/${PKG}_${VER}_${ARCH}.ipk"
 echo PACK_OK
