@@ -23,8 +23,11 @@
 | `luci-i18n-japanese` 1.0-2 | 端末の `*.en.lmo` から msgid を抽出し、LuCI 公式 `base.ja.po` (0.11.1) の訳をハッシュで突き合わせ。残りは本リポジトリで翻訳 | Apache-2.0 (LuCI 由来) | 訳文のみ（コード改変なし） | `analysis/luci/build_ja.py` (V:\NAS) |
 | `luci-theme-nas` 1.0-1 | LuCI 0.11 の `themes/openwrt.org` を基に、レスポンシブ CSS とモバイル用 JS を新規作成 | Apache-2.0 (LuCI 由来) | header/footer の改変 + 新規 CSS/JS | `analysis/theme/build_ipk.sh` (V:\NAS) |
 | `luci-app-tailscale` 1.0-5 | 公式 `luci-app-tailscale` の機能を LuCI 0.11 向けに Lua/CBI で再実装 | Apache-2.0 (LuCI 由来) | 新規実装（公式 JS 版の移植） | `analysis/tailscale/build_ipk.sh` (V:\NAS) |
-| `glibc-runtime` 2.28-3 | Debian glibc 2.28 (armel) | LGPL-2.1 | なし（libc と static ldconfig を /opt に配置） | 抽出のみ |
-| `python3` 3.12.16-5 | python-build-standalone (CPython 3.12.16 / armv7-unknown-linux-gnueabi) | PSF-2.0 | strip + テスト削除 + RUNPATH 付与 | `analysis/python3/build5.sh` |
+| `python3` 3.14.10-2 | OpenWrt packages `lang/python/python3` 3.14.10 + python.org (musl armhf) | PSF-2.0 | OpenWrt の 7 パッチ適用、strip + テスト削除 | `analysis/python3/build6-musl.sh` (V:\NAS) |
+| `musl-libsqlite3` 3.50.4-1 | SQLite 3.50.4 amalgamation (sqlite.org) | Public Domain | なし（musl クロスビルド） | `analysis/pydeps-build.sh` + `build-libs.sh` |
+| `libffi` 3.4.6-1 | libffi 3.4.6 (github.com/libffi/libffi) | MIT | なし | 同上 |
+| `liblzma` 5.6.4-1 | XZ Utils 5.6.4 (tukaani.org) | 0BSD / LGPL-2.1 | なし | 同上 |
+| `libbz2` 1.0.8-1 | bzip2 1.0.8 (sourceware.org) | BSD-like | なし | 同上 |
 | `quickjs-ng` 0.18.0-5 | quickjs-ng 0.18.0 (github.com/quickjs-ng/quickjs) | MIT | `qjs.c` の `load_std` 既定を 1 に変更（std/os/bjson を既定で有効） | `quickjs-ng/build.sh` |
 
 ## 上流 tarball とハッシュ (SHA-256)

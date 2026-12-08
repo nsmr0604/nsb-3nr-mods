@@ -44,8 +44,11 @@ Elecom **NSB-3NR** (Cortina CS752x / ARMv7 Cortex-A9 / OpenWrt 系 / uClibc 0.9.
 | `idle3-tools` | 0.9.1-1 | `idle3ctl`（読み取り推奨） |
 | `openssl-uclibc-bp` | 1.0.2u-2 | システム libssl の soname 互換バックポート |
 | `hello-nas` | 1.0-1 | ipk ビルド確認用サンプル |
-| `glibc-runtime` | 2.28-3 | glibc armel (soft-float) を `/opt/glibc` に。ld.so.cache 登録 + `/lib/ld-linux.so.3` |
-| `python3` | 3.12.16-5 | CPython 3.12.16 (armv7 soft-float)。`/opt/bin/python3`、venv/pip 対応 |
+| `python3` | 3.14.10-2 | CPython 3.14.10 (musl armhf, OpenWrt レシピ + 依存 .so)。`/opt/bin/python3`、venv/pip 対応 |
+| `musl-libsqlite3` | 3.50.4-1 | SQLite 3.50.4 の共有ライブラリ (musl、`/opt/lib`) |
+| `libffi` | 3.4.6-1 | libffi 3.4.6 (musl、ctypes 用) |
+| `liblzma` | 5.6.4-1 | liblzma 5.6.4 (musl、lzma 用) |
+| `libbz2` | 1.0.8-1 | libbz2 1.0.8 (musl、bz2 用) |
 | `quickjs-ng` | 0.18.0-5 | QuickJS-ng（動的 musl）。`/opt/bin`、`std`/`os`/`bjson` は既定で有効 |
 | `luci-i18n-japanese` | 1.0-2 | LuCI (880) の日本語化。`lang=ja` を設定し 18 ドメインの `*.ja.lmo` を導入 |
 | `luci-theme-nas` | 1.0-1 | LuCI のモダンなレスポンシブテーマ（カード UI・モバイルドロワー・ダークモード） |
