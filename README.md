@@ -18,6 +18,7 @@ Elecom **NSB-3NR** (Cortina CS752x / ARMv7 Cortex-A9 / OpenWrt 系 / uClibc 0.9.
 | `tailscale/` | **Tailscale 1.106.4 公式 static (arm)** を `/opt` に配置（カーネル TUN 使用） |
 | `nasmiru/` | **NASみるエージェントを無効化する同名パッケージ**（`nasmiruagentD` 1.0-2、自前スタブ） |
 | `musl/` | **musl 静的スタック**（OpenSSH 10.2p1 / busybox 1.36.1 / bash 5.2 / curl 8.11.1）のビルドと ipk 化 |
+| `opt-bind/` | **`/opt` を HDD へ bind して overlay を節約**する設定（`opt-bind.sh` / `tailscale.init` / `install.sh`） |
 | `idle3/` | idle3-tools (idle3ctl) の静的ビルドと ipk 化（読み取り専用の利用を推奨） |
 | `ssl/` | OpenSSL 1.0.2u + Debian LTS バックポートのビルド、監査スクリプト、stunnel/lighttpd 設定、ipk |
 | `nginx/` | nginx / lighttpd の実機設定と proxy 設定例 |
@@ -36,7 +37,7 @@ Elecom **NSB-3NR** (Cortina CS752x / ARMv7 Cortex-A9 / OpenWrt 系 / uClibc 0.9.
 | `nginx` | 1.28.0-2 | nginx 1.28.0（SSL + HTTP/2 + auth_request/dav/slice/gunzip/sub/secure_link、PCRE2 JIT、threads、OpenSSL 3.5.10 静的） |
 | `musl-nginx` | 1.28.0-2 | nginx 1.28.0 の `/opt` 版。`musl-openssl` に動的リンク（`/opt/sbin/nginx`） |
 | `musl-openssl` | 3.5.10-4 | OpenSSL 3.5.10 の共有ライブラリ（`/opt/lib`）+ `/opt/bin/openssl`（no-engine / no-legacy） |
-| `tailscale` | 1.106.4-7 | Tailscale 1.106.4 公式 static (arm)。`/opt/bin`、状態は `/etc/tailscale` |
+| `tailscale` | 1.106.4-8 | Tailscale 1.106.4 公式 static (arm)。`/opt/bin`、状態は `/etc/tailscale`。起動時に自動 `up` |
 | `luci-app-tailscale` | 1.0-5 | LuCI (880) の Tailscale メニュー。状態・端末一覧・設定・ログ・再起動/接続/切断 |
 | `nasmiruagentD` | 1.0-2 | NASみるエージェントを無効化する同名・上位版パッケージ（自前スタブ） |
 | `openssh-modern` | 10.2p1-3 | OpenSSH 10.2p1（musl 静的、OpenWrt 相当の configure）。**2222 で起動** |

@@ -1,0 +1,51 @@
+#!/bin/sh /etc/rc.common
+# Tailscale: バイナリは /opt、状態は /etc/tailscale、実行時は /var (既定パス)
+START=95
+STOP=10
+
+STATE=/etc/tailscale
+SOCK=/var/run/tailscale.sock
+PIDF=/var/run/tailscaled.pid
+LOG=/var/log/tailscaled.log
+UPLOG=/var/log/tailscale-up.log
+
+start() {
+  mkdir -p "$STATE" /var/run /var/log
+  if ! pidof tailscaled >/dev/null 2>&1; then
+    rm -f "$SOCK" "$PIDF"
+    /opt/bin/tailscaled \
+      --state="$STATE/tailscaled.state" \
+      --statedir="$STATE" \
+      --socket="$SOCK" \
+      --port=41641 >"$LOG" 2>&1 &
+    echo $! > "$PIDF"
+    i=0
+    while [ $i -lt 15 ] && [ ! -S "$SOCK" ]; do
+      sleep 1
+      i=$((i + 1))
+    done
+  fi
+  # 停止状態が state に残っていても自動で接続する (accept-dns は従来どおり無効)
+  if [ -S "$SOCK" ]; then
+    ( /opt/bin/tailscale --socket="$SOCK" up --accept-dns=false >"$UPLOG" 2>&1 ) &
+  fi
+}
+
+stop() {
+  # 注意: `tailscale down` を呼ぶと WantRunning=false が state に残り、
+  # 次回起動時に停止状態で始まる。ここでは daemon を止めるだけにする。
+  [ -f "$PIDF" ] && kill "$(cat "$PIDF")" 2>/dev/null
+  pkill -x tailscaled 2>/dev/null
+  sleep 1
+  rm -f "$PIDF" "$SOCK"
+  return 0
+}
+
+status() {
+  if pidof tailscaled >/dev/null 2>&1; then
+    echo "running"
+    return 0
+  fi
+  echo "stopped"
+  return 1
+}
