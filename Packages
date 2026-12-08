@@ -1,17 +1,3 @@
-Package: glibc-runtime
-Version: 2.28-3
-Depends: 
-Section: libs
-Priority: optional
-Maintainer: nsmr0604
-Architecture: arm_cortex-a9_neon
-Installed-Size: 3004
-Filename: bin/glibc-runtime_2.28-3_arm_cortex-a9_neon.ipk
-Size: 1502592
-MD5sum: 755051a03f0af246d163255269167f32
-SHA256sum: b213bdd134f663dabb6b66bbb5f358024640db1c755c23381dac4112945f89d1
-Description: Minimal glibc armel runtime under /opt/glibc (soft-float). Registers /opt/glibc/lib in ld.so.cache via static ldconfig.
-
 Package: hello-nas
 Version: 1.0-1
 Depends: 
@@ -39,6 +25,48 @@ Size: 21422
 MD5sum: fee5781de8dd2e4b11346156773e0ee4
 SHA256sum: eafd49732ca83b44063e9ef2503216998b6c27a6828923859d8507f3afdbbe02
 Description: idle3ctl (idle3-tools 0.9.1, musl static): read/disable WD IntelliPark idle3 timer. Read-only use recommended.
+
+Package: libbz2
+Version: 1.0.8-1
+Depends: musl-runtime
+Section: libs
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 80
+Filename: bin/libbz2_1.0.8-1_arm_cortex-a9_neon.ipk
+Size: 32086
+MD5sum: 19ed5180dc5652679a678f610dc038b5
+SHA256sum: edc08081c02b2051a6ea097a8d4065f048b9632837dde7bcd14e76b0dda74115
+Description: bzip2 libbz2 1.0.8 (musl armhf, shared library in /opt/lib).
+
+Package: libffi
+Version: 3.4.6-1
+Depends: musl-runtime
+Section: libs
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 104
+Filename: bin/libffi_3.4.6-1_arm_cortex-a9_neon.ipk
+Size: 41586
+MD5sum: cd37deae2da913db7eeb331add14dbbe
+SHA256sum: bf3136e003b7daca7370c80ce5461dd38f15004e535956088bf603d9612706ab
+Description: libffi 3.4.6 (musl armhf, shared library in /opt/lib).
+
+Package: liblzma
+Version: 5.6.4-1
+Depends: musl-runtime
+Section: libs
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 852
+Filename: bin/liblzma_5.6.4-1_arm_cortex-a9_neon.ipk
+Size: 379510
+MD5sum: b0303854e4a2a2a7e9233619989bf154
+SHA256sum: 5f66083439833294d0dc3ef1a80068f7d21a8403be243217fc98ea49edda348a
+Description: XZ Utils liblzma 5.6.4 (musl armhf, shared library in /opt/lib).
 
 Package: luci-app-tailscale
 Version: 1.0-5
@@ -81,6 +109,20 @@ Size: 8008
 MD5sum: cceb3e0341c6cbf3a54c16ad11abcbee
 SHA256sum: 5752452fa872a78c6c89622182062c1d11b6defb12a261cf5ed5fd840012ab0d
 Description: Modern responsive theme for LuCI 0.11 on Elecom NSB-3NR (cards, mobile drawer, dark mode).
+
+Package: musl-libsqlite3
+Version: 3.50.4-1
+Depends: musl-runtime
+Section: libs
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 1032
+Filename: bin/musl-libsqlite3_3.50.4-1_arm_cortex-a9_neon.ipk
+Size: 546160
+MD5sum: 9a8af333f331468224eb85fc2dbe161f
+SHA256sum: 7f5a1c505dafaeaf36eb5d236dd2c7bb08f0dee781b178332d8b177abddfcc4f
+Description: SQLite 3.50.4 shared library for musl (/opt/lib). Named musl-libsqlite3 to avoid the vendor libsqlite3.
 
 Package: musl-nginx
 Version: 1.28.0-1
@@ -195,18 +237,18 @@ SHA256sum: 2326969f420dea7caf1cae1c7276c01b75695907b29fe86a162be806da505d5b
 Description: OpenSSL 1.0.2u + Debian LTS security backports (CVE-2020-1968/1971, CVE-2021-23840/23841/3712, CVE-2022-0778) for NSB-3NR
 
 Package: python3
-Version: 3.12.16-5
-Depends: glibc-runtime
+Version: 3.14.10-2
+Depends: musl-runtime, libffi, musl-libsqlite3, liblzma, libbz2
 Section: utils
 Priority: optional
 Maintainer: nsmr0604
 Architecture: arm_cortex-a9_neon
-Installed-Size: 71652
-Filename: bin/python3_3.12.16-5_arm_cortex-a9_neon.ipk
-Size: 24355808
-MD5sum: 37ed4af921f2e551261ef9be3558b650
-SHA256sum: bbab402ca554fb47e026b0ba4eca8e3abcfe8ba06af98dddb638111c2faf9c1d
-Description: CPython 3.12.16 (armv7 soft-float, glibc under /opt). python3/pip/venv in /opt.
+Installed-Size: 83448
+Filename: bin/python3_3.14.10-2_arm_cortex-a9_neon.ipk
+Size: 30902070
+MD5sum: 9207a16edff03136f0d5472ac7090ef3
+SHA256sum: 48c9a2e61fe8d2a4f3d9c22fdad370fabcd1a35eefa04f9bc3135da5fecf41fe
+Description: CPython 3.14.10 (musl armhf, built with OpenWrt patches). python3/pip/venv in /opt, no glibc.
 
 Package: quickjs-ng
 Version: 0.18.0-5
