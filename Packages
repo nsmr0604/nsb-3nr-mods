@@ -279,15 +279,15 @@ SHA256sum: d2a486ee961e60049314ba08bd1f6505bf4df17eb099290db2c57f19ccbebf3f
 Description: QuickJS-ng 0.18.0 (dynamic musl ARM, /opt/bin). std/os/bjson enabled by default.
 
 Package: tailscale
-Version: 1.106.4-7
+Version: 1.106.4-8
 Depends: 
 Section: net
 Priority: optional
 Maintainer: nsmr0604
 Architecture: arm_cortex-a9_neon
-Installed-Size: 48092
-Filename: bin/tailscale_1.106.4-7_arm_cortex-a9_neon.ipk
-Size: 18971618
-MD5sum: feb6f2399e6bbbfa0ff90a19acc5b302
-SHA256sum: df4b85b1d2ec02253078888e3079a446bcb403d75232548e107f4a7623c249eb
-Description: Tailscale 1.106.4 (official static arm build; /opt/bin + /etc/init.d/tailscale)
+Installed-Size: 48076
+Filename: bin/tailscale_1.106.4-8_arm_cortex-a9_neon.ipk
+Size: 18971574
+MD5sum: b0d596bb217b397af944e4bb5b3fdf87
+SHA256sum: d0d18e216ac9f9cbcef62fb7bce0bdf5c9e109908436e9f55b7ce9d657a68a36
+Description: Tailscale 1.106.4 (official static arm build; /opt/bin, state /etc/tailscale; auto-up init)
