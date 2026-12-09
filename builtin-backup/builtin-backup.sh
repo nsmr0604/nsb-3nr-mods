@@ -1,7 +1,9 @@
 #!/bin/sh
-# builtin-backup: ビルトイン (overlay) のファイルを上書きする前に退避し、
-# 必要なら復元する。復元元は /etc/builtin-backup/files (実コピー) を優先し、
-# 無ければ /rom (工場出荷イメージ) を使う。
+# builtin-backup: ビルトイン (overlay) を上書きする前に退避し、復元する。
+#   退避の優先順位:
+#     1. /rom/<path> (工場出荷イメージ、overlay を消費しない) があればそれを使う
+#     2. 無ければ HDD (/volNAS/Disk1/.builtin-backup/files) にコピー
+#   台帳だけを /etc に置く (数百バイト)。
 #
 #   builtin-backup backup <path>...
 #   builtin-backup install <src> <dst>
@@ -11,13 +13,15 @@
 #   builtin-backup verify
 set -u
 BASE=${BASE:-/etc/builtin-backup}
-FILES=$BASE/files
 MAN=$BASE/manifest.tsv
-mkdir -p "$BASE" "$FILES"
+FILES=${FILES:-/volNAS/Disk1/.builtin-backup/files}
+DISK=${DISK:-/volNAS/Disk1}
+mkdir -p "$BASE"
 [ -f "$MAN" ] || : > "$MAN"
 
 sha() { sha256sum "$1" 2>/dev/null | awk '{print $1}'; }
 mode() { ls -l "$1" 2>/dev/null | cut -c1-10; }
+disk_ok() { grep -q " $DISK " /proc/mounts; }
 
 # 復旧不能になる領域は、バックアップがあっても上書き禁止
 is_protected() {
@@ -40,11 +44,20 @@ backup_one() {
   p=$1
   [ -e "$p" ] || { echo "skip (not found): $p"; return 0; }
   [ -n "$(find_entry "$p")" ] && { echo "already: $p"; return 0; }
+  if [ -e "/rom$p" ]; then
+    printf '%s\t%s\t%s\t%s\n' "$p" "rom" "$(sha "/rom$p")" "$(mode "/rom$p")" >> "$MAN"
+    echo "backed up (rom): $p"
+    return 0
+  fi
+  if ! disk_ok; then
+    echo "REFUSE (no backup storage: /rom にも HDD にも無い): $p"
+    return 1
+  fi
   d=$FILES$p
   mkdir -p "$(dirname "$d")"
   cp -a "$p" "$d" 2>/dev/null || { echo "backup failed: $p"; return 1; }
   printf '%s\t%s\t%s\t%s\n' "$p" "copy" "$(sha "$d")" "$(mode "$d")" >> "$MAN"
-  echo "backed up: $p"
+  echo "backed up (hdd): $p"
 }
 
 install_one() {
@@ -54,7 +67,7 @@ install_one() {
     echo "REFUSE (critical, cannot restore): $dst"
     return 1
   fi
-  backup_one "$dst"
+  backup_one "$dst" || return 1
   mkdir -p "$(dirname "$dst")"
   cp -f "$src" "$dst" || return 1
   case "$dst" in
@@ -73,17 +86,12 @@ restore_one() {
   e=$(find_entry "$p")
   [ -n "$e" ] || { echo "no entry: $p"; return 1; }
   src=$(printf '%s' "$e" | cut -f2)
-  if [ "$src" = "copy" ]; then
-    cp -a "$FILES$p" "$p" || return 1
-  elif [ "$src" = "new" ]; then
-    rm -f "$p"
-    echo "removed (was new): $p"
-    return 0
-  elif [ -e "/rom$p" ]; then
-    cp -a "/rom$p" "$p" || return 1
-  else
-    echo "no backup for: $p"; return 1
-  fi
+  case "$src" in
+    rom) cp -a "/rom$p" "$p" || return 1 ;;
+    copy) cp -a "$FILES$p" "$p" || return 1 ;;
+    new) rm -f "$p"; echo "removed (was new): $p"; return 0 ;;
+    *) echo "unknown source: $p"; return 1 ;;
+  esac
   m=$(printf '%s' "$e" | cut -f4)
   [ -n "$m" ] && chmod "$(printf '%s' "$m" | sed 's/^-//')" "$p" 2>/dev/null
   sync
@@ -108,12 +116,14 @@ case "$cmd" in
     ok=0; ng=0
     while IFS="$(printf '\t')" read -r p src sum m; do
       [ -n "$p" ] || continue
-      if [ "$src" = "new" ]; then
-        if [ -e "$p" ] && [ "$(sha "$p")" = "$sum" ]; then ok=$((ok+1)); else echo "MISMATCH: $p"; ng=$((ng+1)); fi
-        continue
-      fi
-      cp=$FILES$p
-      [ -e "$cp" ] || cp=/rom$p
+      case "$src" in
+        rom) cp=/rom$p ;;
+        copy) cp=$FILES$p ;;
+        new)
+          if [ -e "$p" ] && [ "$(sha "$p")" = "$sum" ]; then ok=$((ok+1)); else echo "MISMATCH: $p"; ng=$((ng+1)); fi
+          continue ;;
+        *) echo "unknown: $p"; ng=$((ng+1)); continue ;;
+      esac
       if [ "$(sha "$cp")" = "$sum" ]; then ok=$((ok+1)); else echo "MISMATCH: $p"; ng=$((ng+1)); fi
     done < "$MAN"
     echo "verify: ok=$ok ng=$ng"
