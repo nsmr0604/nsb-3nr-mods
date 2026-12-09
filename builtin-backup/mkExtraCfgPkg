@@ -1,0 +1,65 @@
+#!/bin/sh
+# パッケージ所有外の /rom/etc 初期設定を 1 つの ipk にまとめる
+#   /rom/etc のうち、どのパッケージの list/conffiles にも属さないファイル
+#   使い方: mkExtraCfgPkg <outdir>
+set -u
+ROM=${ROM:-/rom}
+I=$ROM/usr/lib/opkg/info
+OUT=${1:-.}
+VER=${VER:-2026.12.09-1}
+WORK=/tmp/mkextra.$$
+trap 'rm -rf "$WORK"' EXIT INT TERM
+rm -rf "$WORK"
+mkdir -p "$WORK/control" "$WORK/data" "$OUT"
+
+# 所有パッケージを求める
+cat "$I"/*.list "$I"/*.conffiles 2>/dev/null | grep '^/' | sort -u > "$WORK/owned.txt"
+
+# /rom/etc の未所有ファイル (アカウント・鍵・実行時生成物は除外)
+find "$ROM/etc" -type f 2>/dev/null | while read -r f; do
+  p=${f#"$ROM"}
+  grep -qx "$p" "$WORK/owned.txt" || echo "$p"
+done | grep -vE '^/etc/(passwd|shadow|group|gshadow|dropbear|luci-ssl|TZ)' | sort > "$WORK/files.txt"
+
+# /etc/config/* は conffiles として扱う
+grep '^/etc/config/' "$WORK/files.txt" > "$WORK/conffiles" || true
+
+n=0
+while IFS= read -r p; do
+  src=$ROM$p
+  [ -f "$src" ] || [ -L "$src" ] || continue
+  mkdir -p "$WORK/data${p%/*}"
+  cp -a "$src" "$WORK/data$p" || exit 1
+  n=$((n + 1))
+done < "$WORK/files.txt"
+
+[ "$n" -gt 0 ] || { echo "EMPTY extra-config"; exit 0; }
+
+cat > "$WORK/control/control" <<EOF
+Package: vendor-extra-config
+Version: $VER
+Depends: base-files
+Source: vendor/factory
+Section: base
+Category: Base system
+Priority: optional
+Maintainer: nsmr0604
+Architecture: g2
+Description: Vendor factory /etc defaults not owned by any opkg package (extracted from /rom).
+EOF
+cp -f "$WORK/conffiles" "$WORK/control/conffiles" 2>/dev/null || true
+
+( cd "$WORK/control" && tar -cf - . | gzip -9n > ../control.tar.gz ) || exit 1
+( cd "$WORK/data"    && tar -cf - . | gzip -9n > ../data.tar.gz )    || exit 1
+printf '2.0\n' > "$WORK/debian-binary"
+PKGNAME=vendor-extra-config_${VER}_g2.ipk
+( cd "$WORK" && ar rc "$OUT/$PKGNAME" debian-binary control.tar.gz data.tar.gz >/dev/null 2>&1 ) || exit 1
+
+SZ=$(wc -c < "$OUT/$PKGNAME")
+if [ -x /opt/bin/sha256sum ]; then
+  SHA=$(/opt/bin/sha256sum "$OUT/$PKGNAME" | awk '{print $1}')
+else
+  SHA=$(sha256sum "$OUT/$PKGNAME" | awk '{print $1}')
+fi
+echo "OK vendor-extra-config $VER $SZ $SHA 0/$n"
+exit 0

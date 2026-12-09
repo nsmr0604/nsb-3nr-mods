@@ -1,0 +1,95 @@
+#!/bin/sh
+# mkRomPkg - /rom (工場出荷イメージ) から 1 パッケージを ipk に復元する
+#   mkPkg の /rom 版。ファイル本体と conffiles (デフォルト設定) を /rom から取る。
+#   使い方: [OUTDIR=...] mkRomPkg <package-name>
+#     /rom/usr/lib/opkg/info/<name>.{control,list,conffiles,...}
+#     -> <name>_<version>_g2.ipk
+set -u
+ROM=${ROM:-/rom}
+PKGINFO=${PKGINFO:-$ROM/usr/lib/opkg/info}
+OUTDIR=${OUTDIR:-.}
+name=${1:-}
+[ -n "$name" ] || { echo "usage: $0 <package>" >&2; exit 2; }
+[ -f "$PKGINFO/$name.control" ] || { echo "no control: $name" >&2; exit 1; }
+
+WORK=/tmp/mkrompkg.$name.$$
+trap 'rm -rf "$WORK"' EXIT INT TERM
+rm -rf "$WORK"
+mkdir -p "$WORK/control" "$WORK/data" "$OUTDIR"
+
+# control 一式 (list は除く)。conffiles / postinst / preinst / prerm / postrm も含む
+for f in "$PKGINFO/$name".*; do
+  [ -f "$f" ] || continue
+  case "$f" in *.list) continue ;; esac
+  cp -p "$f" "$WORK/control/${f##*.}"
+done
+[ -f "$WORK/control/control" ] || { echo "no control file: $name" >&2; exit 1; }
+
+# 工場出荷の control は Status: を持つので落とす。/rom はほぼ g2 だが明示的に揃える
+sed -i '/^Status:/d' "$WORK/control/control"
+sed -i 's/^Architecture:.*/Architecture: g2/' "$WORK/control/control"
+
+VER=$(sed -n 's/^Version:[[:space:]]*//p' "$WORK/control/control" | head -1)
+[ -n "$VER" ] || VER=unknown
+# ファイル名に使えない文字を避ける (空白・スラッシュ)
+SAFEVER=$(printf '%s' "$VER" | tr ' /' '__')
+PKGNAME=${name}_${SAFEVER}_g2.ipk
+
+# ファイル本体を /rom から複製 (symlink / パーミッション / mtime を保持)
+missing=0
+listed=0
+: > "$WORK/missing.txt"
+if [ -f "$PKGINFO/$name.list" ]; then
+  while IFS= read -r line; do
+    [ -n "$line" ] || continue
+    case "$line" in /*) ;; *) continue ;; esac
+    listed=$((listed + 1))
+    src=$ROM$line
+    if [ -L "$src" ]; then
+      mkdir -p "$WORK/data${line%/*}"
+      cp -a "$src" "$WORK/data$line" || missing=$((missing + 1))
+    elif [ -d "$src" ]; then
+      mkdir -p "$WORK/data$line"
+    elif [ -f "$src" ]; then
+      mkdir -p "$WORK/data${line%/*}"
+      cp -a "$src" "$WORK/data$line" || missing=$((missing + 1))
+    else
+      echo "$line" >> "$WORK/missing.txt"
+      missing=$((missing + 1))
+    fi
+  done < "$PKGINFO/$name.list"
+fi
+
+if [ "$listed" -eq 0 ]; then
+  echo "EMPTY $name $VER"
+  exit 0
+fi
+if [ "$missing" -ge "$listed" ]; then
+  echo "NOROM $name $VER $missing/$listed"
+  exit 0
+fi
+
+# control.tar.gz / data.tar.gz / ar (gzip -9n で時刻を埋め込まない)
+( cd "$WORK/control" && tar -cf - . | gzip -9n > ../control.tar.gz ) || exit 1
+( cd "$WORK/data"    && tar -cf - . | gzip -9n > ../data.tar.gz )    || exit 1
+printf '2.0\n' > "$WORK/debian-binary"
+rm -f "$OUTDIR/$PKGNAME"
+( cd "$WORK" && ar rc "$OUTDIR/$PKGNAME" debian-binary control.tar.gz data.tar.gz >/dev/null 2>&1 ) || exit 1
+
+# 構造検証
+members=$(ar t "$OUTDIR/$PKGNAME" | tr '\n' ' ')
+case "$members" in
+  "debian-binary control.tar.gz data.tar.gz "*) ;;
+  *) echo "BAD $name ($members)" >&2; rm -f "$OUTDIR/$PKGNAME"; exit 1 ;;
+esac
+ar p "$OUTDIR/$PKGNAME" control.tar.gz | tar -tzf - | grep -q './control' || {
+  echo "BAD control: $name" >&2; rm -f "$OUTDIR/$PKGNAME"; exit 1; }
+
+SZ=$(wc -c < "$OUTDIR/$PKGNAME")
+if [ -x /opt/bin/sha256sum ]; then
+  SHA=$(/opt/bin/sha256sum "$OUTDIR/$PKGNAME" | awk '{print $1}')
+else
+  SHA=$(sha256sum "$OUTDIR/$PKGNAME" | awk '{print $1}')
+fi
+echo "OK $name $VER $SZ $SHA $missing/$listed $PKGNAME"
+exit 0

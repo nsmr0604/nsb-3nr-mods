@@ -66,30 +66,62 @@ builtin-backup verify
 `/usr/lib/opkg/info/<name>.{control,list,postinst,...}` から **1 パッケージずつ ipk を
 再構築**し、個別に戻せるようにする（Qiita の修正版 `mkPkg` を採用）。
 
+### 1. `/rom` 正本（推奨・デフォルト設定込み）
+
+工場出荷イメージ `/rom` を正本にし、**overlay される前のファイルと初期設定**を入れる。
+
+```sh
+sh /tmp/backup-rom-pkgs.sh
+# 出力: /volNAS/Disk1/.builtin-backup/rom-pkgs/<date>/
+#   <name>_<version>_g2.ipk   report.tsv   Packages
+#   version-diff.tsv  live-only.txt  restore-builtin-pkg.sh
+```
+
+- ファイル本体は `/rom/<path>` から取る（実行中の `/usr` `/etc` ではない）
+- `.conffiles` を control.tar.gz に入れる。`/etc/config/*` は `/rom` の初期値
+- `/rom/etc` のうちどのパッケージにも属さない設定は
+  `vendor-extra-config` ipk にまとめる（3 つの `/etc/config/*` ほか）
+- `version-diff.tsv` に `/rom` 版と現在の版の差、`live-only.txt` に
+  工場後に追加したパッケージを記録する
+- 2026-12-09 の実績: **ok 442 / empty 21 / norom 0 / failed 0**（120MB）。
+  版差 3 件、live-only 32 件
+
+### 2. 実行中スナップショット（従来）
+
 ```sh
 sh /tmp/backup-builtin-pkgs.sh
 # 出力: /volNAS/Disk1/.builtin-backup/pkgs/<date>/
-#   <name>_<version>_g2.ipk   report.tsv   Packages   restore-builtin-pkg.sh
 ```
+
+- 現在の `/usr` `/etc` の内容を固める。overlay 後の編集も含む
+- 2026-12-09 の実績: **ok 434 / empty 23 / failed 0**（119MB）
+
+### 共通
 
 - **ビルトインはすべて `Architecture: g2`**（ファイル名も `_g2.ipk`）に揃える
 - 復元（1 個だけ）:
   ```sh
-  /usr/sbin/builtin-restore-pkg list
+  /usr/sbin/builtin-restore-pkg list        # rom-pkgs/latest を優先
   /usr/sbin/builtin-restore-pkg alsa-lib
   /usr/sbin/builtin-restore-pkg alsa-lib --force   # 依存が壊れている場合
   ```
-- 注意: これは**インストール済み状態のスナップショット**であり、上流の原本と同一ではない
-- 空の `.list`（meta パッケージ等）は `report.tsv` に `empty` として記録し、ipk は作らない
-- 2026-12-09 の実績: **ok 434 / empty 23 / failed 0**（119MB）
+- `BASE=/path` で別のバックアップを指定できる
+- conffiles は opkg が**既存ファイルを保持**する（`--force-maintainer` を付けない限り
+  初期値で上書きしない）。`/etc/config/*` の現在値は通常そのまま残る
+- 空の `.list`（meta パッケージ等）は `report.tsv` に `empty`、`/rom` に実体が
+  無いものは `norom` として記録し、ipk は作らない
+- `base-files` は `/etc/passwd` `/etc/group` も conffiles に含む。
+  復元する場合はアカウントへの影響を理解してから行う
 
 保存先:
 
 | 場所 | パス |
 |---|---|
-| HDD | `/volNAS/Disk1/.builtin-backup/pkgs/<date>/` |
-| ローカル | `V:\NAS\backup\vendor-pkgs-<date>\` |
+| HDD (/rom 正本) | `/volNAS/Disk1/.builtin-backup/rom-pkgs/<date>/` |
+| HDD (実行中) | `/volNAS/Disk1/.builtin-backup/pkgs/<date>/` |
+| ローカル | `V:\NAS\backup\vendor-rom-pkgs-<date>\` と `V:\NAS\backup\vendor-pkgs-<date>\` |
 | 復元ツール (g2 ipk) | `/volNAS/Disk1/.builtin-backup/pkg/vendor-builtin-restore_<ver>_g2.ipk` と `V:\NAS\backup` |
+
 
 ## ビルトイン全体の 1 ファイル復元 (解体済み)
 
