@@ -61,6 +61,36 @@ builtin-backup verify
 
 これらは `/opt` に新しい実体を置き、init から `/opt` を呼ぶ（上書きしない）。
 
+## ベンダービルトインの復元パッケージ
+
+`make-vendor-backup.sh` で `/rom` のビルトインを tar.gz にし、
+`vendor-builtin-backup` ipk として **HDD とローカル**に保存する。
+
+- 対象: `bin` `sbin` `lib`（modules 含む）`usr/sbin`、主要な `usr/bin`
+  （rsync/stunnel/curl/openssl/opkg/perl/python/ssh 系）、
+  `libssl.so.1.0.0` `libcrypto.so.1.0.0` ほか、`python2.7` `perl5`
+- **除外**: `/etc/passwd` `/etc/shadow` `/etc/group` `/etc/init.d`
+  `/etc/config` `/usr/lib/opkg`（アカウント・設定・opkg DB を壊さないため）
+- 退避は `/rom` を復元元にするため **overlay を消費しない**
+
+保存先:
+
+| 場所 | パス |
+|---|---|
+| HDD (展開済み) | `/volNAS/Disk1/.builtin-backup/vendor/<date>/` |
+| HDD (パッケージ) | `/volNAS/Disk1/.builtin-backup/pkg/vendor-builtin-backup_<ver>.ipk` |
+| ローカル | `V:\NAS\backup\vendor-builtin-backup_<ver>.ipk` |
+
+復元:
+
+```sh
+/usr/sbin/builtin-restore-vendor          # 確認あり
+/usr/sbin/builtin-restore-vendor --yes    # 確認なし
+```
+
+- 現在のファイルは `builtin-backup` が `/rom` を復元元として退避する
+- アカウント・init スクリプト・opkg DB は上書きしない
+
 ## 起動時の扱い
 
 - 通常のサービスは `/opt`（HDD）から起動する

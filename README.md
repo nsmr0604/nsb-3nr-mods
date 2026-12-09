@@ -19,7 +19,7 @@ Elecom **NSB-3NR** (Cortina CS752x / ARMv7 Cortex-A9 / OpenWrt 系 / uClibc 0.9.
 | `nasmiru/` | **NASみるエージェントを無効化する同名パッケージ**（`nasmiruagentD` 1.0-2、自前スタブ） |
 | `musl/` | **musl 静的スタック**（OpenSSH 10.2p1 / busybox 1.36.1 / bash 5.2 / curl 8.11.1）のビルドと ipk 化 |
 | `opt-bind/` | **`/opt` を HDD へ bind して overlay を節約**する設定（`opt-bind.sh` / `tailscale.init` / `install.sh`） |
-| `builtin-backup/` | **ビルトイン上書きの退避・復元**（`builtin-backup.sh`）。critical 領域は上書き禁止 |
+| `builtin-backup/` | **ビルトイン上書きの退避・復元**（`builtin-backup.sh`）。critical は上書き禁止。`/rom` のベンダーバックアップを ipk 化して HDD とローカルに保存 |
 | `smartmontools/` `rsync/` `mdadm/` `e2fsprogs/` `xfsprogs/` `stunnel/` `openssh-client/` `util-linux/` `liburcu/` | **Batch 1 の現代化ビルド**（OpenWrt レシピ + musl 静的）。詳細は `docs/b1-modernization.md` |
 | `idle3/` | idle3-tools (idle3ctl) の静的ビルドと ipk 化（読み取り専用の利用を推奨） |
 | `ssl/` | OpenSSL 1.0.2u + Debian LTS バックポートのビルド、監査スクリプト、stunnel/lighttpd 設定、ipk |
