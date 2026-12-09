@@ -1,0 +1,66 @@
+#!/bin/sh
+# mkPkg (修正版) - 導入済みパッケージから ipk を復元する
+#   Qiita: Elecom NSB-3NR の opkg パッケージをバックアップした (修正版)
+#   使い方: mkPkg <package-name>
+#     /usr/lib/opkg/info/<name>.control と .list から
+#     <name>_<version>_<arch>.ipk をカレントに作る
+PKGINFO=/usr/lib/opkg/info
+WORK=/tmp/mkpkg.$1.$$
+[ -n "$1" ] || { echo "usage: $0 <package>"; exit 2; }
+[ -f "$PKGINFO/$1.control" ] || { echo "no control: $1"; exit 1; }
+
+ARCH=$(sed -n 's/^Architecture:[[:space:]]*//p' "$PKGINFO/$1.control" | head -1)
+[ -n "$ARCH" ] || ARCH=g2
+# ビルトインは g2 として復元する (opkg のネイティブ arch)
+FORCE_ARCH=${FORCE_ARCH:-g2}
+[ -n "$FORCE_ARCH" ] && ARCH=$FORCE_ARCH
+VER=$(sed -n 's/^Version:[[:space:]]*//p' "$PKGINFO/$1.control" | head -1)
+[ -n "$VER" ] || VER=unknown
+PKGNAME=$1_$VER_$ARCH.ipk
+
+rm -rf "$WORK"
+mkdir -p "$WORK/control" "$WORK/data"
+
+# control / conffiles / postinst / prerm / preinst / postrm (list は除く)
+for f in "$PKGINFO/$1".*; do
+  case "$f" in *.list) continue ;; esac
+  [ -f "$f" ] && cp -p "$f" "$WORK/control/${f##*.}"
+done
+# opkg が追記した Status: 行を落とす
+sed '/^Status:/d' "$WORK/control/control" > "$WORK/control/control.new"
+mv "$WORK/control/control.new" "$WORK/control/control"
+
+# ファイル本体 (シンボリックリンク・パーミッション・mtime を保持)
+while IFS= read -r line; do
+  [ -n "$line" ] || continue
+  case "$line" in /*) ;; *) continue ;; esac
+  if [ -L "$line" ]; then
+    mkdir -p "$WORK/data${line%/*}"
+    cp -a "$line" "$WORK/data$line"
+  elif [ -d "$line" ]; then
+    mkdir -p "$WORK/data$line"
+  elif [ -f "$line" ]; then
+    mkdir -p "$WORK/data${line%/*}"
+    cp -a "$line" "$WORK/data$line"
+  fi
+done < "$PKGINFO/$1.list"
+
+# パッケージング (gzip -n で時刻を埋め込まない)
+( cd "$WORK/control" && tar -cf - . | gzip -9n > ../control.tar.gz ) || exit 1
+( cd "$WORK/data"    && tar -cf - . | gzip -9n > ../data.tar.gz )    || exit 1
+printf '2.0\n' > "$WORK/debian-binary"
+rm -f "$PKGNAME"
+( cd "$WORK" && ar rc "$PKGNAME" debian-binary control.tar.gz data.tar.gz >/dev/null 2>&1 ) || exit 1
+
+# 検証: ar メンバー / control / data
+members=$(ar t "$WORK/$PKGNAME" | tr '\n' ' ')
+case "$members" in
+  "debian-binary control.tar.gz data.tar.gz "*) ;;
+  *) echo "bad members: $PKGNAME ($members)"; rm -rf "$WORK"; exit 1 ;;
+esac
+ar p "$WORK/$PKGNAME" control.tar.gz | tar -tzf - | grep -q './control' || {
+  echo "no control in: $PKGNAME"; rm -rf "$WORK"; exit 1; }
+
+cp -f "$WORK/$PKGNAME" .
+rm -rf "$WORK"
+exit 0

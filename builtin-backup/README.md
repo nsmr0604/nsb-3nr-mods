@@ -61,35 +61,54 @@ builtin-backup verify
 
 これらは `/opt` に新しい実体を置き、init から `/opt` を呼ぶ（上書きしない）。
 
-## ベンダービルトインの復元パッケージ
+## パッケージ単位の復元 (Qiita 方式 / g2)
 
-`make-vendor-backup.sh` で `/rom` のビルトインを tar.gz にし、
-`vendor-builtin-backup` ipk として **HDD とローカル**に保存する。
+`/usr/lib/opkg/info/<name>.{control,list,postinst,...}` から **1 パッケージずつ ipk を
+再構築**し、個別に戻せるようにする（Qiita の修正版 `mkPkg` を採用）。
 
-- 対象: `bin` `sbin` `lib`（modules 含む）`usr/sbin`、主要な `usr/bin`
-  （rsync/stunnel/curl/openssl/opkg/perl/python/ssh 系）、
-  `libssl.so.1.0.0` `libcrypto.so.1.0.0` ほか、`python2.7` `perl5`
-- **除外**: `/etc/passwd` `/etc/shadow` `/etc/group` `/etc/init.d`
-  `/etc/config` `/usr/lib/opkg`（アカウント・設定・opkg DB を壊さないため）
-- 退避は `/rom` を復元元にするため **overlay を消費しない**
+```sh
+sh /tmp/backup-builtin-pkgs.sh
+# 出力: /volNAS/Disk1/.builtin-backup/pkgs/<date>/
+#   <name>_<version>_g2.ipk   report.tsv   Packages   restore-builtin-pkg.sh
+```
+
+- **ビルトインはすべて `Architecture: g2`**（ファイル名も `_g2.ipk`）に揃える
+- 復元（1 個だけ）:
+  ```sh
+  /usr/sbin/builtin-restore-pkg list
+  /usr/sbin/builtin-restore-pkg alsa-lib
+  /usr/sbin/builtin-restore-pkg alsa-lib --force   # 依存が壊れている場合
+  ```
+- 注意: これは**インストール済み状態のスナップショット**であり、上流の原本と同一ではない
+- 空の `.list`（meta パッケージ等）は `report.tsv` に `empty` として記録し、ipk は作らない
+- 2026-12-09 の実績: **ok 434 / empty 23 / failed 0**（119MB）
 
 保存先:
 
 | 場所 | パス |
 |---|---|
-| HDD (展開済み) | `/volNAS/Disk1/.builtin-backup/vendor/<date>/` |
-| HDD (パッケージ) | `/volNAS/Disk1/.builtin-backup/pkg/vendor-builtin-backup_<ver>.ipk` |
-| ローカル | `V:\NAS\backup\vendor-builtin-backup_<ver>.ipk` |
+| HDD | `/volNAS/Disk1/.builtin-backup/pkgs/<date>/` |
+| ローカル | `V:\NAS\backup\vendor-pkgs-<date>\` |
+| 復元ツール (g2 ipk) | `/volNAS/Disk1/.builtin-backup/pkg/vendor-builtin-restore_<ver>_g2.ipk` と `V:\NAS\backup` |
 
-復元:
+## ビルトイン全体の 1 ファイル復元 (解体済み)
 
-```sh
-/usr/sbin/builtin-restore-vendor          # 確認あり
-/usr/sbin/builtin-restore-vendor --yes    # 確認なし
-```
+以前の `vendor-builtin-backup`（tar.gz を 1 個の ipk にしたもの）は**解体して廃止**した。
 
-- 現在のファイルは `builtin-backup` が `/rom` を復元元として退避する
-- アカウント・init スクリプト・opkg DB は上書きしない
+- HDD: `/volNAS/Disk1/.builtin-backup/vendor-files/<date>/root/`（6250 ファイル / 138 symlink）
+- ローカル: `V:\NAS\backup\vendor-files-<date>\root`
+- 1 パスずつ復元:
+  ```sh
+  /usr/sbin/builtin-restore-file list
+  /usr/sbin/builtin-restore-file /usr/bin/rsync
+  /usr/sbin/builtin-restore-file /lib/modules
+  ```
+- 復元前に `builtin-backup` が現在のファイルを退避（`/rom` 第一）
+- `restore-all.sh --yes` は全ファイル復元（非推奨。個別を推奨）
+- 対象: `bin` `sbin` `lib`（modules 含む）`usr/sbin`、主要な `usr/bin`、
+  `libssl.so.1.0.0` `libcrypto.so.1.0.0`、`python2.7` `perl5`
+- **除外**: `/etc/passwd` `/etc/shadow` `/etc/group` `/etc/init.d` `/etc/config`
+  `/usr/lib/opkg`（アカウント・設定・opkg DB を壊さないため）
 
 ## 起動時の扱い
 
