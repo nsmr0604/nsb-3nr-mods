@@ -3,6 +3,9 @@
 `/rom`（工場出荷イメージ）から再構築した**ビルトインパッケージ専用の opkg リポジトリ**。
 現代化フィード（リポジトリ直下の `feed/`）とは**別フィード**として扱う。
 
+**配布は GitHub Pages のみ**。NAS 側にはローカル opkg リポジトリを作らない
+（復元は HDD の `rom-pkgs` と `builtin-restore-pkg` を使う）。
+
 ## 内容
 
 | パス | 内容 |
@@ -26,14 +29,8 @@ src/gz builtin https://nsmr0604.github.io/nsb-3nr-mods/builtin
 opkg update
 ```
 
-### NAS 内（ローカル）
-
-ローカルの HDD リポジトリを nginx で配信する場合:
-
-```sh
-src/gz builtin http://127.0.0.1/builtin
-opkg update
-```
+- ローカル (NAS の HDD / nginx) にはリポジトリを置かない
+- ローカル復元は `/usr/sbin/builtin-restore-pkg`（HDD の `rom-pkgs`）を使う
 
 個別復元は opkg でもできるが、通常は `builtin-restore-pkg` を使う:
 
