@@ -16,19 +16,29 @@
 
 ## 方針
 
-1. **通常のバイナリは `/opt`（HDD）に置く**（第一優先）
-2. **sda マウント前にどうしても必要なものだけ**、ビルトインパスへ上書きして
-   `/overlay` に置く（現在は該当なし。mdadm の組立はベンダー `/sbin/mdadm` が担当）
-3. 上書きは `builtin-backup install` を使い、**元ファイルを必ず退避**する
-4. 戻すときは `builtin-backup restore <path>` または `restore-all`
-5. **復旧不能になるクリティカル領域は、バックアップがあっても上書き禁止**
-   (`install` が `REFUSE (critical)` で拒否する)
+1. **`/rom` 復元 ipk があるビルトインは上書き可能**（現代化してよい）。
+   `rom-pkgs/latest` に `status ok` の ipk があり、`builtin-restore-pkg` で戻せる
+   パッケージが対象。上書き前に `builtin-backup check <path>` で確認する
+2. **復旧不能になるクリティカル領域は上書き禁止**。`/opt` に実体を置き、
+   init から `/opt` を呼ぶ
+3. **大きいバイナリ (1MiB 以上) は `/opt` で管理**。overlay を消費しないため。
+   `install` は既定で拒否し、明示する場合だけ `--allow-large`
+4. sda マウント前に必要なものだけビルトインパスへ置く（現在は該当なし）
+5. 上書きは `builtin-backup install` を使い、**台帳に必ず記録**する
+6. 戻すときは `builtin-backup restore <path>`、`restore-all`、
+   `/usr/sbin/builtin-restore-pkg <name>`
 
 ## 使い方
 
 ```sh
-# 上書き (dst が存在すれば自動で backup)
+# 上書き可否の確認 (所有パッケージ / 復元可否 / critical / サイズ)
+builtin-backup check /usr/bin/foo
+
+# 上書き (dst が存在すれば自動で backup。critical / 大きいものは拒否)
 builtin-backup install /opt/bin/foo /usr/bin/foo
+
+# どうしても大きいものを上書きする場合だけ
+builtin-backup install --allow-large /opt/bin/foo /usr/bin/foo
 
 # 退避だけ
 builtin-backup backup /usr/sbin/foo
@@ -45,6 +55,7 @@ builtin-backup verify
 - 復元元: `/rom/<path>` → HDD コピー → `new` (元が無かったので削除)
 - 現在の登録: `/usr/bin/rsync` `/usr/bin/stunnel` `/usr/sbin/smartctl`
   `/usr/sbin/smartd`（いずれも `rom`、コピー無し）
+- サイズ閾値は `LARGE_BYTES`（既定 1048576）で変更できる
 
 ## 上書き禁止 (critical) の範囲
 
