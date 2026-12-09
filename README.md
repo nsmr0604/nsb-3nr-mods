@@ -29,6 +29,7 @@ Elecom **NSB-3NR** (Cortina CS752x / ARMv7 Cortex-A9 / OpenWrt 系 / uClibc 0.9.
 | `docs/` | 実測ナレッジ (nas.md, ssl-audit.md, network-topology.md 等) |
 | `tools/make-index.py` | opkg フィードの `Packages` インデックス生成 |
 | `feed/` | GitHub Pages で配信する `Packages` / `Packages.gz` と `.ipk` 本体 |
+| `builtin-feed/` | **ビルトイン専用の別フィード**。`/rom` 由来の 442 ipk（g2）と索引。現代化フィードとは分離 |
 | `LICENSES/` | 同梱バイナリのライセンス全文 |
 | `SOURCES.md` | **ビルド元・版・ハッシュ・改変の有無（GPL 対応の根拠）** |
 
@@ -67,6 +68,8 @@ Elecom **NSB-3NR** (Cortina CS752x / ARMv7 Cortex-A9 / OpenWrt 系 / uClibc 0.9.
 
 ## opkg フィードの使い方 (NAS 側)
 
+### 現代化フィード (nsb3nr)
+
 ```sh
 # /etc/opkg.conf に 1 行追加 (既存の bcm53xx feed は壊れているので無効化してもよい)
 src/gz nsb3nr https://nsmr0604.github.io/nsb-3nr-mods/
@@ -77,6 +80,24 @@ opkg install musl-runtime musl-tools
 opkg install nginx            # 80/443 を nginx が受ける構成へ
 opkg install openssh-modern   # sshd 10.2p1 を 2222 で併存
 ```
+
+### ビルトインフィード (builtin)
+
+`/rom` 由来のビルトインを戻すための**別フィード**。現代化フィードとは混ぜない。
+
+```sh
+# GitHub Pages から
+src/gz builtin https://nsmr0604.github.io/nsb-3nr-mods/builtin
+
+# NAS 内の HDD リポジトリから (nginx で配信)
+src/gz builtin http://127.0.0.1/builtin
+
+opkg update
+opkg install --force-reinstall <name>
+```
+
+個別復元は `/usr/sbin/builtin-restore-pkg <name>` を使う方が安全。
+詳細は `builtin-feed/README.md`。
 
 **注意**:
 

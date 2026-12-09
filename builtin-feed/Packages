@@ -1,0 +1,6187 @@
+Package: 6in4
+Version: 8-1
+Depends: ip, kmod-ipv6, kmod-sit
+Section: ipv6
+Priority: optional
+Maintainer: Jo-Philipp Wich <xm@subsignal.org>
+Architecture: g2
+Installed-Size: 1816
+Filename: bin/6in4_8-1_g2.ipk
+Size: 2434
+MD5sum: 86429faf99f32a1ca8b27d7cd8431031
+SHA256sum: 24fdeb83bc79aef458589df3802d4a6b97e98105a1c7bad8a943fab8f9256119
+Description: Provides support for 6in4 tunnels in /etc/config/network.
+
+Package: 6rd
+Version: 1.0-0
+Depends: kmod-ipv6
+Section: ipv6
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 1079
+Filename: bin/6rd_1.0-0_g2.ipk
+Size: 1612
+MD5sum: 2dd70c8e7e531c1f0db25f5a41370bd7
+SHA256sum: 80cefb34bab46108e13b4bdb54feeaae6b762cf60e52d8cf6570b2e6db02d40e
+Description: IPv6 script to setup 6rd ipv6 connectivity
+
+Package: 6to4
+Version: 3-1
+Depends: ip, kmod-ipv6, kmod-sit
+Section: ipv6
+Priority: optional
+Maintainer: Jo-Philipp Wich <xm@subsignal.org>
+Architecture: g2
+Installed-Size: 2550
+Filename: bin/6to4_3-1_g2.ipk
+Size: 3126
+MD5sum: bd5578eb6ded81881cb37b4925a0eaa3
+SHA256sum: 3d288d83085a3bda2f778dac30a9f7bc3f870eda3b683a150af305a4969ade92
+Description: Provides support for 6to4 tunnels in /etc/config/network.
+
+Package: MPlayer_New
+Version: r34578-4
+Depends: libjpeg, libpng, directfb, zlib, libsdl, libfreetype, fontconfig, libiconv-full, libmad, libaa, giflib, fribidi, libtheora, libggi, x264, faac, faad2
+Section: multimedia
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 4343479
+Filename: bin/MPlayer_New_r34578-4_g2.ipk
+Size: 4342958
+MD5sum: 73f0f8203396e475e22366a504fa1fdc
+SHA256sum: 15a658758d396add978aaa9e710ffe886e4e64c24447c137254ebed3f9998cb5
+Description: MPlayer is a movie player which runs on many systems.
+
+Package: NeoRaider-mrd6
+Version: 66cda76-1
+Depends: 
+Section: ipv6
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 250797
+Filename: bin/NeoRaider-mrd6_66cda76-1_g2.ipk
+Size: 249690
+MD5sum: 90a039ed72bc0cc268bdf91f51a8c2ce
+SHA256sum: 5773f1e0ee0dc93ed77dc6ff4ab979f63dad37c9be9e091f80d9db9f217cbc3a
+Description: This package contains the source for MRD6 kernel mode.
+
+Package: XML2Dict
+Version: 0.2.2-1
+Depends: python
+Section: language-python
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 3451
+Filename: bin/XML2Dict_0.2.2-1_g2.ipk
+Size: 3964
+MD5sum: cfee45cec2e56aa759ff847d0193c0e0
+SHA256sum: 68319a2afa1cb393dd8ea877aa62c3e21fb864b46062c807495e646172c6a028
+Description: XML2Dict
+
+Package: accel-ppp
+Version: 1.7.3-1
+Depends: libopenssl, libpcre, libpthread, librt, kmod-l2tp, kmod-l2tp-eth, kmod-l2tp-ip, kmod-pppol2tp
+Section: net
+Priority: optional
+Maintainer: Entware team, wl500g-repo.googlecode.com
+Architecture: g2
+Installed-Size: 190437
+Filename: bin/accel-ppp_1.7.3-1_g2.ipk
+Size: 192328
+MD5sum: f7af05aff3eda1fb107e93061b280c5e
+SHA256sum: e852e641f5de3fa4d5afb312d95708e8ba393555b8cdc1b9e2a0912c6512cbc6
+Description: The ACCEL-PPP is high performance PPTP/L2TP/PPPoE server for Linux. Userspace
+
+Package: acl
+Version: 20140812-2
+Depends: libacl
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 17137
+Filename: bin/acl_20140812-2_g2.ipk
+Size: 17774
+MD5sum: 28e0fe36781bab1bfe4a42ef6fdb1d60
+SHA256sum: bb2e2fefe3356af943a000b184d7b6850f4651dc7c357218e6b088e4c7c96028
+Description: Access control list support
+
+Package: algapp
+Version: 0.1-1
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 1147
+Filename: bin/algapp_0.1-1_g2.ipk
+Size: 1790
+MD5sum: ed3c2a3596397ba7ef6b4eba291ad857
+SHA256sum: 00593a2eb2c665d23fe46d96d2f4507b344b82787cdb1f8207c94281739c3af6
+Description: This package installs iptable rules located in
+
+Package: alsa-lib
+Version: 1.0.23-1
+Depends: kmod-sound-core
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 311753
+Filename: bin/alsa-lib_1.0.23-1_g2.ipk
+Size: 311464
+MD5sum: b14f1b38bea9b3979bffb34db7268c9c
+SHA256sum: 879d566bbc747556428056df3019b9279c5c4cebbb706f58fe4712c900ebf54b
+Description: This is the library package for alsa, needed by some userspace programs.
+
+Package: attr
+Version: 20150220-2
+Depends: libattr
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 12380
+Filename: bin/attr_20150220-2_g2.ipk
+Size: 12966
+MD5sum: d33e6effd8079c4b37ba30a9b1243717
+SHA256sum: ee5fc26861b847784a749dd2f75d64b2be0bfa02b5b20ddb36eacfa1657c49b9
+Description: Extended attributes support
+
+Package: avahi-autoipd
+Version: 0.6.31-5
+Depends: libdaemon
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 15768
+Filename: bin/avahi-autoipd_0.6.31-5_g2.ipk
+Size: 16762
+MD5sum: 0aa7e08754dcf13c492b952e745eb896
+SHA256sum: 0f1fb550d713aa1756357deb1a8a5ea626a89371c05a573903f77064d395ea63
+Description: Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
+
+Package: avahi-daemon
+Version: 0.6.31-5
+Depends: libavahi, libexpat, librt, libdbus
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 35818
+Filename: bin/avahi-daemon_0.6.31-5_g2.ipk
+Size: 36876
+MD5sum: 5e8387a30bc39fdbc084c39498c6af7f
+SHA256sum: fb7cd50fb47a33e38ae8658d63d2ea1a77414bce3d710db01916cc7b4d084b07
+Description: Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
+
+Package: avahi-dnsconfd
+Version: 0.6.31-5
+Depends: libavahi
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 7105
+Filename: bin/avahi-dnsconfd_0.6.31-5_g2.ipk
+Size: 8080
+MD5sum: 2421cf499f71570391d60177b99d5925
+SHA256sum: edfcf8f8690a08976c2960bae756c01d4061052a34e4d661cdb13f22d1177fa9
+Description: Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
+
+Package: avahi-utils
+Version: 0.6.31-5
+Depends: libavahi-client
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 16465
+Filename: bin/avahi-utils_0.6.31-5_g2.ipk
+Size: 17596
+MD5sum: a40cc30b22d6875a8a67be214da2ea5c
+SHA256sum: 50ab4c8923ffc295d631456e7beb7b886fc2ce30d08a941db61931204a4d5a4d
+Description: Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
+
+Package: base-files
+Version: 65-unknown
+Depends: 
+Section: base
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 41538
+Filename: bin/base-files_65-unknown_g2.ipk
+Size: 42300
+MD5sum: 7774f76d230a61f862f3b12cd2debdfe
+SHA256sum: 02c95dd372436bd12e17031d1d7aecbdd322a66ed70940933ad1c85c8ff416a8
+Description: This package contains a base filesystem and system scripts for OpenWrt.
+
+Package: binutils
+Version: 2.20.1-3
+Depends: objdump
+Section: devel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 6007982
+Filename: bin/binutils_2.20.1-3_g2.ipk
+Size: 6020976
+MD5sum: c3190d97d8957e47fc5d01605a35728c
+SHA256sum: 49914e4b2c87e8d6f5960632de2e3a5ae07558edb59aa30a6385837aadc598e8
+Description: The Binutils package contains a linker, an assembler, and other tools for handling object files
+
+Package: blkid
+Version: 2.21-4
+Depends: libblkid, libuuid
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 13700
+Filename: bin/blkid_2.21-4_g2.ipk
+Size: 14224
+MD5sum: d0ccfd7db1fef4fc7ab87a9f35bb20ba
+SHA256sum: 4172ec9a36157a0bbf9b5363a0b3e278671ef1fea5893b610b972338c7e7ae30
+Description: This package contains a utility locate/print block device attributes
+
+Package: block-hotplug
+Version: 0.1.0-4
+Depends: block-mount, hotplug2
+Section: base
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 3951
+Filename: bin/block-hotplug_0.1.0-4_g2.ipk
+Size: 4544
+MD5sum: 111227e4e22423da508e8bf325c71be5
+SHA256sum: 538031a821ae861cb5527643ee9f090f4703261dbff11e0351324991a4fb9ee2
+Description: Scripts used to automatically check and mount filesystem and/or swap
+
+Package: block-mount
+Version: 0.1.0-4
+Depends: 
+Section: base
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 3145
+Filename: bin/block-mount_0.1.0-4_g2.ipk
+Size: 3760
+MD5sum: 81da174ef5f600498575b86c3e90be1d
+SHA256sum: 3f81da87ceac2e2df401bfa9c98360750646e1e4a806fb7e67087aa4e54afb92
+Description: Scripts used to mount and check block devices (filesystems and swap)
+
+Package: bridge
+Version: 1.4-1
+Depends: 
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 10009
+Filename: bin/bridge_1.4-1_g2.ipk
+Size: 10568
+MD5sum: 3c97fb0c828feca778ea1fd3d18ac716
+SHA256sum: c85519e99157749faf66e0c863c0890a0d4e655df6cf0fd1c33b5c45a4573436
+Description: Manage ethernet bridging: a way to connect networks together to
+
+Package: busybox
+Version: 1.17.3-2
+Depends: 
+Section: base
+Priority: optional
+Maintainer: Nicolas Thill <nico@openwrt.org>
+Architecture: g2
+Installed-Size: 308701
+Filename: bin/busybox_1.17.3-2_g2.ipk
+Size: 708364
+MD5sum: 87537255183d7a8f5005bf106c4576bb
+SHA256sum: c007db725be2b9194eecd2e63edc0f07ae51ae4d5dadbb71fcd37f2af62e95c6
+Description: The Swiss Army Knife of embedded Linux.
+
+Package: cdrominfo
+Version: 0.1-1
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 1682
+Filename: bin/cdrominfo_0.1-1_g2.ipk
+Size: 2282
+MD5sum: 26df5ec9a537fde797a8d8bf19b7162e
+SHA256sum: 38fe73bfc5c2fb20dfbd0bd0a6841d7756580fe83ab69172bd064b284a55c9d3
+Description: This is a tool. It is used get cdrom information, like tray close/opened.
+
+Package: celestialNAS
+Version: 1.0-3
+Depends: python
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 2877170
+Filename: bin/celestialNAS_1.0-3_g2.ipk
+Size: 2868462
+MD5sum: d0604e3dd4329df5ba81fed009ab0967
+SHA256sum: 76d8e69ae5c94a0f6105c7bb0c6c5be76fbdaacce89b2307fd29e9f5e55bbb12
+Description: Front end UI interface uses the python-django framework to host a webserver
+
+Package: conntrack-tools
+Version: 0.9.15-1
+Depends: libnetfilter-conntrack
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 93253
+Filename: bin/conntrack-tools_0.9.15-1_g2.ipk
+Size: 92536
+MD5sum: fcb03b93becca9d00edcec100efe10cd
+SHA256sum: 6f3f247abf1c8f94be2883deb76b504aa3ad12281f662771cc393718a4d66fbc
+Description: The conntrack-tools are a set of free software userspace tools for Linux
+
+Package: coremark
+Version: 1.0.0-1
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 18015
+Filename: bin/coremark_1.0.0-1_g2.ipk
+Size: 18546
+MD5sum: 2e54c14f537eaf4dac71a258e7e4e263
+SHA256sum: ac4d764e75603e2efda12adc2be5918387f574554985146650129a0173343509
+Description: CoreMark benchmarking tools
+
+Package: cs-iros-g2
+Version: 0-2
+Depends: tcl, cs-user-sdk, tclreadline
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 110146
+Filename: bin/cs-iros-g2_0-2_g2.ipk
+Size: 110372
+MD5sum: 69f059d460313122003e2365be2a1bc5
+SHA256sum: 3b31fca25e7c5f4bd5b2448106202b89698a834c2f48ea5af548328265870bc6
+Description: Cortina iros cli
+
+Package: cs-multi-image
+Version: 1.0-1
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 19462
+Filename: bin/cs-multi-image_1.0-1_g2.ipk
+Size: 20256
+MD5sum: 91e10cd19463b877476e9b39d820b1aa
+SHA256sum: 12e5dd488b02023664fe954518dd303ba030e87070afa7834652a402837c1b4b
+Description: This package installs the host cs.mksb for building
+
+Package: cs-system-upgrade-g2
+Version: 1.1-1
+Depends: cs-multi-image, libcurl
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 24118
+Filename: bin/cs-system-upgrade-g2_1.1-1_g2.ipk
+Size: 24402
+MD5sum: 27342efa9b468017aea6e42ab709dabb
+SHA256sum: a2562277ad1e833ffd2bedf4758bfb8d079356c4158a9eac56e374b8dae4aa78
+Description: Builds and installs utilities for performing
+
+Package: cs-tr069-be
+Version: 1.0.0-1
+Depends: libuci, libuci-lua, lua, uci-precommit
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 3214
+Filename: bin/cs-tr069-be_1.0.0-1_g2.ipk
+Size: 3748
+MD5sum: 765d4b60b651f7505026fb5d9f1060ad
+SHA256sum: 06d84e893e06bc8357c12fd04c9aeb35f31fb65daa428c1365122d940af05f1f
+Description: TR069 backend
+
+Package: cs-user-sdk
+Version: 0-2
+Depends: kmod-cs-sdk-cb
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 4917
+Filename: bin/cs-user-sdk_0-2_g2.ipk
+Size: 5502
+MD5sum: 0d5e97c18c99fece743de7f1c44920aa
+SHA256sum: 2e8c1ce42fefb4a8c99151f87f49163c71a7f776ab17b39545a71fef97bf2c02
+Description: Cortina SDK API for user space
+
+Package: curl
+Version: 7.21.3-1
+Depends: libcurl
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 37010
+Filename: bin/curl_7.21.3-1_g2.ipk
+Size: 37312
+MD5sum: fba644141069700e88d85a2c5c009a1d
+SHA256sum: 4f0eb8b90161cccb4dfb8fb0d9eac9fe0bab3876db52cd710626ea78be38497c
+Description: A client-side URL transfer utility
+
+Package: davfs2
+Version: cvs-head-1
+Depends: libneon, kmod-fuse
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 107556
+Filename: bin/davfs2_cvs-head-1_g2.ipk
+Size: 106280
+MD5sum: e9f37bdd2cb975d8f434d5bdb9977e9c
+SHA256sum: 7e1b910dc6065953f9f4284cfe6dfa52ecd55ce240c60044067afe470c6868a8
+Description: Web Distributed Authoring and Versioning (WebDAV), an extension
+
+Package: dbus
+Version: 1.2.4.6permissive-2
+Depends: libexpat, libdbus
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 143371
+Filename: bin/dbus_1.2.4.6permissive-2_g2.ipk
+Size: 143748
+MD5sum: dc96205d342e64f208b2539bb4b36daf
+SHA256sum: 298f5b19cd640b4097e7dd864b8636bd6e0ae343b57fddf3bac16783dff30a35
+Description: Simple interprocess messaging system (daemon)
+
+Package: ddns-scripts
+Version: 1.0.0-12
+Depends: 
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 6192
+Filename: bin/ddns-scripts_1.0.0-12_g2.ipk
+Size: 6758
+MD5sum: e7be5aaef64cb0218d1d838b5d8cc448
+SHA256sum: e58f9a6c5ae3cbe987d135ed907577aa031bc9c36f2681c1784488d0827973cc
+Description: A highly configurable set of scripts for doing
+
+Package: directfb
+Version: 1.4.2-1
+Depends: libpng, libjpeg, libpthread, libfreetype
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 395609
+Filename: bin/directfb_1.4.2-1_g2.ipk
+Size: 393980
+MD5sum: 60bb53b5efde02637cf4e55ddf6d86e5
+SHA256sum: 9b9be3e6a93334d5da653cd4defd2c9ea9b1d049542516dcd883a8172049066e
+Description: DirectFB is a thin library that provides hardware graphics acceleration, input device handling and abstraction, integrated windowing system with support for translucent windows and multiple display layers, not only on top of the Linux Framebuffer Device. It is a complete hardware abstraction layer with software fallbacks for every graphics operation that is not supported by the underlying hardware.
+
+Package: django-secure
+Version: 1.0.1-1
+Depends: python, python-setuptools
+Section: language-python
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 10201
+Filename: bin/django-secure_1.0.1-1_g2.ipk
+Size: 10892
+MD5sum: 9f53870b77280145a2537461ba7c3c34
+SHA256sum: fd18c5fc609ff06cd830daca0061ada2bd9d147ae81d32003423afdc365895fc
+Description: Helping you remember to do the stupid little things to improve your
+
+Package: django-session-security
+Version: 2.2.4-1
+Depends: python, python-setuptools
+Section: language-python
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 11512
+Filename: bin/django-session-security_2.2.4-1_g2.ipk
+Size: 12208
+MD5sum: 86d4a889f66fbd8662fa14468e353e51
+SHA256sum: e7d7ea13ae0cad916ced0d4cea4236b8c3ac8f2c314bcc345305f7c5b2344228
+Description: This provides a mechanism to logout inactive
+
+Package: django-sslserver
+Version: 0.15-1
+Depends: python, python-setuptools
+Section: language-python
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 4820
+Filename: bin/django-sslserver_0.15-1_g2.ipk
+Size: 5432
+MD5sum: b677821dc285dea5c689704733926ca7
+SHA256sum: dbb6c3f521fccca8bf928fdaa255872807b667f83c3c05be6fafb82059939e5e
+Description: Django SSL Server ships "batteries included" with a self-signed server certificate.
+
+Package: dosfsck
+Version: 3.0.27-1
+Depends: libiconv-full
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 24313
+Filename: bin/dosfsck_3.0.27-1_g2.ipk
+Size: 24746
+MD5sum: 2270359f76e2435f526aeda39f783bc4
+SHA256sum: f2744777572f487e86be45187268756101c6c84a8493d8b424c78cc983ad0d4b
+Description: Utilities to create and check MS-DOS FAT filesystems.
+
+Package: dosfslabel
+Version: 3.0.27-1
+Depends: libiconv-full
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 22961
+Filename: bin/dosfslabel_3.0.27-1_g2.ipk
+Size: 23386
+MD5sum: d270c07022fad8f5bbbdc9689442d46b
+SHA256sum: 783c3c255f1a561bd1a2cef638f1068b662b1236e2e0e6f4a660fd17d521702e
+Description: Utilities to create and check MS-DOS FAT filesystems.
+
+Package: dump_sadb
+Version: 0.1-1
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 4482
+Filename: bin/dump_sadb_0.1-1_g2.ipk
+Size: 5004
+MD5sum: 42592e1036386e46a256dea92b7dfbff
+SHA256sum: d8c095d567084f409a52538e93594455ab138e745d5251adc1d67bd8f37415a8
+Description: Cortina G2 dump IPSec v4 tunnels
+
+Package: dvdrwtool
+Version: 7.1-1
+Depends: libpthread
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 66133
+Filename: bin/dvdrwtool_7.1-1_g2.ipk
+Size: 66048
+MD5sum: f21bc1dd1e0e80624e9aab8e0cbf3000
+SHA256sum: 240c5d2600c015ff5019ca53f4152b12284f8bc0eb6214804fedbf4a0a9b644b
+Description: DVD writing tool
+
+Package: e2fsprogs
+Version: 1.41.12-3
+Depends: libcom_err, libblkid, libuuid, libext2fs, libpthread
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 435296
+Filename: bin/e2fsprogs_1.41.12-3_g2.ipk
+Size: 434920
+MD5sum: c4c92db5bf67a5f8211fb94909aa25b9
+SHA256sum: 01e2e91e05cc68f4641df75ceb4a0b3b98eec7f4717e570be332867026d923d5
+Description: This package contains essential ext2 filesystem utilities which consists of
+
+Package: ebtables
+Version: 2.0.9-2-1
+Depends: kmod-ebtables
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 58853
+Filename: bin/ebtables_2.0.9-2-1_g2.ipk
+Size: 59182
+MD5sum: 7c66b7c0d9c01959e39a49d51a2729fc
+SHA256sum: 4d0061f210c553e324122f532931068fc6e9ece98c8e19413a58d4cec499a4b2
+Description: The ebtables program is a filtering tool for a bridging firewall. The
+
+Package: ethtool
+Version: 2.6.35-1
+Depends: 
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 61523
+Filename: bin/ethtool_2.6.35-1_g2.ipk
+Size: 61686
+MD5sum: cdf794aa2d68063820e62fbbc4abf97b
+SHA256sum: 3496c67bfe092bd6cc47d04c2599b449ad5d4bc7f7b33db882dde0450ab103b7
+Description: ethtool is used for querying settings of an ethernet device and changing them.
+
+Package: faac
+Version: 1.28-0
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 240998
+Filename: bin/faac_1.28-0_g2.ipk
+Size: 241564
+MD5sum: fd703d1c5a56d532057a0f2e8003b2e1
+SHA256sum: 2903b2983e46226bab2d26e71428da9a204023e9ca634f5cd473741e1a05bb6b
+Description: FAAC is an MPEG-4 and MPEG-2 AAC encoder.
+
+Package: faad2
+Version: 2.7-0
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 375344
+Filename: bin/faad2_2.7-0_g2.ipk
+Size: 368902
+MD5sum: ab5a23bea206f2d40afcf11ad1a423e4
+SHA256sum: 5344506e4c7eed384641c58ce91c784e1ccf4e97d6965c3dc5f1cf6de5315d51
+Description: FAAD2 is an open source MPEG-4 and MPEG-2 AAC decoder, it is
+
+Package: fcgi
+Version: 2.4.0-1
+Depends: uclibcxx
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 21640
+Filename: bin/fcgi_2.4.0-1_g2.ipk
+Size: 21442
+MD5sum: f57e5be2674b2ed596b9e219b625ee14
+SHA256sum: 38fcbed8d596f60cde7f194b45fdb0adb9993ec8a194a406de76b84232593667
+Description: FastCGI is a language independent, scalable, open extension to
+
+Package: fcgiwrap
+Version: 1.0.3-1
+Depends: fcgi
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 6484
+Filename: bin/fcgiwrap_1.0.3-1_g2.ipk
+Size: 7018
+MD5sum: a14deef159eb3feff0c3535fde0b7308
+SHA256sum: 6f312972bb8d029545e7c4d09f6322f0309ac55887f28f608065cf7f2bdb2766
+Description: FastCGI wrapper utility for nginx
+
+Package: fdisk
+Version: 2.21-4
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 41680
+Filename: bin/fdisk_2.21-4_g2.ipk
+Size: 41984
+MD5sum: 7f2ea6ac5802e54af8c325cd90e4e6a7
+SHA256sum: 3630569f7dbdc4bcee77dea71577d54b18a5e150bd1ba95cabd13403c41238b5
+Description: This package contains a utility for managing disk partition tables.
+
+Package: firewall
+Version: 2-34.9
+Depends: iptables, iptables-mod-conntrack, iptables-mod-nat
+Section: net
+Priority: optional
+Maintainer: Jo-Philipp Wich <xm@subsignal.org>
+Architecture: g2
+Installed-Size: 12196
+Filename: bin/firewall_2-34.9_g2.ipk
+Size: 12820
+MD5sum: e7d5870c351c81aea3b123347fd6a728
+SHA256sum: 1b087f464f480f33fac317f94ae1a6270d03d75c53b6035d3dcd4b9766beeb64
+Description: UCI based firewall for OpenWrt
+
+Package: fontconfig
+Version: 2.6.0-2
+Depends: libexpat, libfreetype
+Section: xorg-util
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 104994
+Filename: bin/fontconfig_2.6.0-2_g2.ipk
+Size: 105366
+MD5sum: 6c83c6f9942c3ffb5bdad9715634db85
+SHA256sum: 33be6476670aa5595f47d897b0da06d311df84fbf30b5b72d2a6d5a7f1ca6e67
+Description: fontconfig
+
+Package: fribidi
+Version: 0.10.9-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 16610
+Filename: bin/fribidi_0.10.9-1_g2.ipk
+Size: 17132
+MD5sum: 39f6a4b40d6ab3d688319b909e506909
+SHA256sum: 2115501f4fdcd1131deff24f201754449c9e7bdaf20846caeb7b23645d4e0aea
+Description: GNU FriBidi is an implementation of the Unicode Bidirectional Algorithm (bidi)
+
+Package: fuse-exfat
+Version: 0.9.7-1
+Depends: libfuse
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 20664
+Filename: bin/fuse-exfat_0.9.7-1_g2.ipk
+Size: 21342
+MD5sum: c8e7024e4721bc4ab3f859956b319d6f
+SHA256sum: d2fb07baef0a6752d04b5b28ce48f897ea3c037eced7591423fe232c2c26b37f
+Description: This package aims to provide a full-featured exFAT file system implementation
+
+Package: fuse-utils
+Version: 2.8.5-1
+Depends: libfuse
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 11670
+Filename: bin/fuse-utils_2.8.5-1_g2.ipk
+Size: 12282
+MD5sum: 1618f63b9585803253eb2c211dd4e813
+SHA256sum: cf8959e1cb362f574841e35768be02d80a293ff636ac9f38ca215265469450cf
+Description: FUSE (Filesystem in UserSpacE)
+
+Package: g2_diags
+Version: 1.0.0-1
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 22627
+Filename: bin/g2_diags_1.0.0-1_g2.ipk
+Size: 23012
+MD5sum: dc9147d84019430712d957d8c86ab56b
+SHA256sum: 1160109a6e515fa6fbad2fc78fbe06dd469f7050fecd8be220669a7d82f18ac8
+Description: G2 Diagnostic Utilities
+
+Package: g2qos
+Version: 1-1
+Depends: netengine_config, tc
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 6778
+Filename: bin/g2qos_1-1_g2.ipk
+Size: 7326
+MD5sum: 9750d03fc8240eef6282281724538eb9
+SHA256sum: c00b86a19440995d181ae6acb8f35e98e92ffdf4d14a4a374996a6595bf27755
+Description: G2 QoS configuration and init scripts.
+
+Package: getent
+Version: 0.9.32-1
+Depends: 
+Section: util
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 784
+Filename: bin/getent_0.9.32-1_g2.ipk
+Size: 1296
+MD5sum: d71e5b63cc4a8c4bb559850199b33ad8
+SHA256sum: a9b463db486884dd56ce55413134c6c97eb1beaade32b762365e567be7e98788
+Description: getent utility for uclibc
+
+Package: giflib
+Version: 4.1.6-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 14405
+Filename: bin/giflib_4.1.6-1_g2.ipk
+Size: 14980
+MD5sum: 711b73f4e9026b6009b4252a525abcd6
+SHA256sum: 78a7cace187e06b99d4bd8ac2d68d12e17b2b1f566cbae6dfcecf6d367561c07
+Description: giflib is a library for reading and writing gif images.
+
+Package: hfsfsck
+Version: 332.25-1
+Depends: libopenssl
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 102645
+Filename: bin/hfsfsck_332.25-1_g2.ipk
+Size: 103800
+MD5sum: 8da9ba5c4b41468d5ba37f7eb6423924
+SHA256sum: b732a7f8bdd807f43f03bae3490ebf83356dc174ded4342cd42640a022791718
+Description: Utilities to create and check HFS/HFS+ filesystems.
+
+Package: hostapd-mini
+Version: 20110117-1
+Depends: 
+Section: net
+Priority: optional
+Maintainer: Felix Fietkau <nbd@openwrt.org>
+Architecture: g2
+Installed-Size: 81897
+Filename: bin/hostapd-mini_20110117-1_g2.ipk
+Size: 82730
+MD5sum: 5a604bc23bb984bf4c2cc936e640c9da
+SHA256sum: 65191426ab02484ee903de39d2e375f6be95cfc89091156487b63d02e3d99130
+Description: This package contains a minimal IEEE 802.1x/WPA Authenticator (WPA-PSK only).
+
+Package: hostapd-utils
+Version: 20110117-1
+Depends: 
+Section: net
+Priority: optional
+Maintainer: Felix Fietkau <nbd@openwrt.org>
+Architecture: g2
+Installed-Size: 9031
+Filename: bin/hostapd-utils_20110117-1_g2.ipk
+Size: 9624
+MD5sum: 23d3ba2f7633d06d6d7eae47b6f30657
+SHA256sum: 7cbb99c43a9545d0604912746510020d7323f5163ce6b050164a9fb7797318a9
+Description: This package contains a command line utility to control the
+
+Package: hostapd
+Version: 20110117-1
+Depends: 
+Section: net
+Priority: optional
+Maintainer: Felix Fietkau <nbd@openwrt.org>
+Architecture: g2
+Installed-Size: 183814
+Filename: bin/hostapd_20110117-1_g2.ipk
+Size: 82722
+MD5sum: 997267764eb5a3f72d8df66588e25641
+SHA256sum: e2c3497455df3b4184817225758d7697ef03e8ad44dd1eb95865cb1b9d4526a7
+Description: This package contains a full featured IEEE 802.1x/WPA/EAP/RADIUS
+
+Package: hotplug2
+Version: 1.0-beta-4
+Depends: udevtrigger
+Section: base
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 13036
+Filename: bin/hotplug2_1.0-beta-4_g2.ipk
+Size: 13660
+MD5sum: c4fe4f29c6b4999bfc525faef80162c7
+SHA256sum: 954b673c7645c2b9c0af357bc546c73bd0f81a1107eabdbaa07808329cafa701
+Description: Hotplug2 is a trivial replacement of some of the UDev functionality
+
+Package: howl-mdnsresponder
+Version: 1.0.0-3
+Depends: libhowl, libpthread
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 3856
+Filename: bin/howl-mdnsresponder_1.0.0-3_g2.ipk
+Size: 4456
+MD5sum: a24efa02799ff7730f2fa34dabc10b0d
+SHA256sum: 1560487255033d4b5830cd9cb7a05ad103b5bfa29f1b1f04afdbced4f4361ef6
+Description: Howl is a cross-platform implementation of Zeroconf networking.
+
+Package: howl-utils
+Version: 1.0.0-3
+Depends: libhowl
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 5706
+Filename: bin/howl-utils_1.0.0-3_g2.ipk
+Size: 6290
+MD5sum: 77691c7b6b5151df6149e676f0b4b8d9
+SHA256sum: 21fab18e8688649f50a7fc974a9e2eb090a0689cfb92c96a4b7132cc80c72265
+Description: This package contains mDNS (Multicast DNS) client utilities.
+
+Package: ifenslave
+Version: 3.4-1
+Depends: 
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 6216
+Filename: bin/ifenslave_3.4-1_g2.ipk
+Size: 6796
+MD5sum: 964919b79b15bd72964be130efc2e548
+SHA256sum: 98f9f442072dd91685cabe0cb19444d9e718a1f3e3252f839a4f10b19dd7d009
+Description: ifenslave is needed to add/remove interfaces to/from ethernet bond devices.
+
+Package: ifplugd
+Version: 0.28-1
+Depends: libdaemon
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 12992
+Filename: bin/ifplugd_0.28-1_g2.ipk
+Size: 13524
+MD5sum: 07a2ba8338f5ce8c1e5d8fa6ce641783
+SHA256sum: f074b35442f37eed091d28726cbfe4ccda9d7ff562530c36b1e3c0650ce3523c
+Description: Network Interface Plug Detection Daemon
+
+Package: igmpproxy
+Version: 0.1-2
+Depends: cs-iros-g2
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 13778
+Filename: bin/igmpproxy_0.1-2_g2.ipk
+Size: 14382
+MD5sum: 6df97ba1199b0e73aec7e815e1034ae0
+SHA256sum: 3300502067c62780ad060a1626640b1fd7f567e938d2c9360e095bc6c1871d50
+Description: IGMPproxy is a simple dynamic Multicast Routing Daemon using
+
+Package: interface
+Version: 1.0-36
+Depends: yajl, lpthread, lm, ldl, lssl, lcrypto, lsystemlog
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 308249
+Filename: bin/interface_1.0-36_g2.ipk
+Size: 310536
+MD5sum: cab9d952402f3e9f5a07c74db18c04f1
+SHA256sum: 53291b822f010b62a186a912f7ac9519087fe893af6b0766e9970d3a22a1b0b6
+Description: Back end creates raid volumes, claims disks, deletes etc and uses
+
+Package: ip6tables-utils
+Version: 1.4.10-1
+Depends: ip6tables
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 35855
+Filename: bin/ip6tables-utils_1.4.10-1_g2.ipk
+Size: 36408
+MD5sum: b5401c18eadfe1bb93ca7b92a164ce6a
+SHA256sum: 3ce2c60625f084f9614f31a290c03228ffbf2c1acf0942fbf058809f4aaa319a
+Description: ip6tables save and restore utilities
+
+Package: ip6tables
+Version: 1.4.10-1
+Depends: kmod-ip6tables, libiptc, libxtables
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 39905
+Filename: bin/ip6tables_1.4.10-1_g2.ipk
+Size: 40586
+MD5sum: 8014d0f466279c225d948bdc004b0341
+SHA256sum: b24d9584fef223599c09d7e04046ab617c52be6233823ff99c2b710eec6cfc06
+Description: IPv6 firewall administration tool
+
+Package: ip
+Version: 2.6.35-3
+Depends: 
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 83391
+Filename: bin/ip_2.6.35-3_g2.ipk
+Size: 83720
+MD5sum: 57f379b1750e393c89735147dc43cbba
+SHA256sum: 98cc35f045c7d5d5b79ec8b49d494113c03a3dc9f1cceb2f918beab7e03743aa
+Description: Routing control utility
+
+Package: iperf-mt
+Version: 2.0.5-1
+Depends: uclibcxx, libpthread
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 23945
+Filename: bin/iperf-mt_2.0.5-1_g2.ipk
+Size: 24438
+MD5sum: 3de7bce8a3da96b02527599d0ae96531
+SHA256sum: f7452e352157a6011012f2f083e66588cdb7b64d15023e1ab80461fc3198ad5e
+Description: Iperf is a modern alternative for measuring TCP and UDP bandwidth
+
+Package: iperf
+Version: 2.0.5-1
+Depends: uclibcxx
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 22787
+Filename: bin/iperf_2.0.5-1_g2.ipk
+Size: 24432
+MD5sum: d8c96da794dc4f8c293b0dd4367827b1
+SHA256sum: 64dbced02fa7f1eb08daf61eef8f769c37cf27cd2e679ae7bc99cc9477150e61
+Description: Iperf is a modern alternative for measuring TCP and UDP bandwidth
+
+Package: ipsec-tools
+Version: 0.8.1-1
+Depends: libopenssl, kmod-ipsec
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 280871
+Filename: bin/ipsec-tools_0.8.1-1_g2.ipk
+Size: 280496
+MD5sum: 81f93077f4a0ffd28ceb337b1716af16
+SHA256sum: 4fd0a720379613cede738542e718db25443fb1add55c53a50b18c28214fcbae8
+Description: IPsec management tools
+
+Package: iptables-mod-filter
+Version: 1.4.10-1
+Depends: iptables, kmod-ipt-filter
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 8575
+Filename: bin/iptables-mod-filter_1.4.10-1_g2.ipk
+Size: 9074
+MD5sum: 152ba64a3e900a24f27a0828fee14cb4
+SHA256sum: 11f902e6d22b3b41fd80e793fda2a6a2e936575ac7b7a58ad82248088c0390d6
+Description: iptables extensions for packet content inspection.
+
+Package: iptables
+Version: 1.4.10-1
+Depends: kmod-ipt-core, libiptc, libxtables
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 116176
+Filename: bin/iptables_1.4.10-1_g2.ipk
+Size: 118358
+MD5sum: 0f73b378be0c6613d3974db120c17491
+SHA256sum: 1f8436746483c39e906b157f02370c3fc39720e5911f920035a6eb394ddc37a1
+Description: IPv4 firewall administration tool.
+
+Package: iwinfo
+Version: 18
+Depends: libiwinfo
+Section: utils
+Priority: optional
+Maintainer: Jo-Philipp Wich <xm@subsignal.org>
+Architecture: g2
+Installed-Size: 5062
+Filename: bin/iwinfo_18_g2.ipk
+Size: 5598
+MD5sum: 0932a282ce2a93947dd1888c922c8840
+SHA256sum: 499412b07f43fca0742ed8a6e315bab8e9c8ad84e2cf82df96683382f08d986d
+Description: Command line frontend for the wireless information library.
+
+Package: kernel_test
+Version: 0.99-1
+Depends: libevent
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 1127547
+Filename: bin/kernel_test_0.99-1_g2.ipk
+Size: 1126442
+MD5sum: fccdd079e3bae1da70c0b85bd16eb949
+SHA256sum: f551323bfc3b5d412326684582418f3cf4cfbe37dd35b3adaa21a2fe59949eb3
+Description: Cortina G2 testing utilities
+
+Package: kmod-arptables
+Version: 3.4-1
+Depends: kernel (=3.4-1)
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 8232
+Filename: bin/kmod-arptables_3.4-1_g2.ipk
+Size: 8868
+MD5sum: 0e67448557cf7f39a5004eaa6f87a662
+SHA256sum: 54e969097be3aaa8ba60f366cd968e9387a34d78f392776e1be8151bdc49cdcb
+Description: Kernel modules for ARP firewalling
+
+Package: kmod-bonding
+Version: 3.4-1
+Depends: kernel (=3.4-1)
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 43192
+Filename: bin/kmod-bonding_3.4-1_g2.ipk
+Size: 43750
+MD5sum: c18c5c9c8ef22361b3b98cce0535626b
+SHA256sum: 9c0139bd4adff683d1c1c812a37461d1c2408aa8dcf9dad584635179b38eae93
+Description: Kernel module for NIC bonding.
+
+Package: kmod-crypto-spacc-20130715
+Version: 3.4-1
+Depends: kernel (=3.4-1)
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 43367
+Filename: bin/kmod-crypto-spacc-20130715_3.4-1_g2.ipk
+Size: 43490
+MD5sum: 24076cf03e2a58cf2d4c32b44871d5f7
+SHA256sum: 896f0849e6edb198d15a224ba6533cd1af32fb505b4f68f8a94764e896d6145e
+Description: This package contains the source for a crypto driver for CS75XX.
+
+Package: kmod-crypto-test
+Version: 3.4-1
+Depends: kernel (=3.4-1), kmod-crypto-core
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 9569
+Filename: bin/kmod-crypto-test_3.4-1_g2.ipk
+Size: 10100
+MD5sum: 4ba5216ab14c6515b1bbb97359393c45
+SHA256sum: fbbda08d5548d310f3baf775dac94007e6978c8c0a9937675db4e82d6b719048
+Description: Test CryptoAPI module
+
+Package: kmod-cs-sdk-cb
+Version: 3.4+0-2
+Depends: kernel (=3.4-1)
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 5298
+Filename: bin/kmod-cs-sdk-cb_3.4+0-2_g2.ipk
+Size: 5954
+MD5sum: 078d363a5724fda6ccf6a4e88fc22e84
+SHA256sum: 58430978477ff11af336ae0bd401de5d4357f30907c62f4a5a92773148e82f4d
+Description: Cortina sdk call back in kernel
+
+Package: kmod-g2-buildid
+Version: 3.4+1.0-0
+Depends: kernel (=3.4-1)
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 1359
+Filename: bin/kmod-g2-buildid_3.4+1.0-0_g2.ipk
+Size: 2070
+MD5sum: c848b5159a92aeac45aef9d3536d189c
+SHA256sum: 0cd40f1c23072cc33933a0e2d8035cd6b870fb3eb264184bd957188771dd8f33
+Description: This kernel module will supply build id and version information
+
+Package: kmod-g2-crypto-spacc
+Version: 3.4+2.0.0-2
+Depends: kernel (=3.4-1)
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 25991
+Filename: bin/kmod-g2-crypto-spacc_3.4+2.0.0-2_g2.ipk
+Size: 26472
+MD5sum: d5892d0b2e34726b8b5309e68c61ea0b
+SHA256sum: 2f2de1aeba3df33b3ebd388ce3cfd532861e86b14ef76476d43275d495c548fa
+Description: This package contains the source for a crypto driver for CS75XX.
+
+Package: kmod-g2-mtd-tests
+Version: 3.4-1
+Depends: kernel (=3.4-1)
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 22107
+Filename: bin/kmod-g2-mtd-tests_3.4-1_g2.ipk
+Size: 22654
+MD5sum: 4001d517c3c40657e8e3b45aedae65c5
+SHA256sum: 2f40d773edee35090cddebf44c46bfd4f94b37730f845c8a63fa8c373714ebb7
+Description: drivers/mtd/tests
+
+Package: kmod-ipt-nathelper-extra
+Version: 3.4-1
+Depends: kernel (=3.4-1), kmod-ipt-core, kmod-ipt-nat, kmod-textsearch
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 38260
+Filename: bin/kmod-ipt-nathelper-extra_3.4-1_g2.ipk
+Size: 38840
+MD5sum: dce8b8896e8a21c0ab720000af43612d
+SHA256sum: ebfb268bba485dc24e4e2fffc8231fe864128a942ff8bf75a19155c9bce301de
+Description: Extra Netfilter (IPv4) Conntrack and NAT helpers
+
+Package: kmod-libreswan
+Version: 3.4+3.9-1
+Depends: kernel (=3.4-1)
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 154042
+Filename: bin/kmod-libreswan_3.4+3.9-1_g2.ipk
+Size: 152612
+MD5sum: 38726b8fd8696eae4afa890f0047af6b
+SHA256sum: 328ec2fbf2d43148ff69b12f5d9c0e3c194cce0a4e68e1632919e1ca3347011d
+Description: Libreswan is an IPsec implementation for Linux.
+
+Package: kmod-nfnetlink-log
+Version: 3.4-1
+Depends: kernel (=3.4-1), kmod-nfnetlink
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 5241
+Filename: bin/kmod-nfnetlink-log_3.4-1_g2.ipk
+Size: 5922
+MD5sum: 4132dc050ba9387ec514e668f36236e5
+SHA256sum: ec6d17b47f4fe84cfa0759d3ca5ca682e3544c8f925d09ac2ff75cd0e59a08c7
+Description: Kernel modules support for logging packets via NFNETLINK
+
+Package: kmod-nfnetlink-queue
+Version: 3.4-1
+Depends: kernel (=3.4-1), kmod-nfnetlink
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 5468
+Filename: bin/kmod-nfnetlink-queue_3.4-1_g2.ipk
+Size: 6150
+MD5sum: db94cc6c27f749e7e46e89d4a90732ef
+SHA256sum: 6443a59de5e3a47f743b1f39eb5fc9c95a0da4b09b95a94032b24e1a21c22847
+Description: Kernel modules support for queueing packets via NFNETLINK
+
+Package: kmod-ntfs
+Version: 3.4+8.0-1
+Depends: kernel (=3.4-1)
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 657944
+Filename: bin/kmod-ntfs_3.4+8.0-1_g2.ipk
+Size: 660556
+MD5sum: 56d3f324565cd5f1151c86dfeb2f4a6f
+SHA256sum: 1d4710588cf2d727f008037db065058444e35095630f2f7c52e56fa5693cb02e
+Description: This package contains Paragon NTFS&HFS for Linux 8.0
+
+Package: kmod-qtn-pcie-host
+Version: 3.4+v36.6.0.23-1
+Depends: kernel (=3.4-1), qcsapi
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 4209210
+Filename: bin/kmod-qtn-pcie-host_3.4+v36.6.0.23-1_g2.ipk
+Size: 4210252
+MD5sum: 54d60ff6f7c86f7ddc5ac92ce6d0e92c
+SHA256sum: b0a63d8b3248fce7582fe2875c5896965acfe3e34d81a89210318b0a6ce42c56
+Description: Kernel module for Quantenna PCIe host driver
+
+Package: kmod-quota
+Version: 3.4-1
+Depends: kernel (=3.4-1)
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 7899
+Filename: bin/kmod-quota_3.4-1_g2.ipk
+Size: 8516
+MD5sum: 405b559dcc6778f858dba61fa76851a3
+SHA256sum: 750425d4e18b2d483d72e4dd901c2d4d13784d3ad2b5e7f52c62c486afe4d993
+Description: Kernel module for Quota support
+
+Package: kmod-rtl8192ee
+Version: 3.4+v1_6-1
+Depends: kernel (=3.4-1), libopenssl, rtl8192ee-utils
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 712113
+Filename: bin/kmod-rtl8192ee_3.4+v1_6-1_g2.ipk
+Size: 710008
+MD5sum: 114ca5732eb8ba5232be5ebbd3b1f791
+SHA256sum: b17597eb3dd6fd51ce22e13c1d91361c7a5cd71353d779f9e8af16a5dd90aa57
+Description: This package contains a driver for rtl8192ee chipsets.
+
+Package: kmod-rtl83xx
+Version: 3.4+1.2.7-1
+Depends: kernel (=3.4-1)
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 55865
+Filename: bin/kmod-rtl83xx_3.4+1.2.7-1_g2.ipk
+Size: 56954
+MD5sum: 6de55206ae10c25143201087df156616
+SHA256sum: 73049e56cd9191cb4af2fbbc80ba2a0f61058e43fcbb50d4b0578edf837f4464
+Description: This package contains switch drivers for Realtek RTL8305/8307/8363/8365/8367/8368 switches
+
+Package: kmod-usb-ohci
+Version: 3.4-1
+Depends: kernel (=3.4-1), kmod-usb-core
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 12600
+Filename: bin/kmod-usb-ohci_3.4-1_g2.ipk
+Size: 13238
+MD5sum: 592b24df97bd2ce7a833d650c21084cd
+SHA256sum: 5873d1dfb0aa91b4b9373447875cdd2a37288db834cc3cbc66cea6e3f8c56ff3
+Description: Kernel support for USB OHCI controllers
+
+Package: kmod-usb2
+Version: 3.4-1
+Depends: kernel (=3.4-1), kmod-usb-core
+Section: kernel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 22589
+Filename: bin/kmod-usb2_3.4-1_g2.ipk
+Size: 23268
+MD5sum: f3d120613624c446a009bf9a3ef10fa0
+SHA256sum: b9ac57fa6e375734a00498d7b9030630b10fbccc207e55eaa5ed499f0bbfdc8b
+Description: Kernel support for USB2 (EHCI) controllers
+
+Package: krb5-client
+Version: 1.13.1-1
+Depends: krb5-libs
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 35952
+Filename: bin/krb5-client_1.13.1-1_g2.ipk
+Size: 36686
+MD5sum: 5da8ff6acf4e7e29d4089499eafffe8f
+SHA256sum: 41920b4c2a856da4f0391129867cf532fbde4d33bd1e7ffe10adefcef1b20a79
+Description: Kerberos 5 Client
+
+Package: krb5-libs
+Version: 1.13.1-1
+Depends: libncurses
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 652343
+Filename: bin/krb5-libs_1.13.1-1_g2.ipk
+Size: 650076
+MD5sum: e9a79fd7bed5b76704a1f184ffc89a06
+SHA256sum: 36ade9cf152271ecdbcbb45b7896360576ed8b6fdafd22546f1695adf9c5f845
+Description: Kerberos 5 Shared Libraries
+
+Package: krb5-server
+Version: 1.13.1-1
+Depends: krb5-libs, libpthread
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 126561
+Filename: bin/krb5-server_1.13.1-1_g2.ipk
+Size: 126732
+MD5sum: c145b4f83aa55ca829dd1cfcbcd4c23e
+SHA256sum: 9699f310da2b5e2d33d57c02902c9670e446902d9012d6e4e62e82412ad4bdba
+Description: Kerberos 5 Server
+
+Package: l2tpv3tun
+Version: 0.2-1
+Depends: libnl, ip, kmod-l2tp, kmod-l2tp-ip, kmod-l2tp-eth
+Section: net
+Priority: optional
+Maintainer: Thomas Heil <heil@terminal-consulting.de>
+Architecture: g2
+Installed-Size: 10325
+Filename: bin/l2tpv3tun_0.2-1_g2.ipk
+Size: 11008
+MD5sum: fcc88eab13b664bb5e250b71eb75e2fb
+SHA256sum: 385d12fa497c87c1a8a24edf068820abdda23c854308560830e9dbdd6f16370a
+Description: The l2tpv3tun utility is a command line frontend for configuring static
+
+Package: lcdDaemon
+Version: 1.0-1
+Depends: lpthread, lm, ldl, lssl, lcrypto, lsystemlog
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 34542
+Filename: bin/lcdDaemon_1.0-1_g2.ipk
+Size: 35332
+MD5sum: f8af52d90967b268b438ef5cd10b0042
+SHA256sum: adabff31168b032a890bc8c36f161d5beafb80ca5d98b013e6687d9e23501f73
+Description: Back end for lcd led
+
+Package: ldconfig
+Version: 0.9.32-65
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 8512
+Filename: bin/ldconfig_0.9.32-65_g2.ipk
+Size: 9050
+MD5sum: ce4a9abc903dda2620f5d6bf86401654
+SHA256sum: e89888e6cbc6a56180a87c23deccad22c65132c94ecb10ae623d6c8cd0f43d51
+Description: Shared library path configuration
+
+Package: ldd
+Version: 0.9.32-65
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 4669
+Filename: bin/ldd_0.9.32-65_g2.ipk
+Size: 5156
+MD5sum: 9e5d2a07172049094c0e49b943dfe3bc
+SHA256sum: 93457dab02effb9018dffec88689e80f1d819ff8f5f1e59f0e58e69c939e353a
+Description: LDD trace utility
+
+Package: libaa
+Version: 1.2-1
+Depends: libncurses
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 31326
+Filename: bin/libaa_1.2-1_g2.ipk
+Size: 31486
+MD5sum: 86f53e2ead3419e7099924336aa12fc8
+SHA256sum: e8990802269b843f5d4ede2b187d618d4740a9d1caf5b5f46abdb61209b9e00c
+Description: Ascii-Art rendering library
+
+Package: libacl
+Version: 20140812-2
+Depends: libattr
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 11869
+Filename: bin/libacl_20140812-2_g2.ipk
+Size: 12432
+MD5sum: 1eb3efd35d6e10ddbd1a82fe04d059b5
+SHA256sum: a046c6478aedb4ca66ff564c3172204b4e8c82e1c45f73fc1af7117c807e3255
+Description: Access control list support
+
+Package: libattr
+Version: 20150220-2
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 6330
+Filename: bin/libattr_20150220-2_g2.ipk
+Size: 6900
+MD5sum: 27cbad0c6b2bfa307c59a24edf593ebc
+SHA256sum: 3402a6537872808301dc873a539161eb8bd1520e2b166d2bf89c3ebe8af9e31c
+Description: Extended attributes support
+
+Package: libavahi-client
+Version: 0.6.31-5
+Depends: libavahi-dbus-support, avahi-daemon
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 16658
+Filename: bin/libavahi-client_0.6.31-5_g2.ipk
+Size: 17576
+MD5sum: 4eaec82970822dadb001cc4e431f01ab
+SHA256sum: 51fa3f92486ef42b14178d70341c5534328a49aa738f40e7fafe4b36abefa595
+Description: Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
+
+Package: libavahi-dbus-support
+Version: 0.6.31-5
+Depends: dbus, libavahi
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 591
+Filename: bin/libavahi-dbus-support_0.6.31-5_g2.ipk
+Size: 1736
+MD5sum: 1db744fda74bb45529fd80a7594d677a
+SHA256sum: 39284632b463374478b823b0022ec634b438010cb0fb5db39d55c3f1c9cc372c
+Description: Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
+
+Package: libavahi
+Version: 0.6.31-5
+Depends: libdaemon, libpthread, libgdbm
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 65647
+Filename: bin/libavahi_0.6.31-5_g2.ipk
+Size: 66360
+MD5sum: a2f915dae789462460d020e930d4c75c
+SHA256sum: 4a2ffa8b9278d2667c26bd6b5ef29bbddc4c87615de741a7f13d21a2869ce023
+Description: Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf)
+
+Package: libblkid
+Version: 2.21-4
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 134634
+Filename: bin/libblkid_2.21-4_g2.ipk
+Size: 135214
+MD5sum: 9249692a4ee0de4611b44c8e93bb6fc3
+SHA256sum: 274b063bef07b6d7da7d0726877808ade3167cbcf9f74156caf23e6167501756
+Description: The blkid library which allows system programs like fsck and mount to
+
+Package: libc
+Version: 0.9.32-65
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 317017
+Filename: bin/libc_0.9.32-65_g2.ipk
+Size: 315332
+MD5sum: 6983ff4cec27bcb8bf80d4b1bd096642
+SHA256sum: 0650e9465b3ec8cdc094e8eed98bfb600f4a8d3b84fe226e12f2ea149dbf4c61
+Description: C library
+
+Package: libcap-ng
+Version: 0.7.4
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 7901
+Filename: bin/libcap-ng_0.7.4_g2.ipk
+Size: 8520
+MD5sum: 2f7b91fb1927b7d439ad00d3dde77b9b
+SHA256sum: da38271ac6d0c634a6b7817d88e66114e6fbe7d07a86ed7994bc732df40529dc
+Description: make programming with posix capabilities
+
+Package: libcharset
+Version: 1.11.1-2
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 3109
+Filename: bin/libcharset_1.11.1-2_g2.ipk
+Size: 3664
+MD5sum: 139c690e82cbf2642aff4286d3a4ec5e
+SHA256sum: 84473883b3e5ae27dda5bbdf675fb2ea7ee1dc603e5560027ee5694f19235016
+Description: Character set conversion  library
+
+Package: libcom_err
+Version: 1.41.12-3
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 4442
+Filename: bin/libcom_err_1.41.12-3_g2.ipk
+Size: 4960
+MD5sum: 54d166cefacf00a3da9bf10be4f0e230
+SHA256sum: cfe86788b30b148483b792e34c02073dcd16764c96a0f4e9e45fc0c60c3c04ba
+Description: libcom_err is a library providing common error descriptions
+
+Package: libcurl
+Version: 7.21.3-1
+Depends: libopenssl, zlib
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 124614
+Filename: bin/libcurl_7.21.3-1_g2.ipk
+Size: 125768
+MD5sum: 2011fc3599b449b27d3ff141b293bf22
+SHA256sum: 21165ea1ec781c5f126caa5ca45d26e5ddf99a4202ea82fe9697e41885a144e0
+Description: A client-side URL transfer library
+
+Package: libdaemon
+Version: 0.14-2
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 8214
+Filename: bin/libdaemon_0.14-2_g2.ipk
+Size: 9034
+MD5sum: 7ca2092f0fe72b08ce83403915355f4c
+SHA256sum: c24e9b7127f9d6fccf6b1a797c70bf2652f3ebda51bcbd81f00afd92cc2e83ac
+Description: libdaemon is a lightweight C library that eases the writing of UNIX daemons.
+
+Package: libdb47
+Version: 4.7.25.NC-6
+Depends: libxml2
+Section: libs
+Priority: optional
+Maintainer: W. Michael Petullo <mike@flyn.org>
+Architecture: g2
+Installed-Size: 281834
+Filename: bin/libdb47_4.7.25.NC-6_g2.ipk
+Size: 283636
+MD5sum: bff5fb61e964d72dd1af34ad0a1516b1
+SHA256sum: da0bd877c12f02b6958354e3a8bf7aa9ea5d366781cdf7562ce8dfbf533c3b69
+Description: Berkeley DB library (4.7).
+
+Package: libdbus
+Version: 1.2.4.6permissive-2
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 87755
+Filename: bin/libdbus_1.2.4.6permissive-2_g2.ipk
+Size: 88638
+MD5sum: 63924191add93b9b7444544bc954dacb
+SHA256sum: c00e22012ede1f5d38858939d6a317fa80c000ecf53cf3fc4480840a688d4ec1
+Description: Simple interprocess messaging system (library)
+
+Package: libdevmapper
+Version: 2.02.64-3
+Depends: kmod-dm
+Section: libs
+Priority: optional
+Maintainer: Stefan Monnier <monnier@iro.umontreal.ca>
+Architecture: g2
+Installed-Size: 51762
+Filename: bin/libdevmapper_2.02.64-3_g2.ipk
+Size: 52610
+MD5sum: c2a9412082fef5b0a471f5b022acd3c1
+SHA256sum: 059aaa851e7f0a33ac69526b35c6f32726b1ec608af1a2721da4eb689b731264
+Description: The Linux Kernel Device Mapper is the LVM (Linux Logical Volume Management)
+
+Package: libelf
+Version: 0.8.13-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 27233
+Filename: bin/libelf_0.8.13-1_g2.ipk
+Size: 27750
+MD5sum: fc7c37d832579ebed917d672141705af
+SHA256sum: ce3c37541885724cb978fc83de631d7a72fc144e393014f572fa06bcfea9328e
+Description: ELF object file access library
+
+Package: libevent2
+Version: 2.0.10-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 100621
+Filename: bin/libevent2_2.0.10-1_g2.ipk
+Size: 101550
+MD5sum: 9c286473c2e2a9677721a44f02664120
+SHA256sum: 98abbd9e55876d8ec144d33fcb8d8998dc8ad9eaeebc4d5fa84e9cb7dc53796a
+Description: The libevent API provides a mechanism to execute a callback function
+
+Package: libevent
+Version: 1.4.14b-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 38548
+Filename: bin/libevent_1.4.14b-1_g2.ipk
+Size: 39172
+MD5sum: a5634e2a75dd14681ee6657c5a8e6593
+SHA256sum: 5202f0242299a4c907a7fc8cb91e0e54d29ffade6cb219ba4fc5b2363d2ef72f
+Description: The libevent API provides a mechanism to execute a callback function
+
+Package: libexif
+Version: 0.6.19-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 63638
+Filename: bin/libexif_0.6.19-1_g2.ipk
+Size: 63836
+MD5sum: f216772cd700655e4741fcf8abfb422f
+SHA256sum: 0e1215eb46cdee9cf58fc87cfc357f84a10e6cd960d89f5de7fb2c9e3d652372
+Description: libexif is a library for parsing, editing, and saving EXIF data. It is
+
+Package: libexpat
+Version: 2.0.1-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 44989
+Filename: bin/libexpat_2.0.1-1_g2.ipk
+Size: 45806
+MD5sum: a63910657aabd147240b064854e15c93
+SHA256sum: e1a7187020bf0817fd10af0023fb5e8c79493929592bf9df23ab32e039eaad27
+Description: A fast, non-validating, stream-oriented XML parsing library.
+
+Package: libext2fs
+Version: 1.41.12-3
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 69465
+Filename: bin/libext2fs_1.41.12-3_g2.ipk
+Size: 70358
+MD5sum: 05b5977c2e1c6bf290c9c386449a102a
+SHA256sum: c6010d4efbd4e16e348604b7e1405535051c9f3b1bb6fc016d00df52953ab2b5
+Description: libext2fs is a library which can access ext2, ext3 and ext4 filesystems.
+
+Package: libffi
+Version: 3.0.9-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 12351
+Filename: bin/libffi_3.0.9-1_g2.ipk
+Size: 13164
+MD5sum: 72a0bdb606b1cf3cb6cb208e2b20e650
+SHA256sum: e6c565e79c4e254ea9f1ec0038fe39ebd8604924ae3417c922a55e83a9b4f38a
+Description: The libffi library provides a portable, high level programming interface to
+
+Package: libffmpeg
+Version: 0.6.3-5
+Depends: libpthread, zlib, libvpx, faac
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 2277205
+Filename: bin/libffmpeg_0.6.3-5_g2.ipk
+Size: 2264280
+MD5sum: abf9ec217937fef31dfabd633e892ee3
+SHA256sum: 5190ee0cdb27b69e4360c7674dafa9e0c2a5f74a7940298928c73de1e7c3db58
+Description: FFmpeg libraries
+
+Package: libflac
+Version: 1.1.2-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 66871
+Filename: bin/libflac_1.1.2-1_g2.ipk
+Size: 67554
+MD5sum: e4b7300fa3e9efd922dc275d61ec803f
+SHA256sum: ba3e8a0e6f09a6c9cfda9660e165621eff96e72725c3660b05d6db2e01dc8b56
+Description: Free Lossless Audio Codec library
+
+Package: libfreetype
+Version: 2.3.12-1
+Depends: zlib
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 227003
+Filename: bin/libfreetype_2.3.12-1_g2.ipk
+Size: 227448
+MD5sum: 67f6b858b135d3ed3a7a9d2f4fa6d345
+SHA256sum: f9ec877f8a098017c6fe27df3a01665c9feb61384a59d76a44105d302121e5b0
+Description: The FreeType project is a team of volunteers who develop free,
+
+Package: libfuse
+Version: 2.8.5-1
+Depends: kmod-fuse
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 47451
+Filename: bin/libfuse_2.8.5-1_g2.ipk
+Size: 47982
+MD5sum: 86791301e9781ccb5a7d263b0ef6f0fc
+SHA256sum: 8c50815ad8765e98d765798b527ef42f834bb421598c8681dba3c1344f7d7bdc
+Description: FUSE (Filesystem in UserSpacE)
+
+Package: libgcc
+Version: 4.5.1+l-65
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 19546
+Filename: bin/libgcc_4.5.1+l-65_g2.ipk
+Size: 20076
+MD5sum: f4db29447c8f8e813c1a819211a07939
+SHA256sum: 2229467d8d61170b6d18f35d69aaeafcb2f490675f0bff0fdc731319134406ba
+Description: GCC support library
+
+Package: libgcrypt
+Version: 1.5.0-1
+Depends: libgpg-error
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 154176
+Filename: bin/libgcrypt_1.5.0-1_g2.ipk
+Size: 154646
+MD5sum: e01d74becde0862a29f23c6c0e6115ba
+SHA256sum: ba7cd0d9981d43ff66b73f9c31856eb5aa29b2435116a5cc607884ddb5e7846c
+Description: This is a general purpose cryptographic library based on the code from
+
+Package: libgdbm
+Version: 1.8.3-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 9527
+Filename: bin/libgdbm_1.8.3-1_g2.ipk
+Size: 10028
+MD5sum: 964db569564d672a3d40e7aa75448993
+SHA256sum: 265d0155b78c730365501ccd004709c0540572c48af375485e6ee8843cbc5f41
+Description: GNU database manager
+
+Package: libggi
+Version: 2.2.2-1
+Depends: libgii
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 361159
+Filename: bin/libggi_2.2.2-1_g2.ipk
+Size: 370296
+MD5sum: c5351ca4199c576ff1a7498d4338f986
+SHA256sum: 298ede62a84f5f014e1c98e9198129a9b61ecc601d8cd072e2a18804a4cc299d
+Description: LibGGI is the central library in the GGI project, hence the name.
+
+Package: libgii
+Version: 1.0.2-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 100203
+Filename: bin/libgii_1.0.2-1_g2.ipk
+Size: 100000
+MD5sum: 414fb71623529f178bed05d6b68b358d
+SHA256sum: f99a5fc65b238d2cb7a183e85480668a7df907d261978cc2d89b7a3e2b61a53b
+Description: LibGII is intended to be to input what our LibGGI library is to graphics.
+
+Package: libgmp
+Version: 4.3.1-2
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 147814
+Filename: bin/libgmp_4.3.1-2_g2.ipk
+Size: 148812
+MD5sum: a86ad74e3061124f9b61ae31c31c2e5f
+SHA256sum: 438d79644a5a67891d803eaee97cd92286cf1e14a5170f361fe51e3c38ad2b2e
+Description: GMP is a free library for arbitrary precision arithmetic, operating on
+
+Package: libgpg-error
+Version: 1.9-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 5017
+Filename: bin/libgpg-error_1.9-1_g2.ipk
+Size: 5676
+MD5sum: 2b2a682d839c17b5139079777e7b264d
+SHA256sum: c5d62b0b04841941de3a70792906ce072bf87c4db94f4e613aa5a31e2bc80582
+Description: An helper library for common error codes and descriptions.
+
+Package: libgssglue
+Version: 0.4-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 12307
+Filename: bin/libgssglue_0.4-1_g2.ipk
+Size: 12804
+MD5sum: d9b6576a8a661ce445bbf49bbdcb0d48
+SHA256sum: 38324d8f12e4561d42f28495680c5a3132ebf099485e568fb986e3db0c80b57c
+Description: Library libgssglue
+
+Package: libhowl
+Version: 1.0.0-3
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 81392
+Filename: bin/libhowl_1.0.0-3_g2.ipk
+Size: 82080
+MD5sum: a955927cd414dea0765f46237a69dc52
+SHA256sum: affaaf19791b98ad1d8e276034d6a7c6b5be5167999fddd225e680f8f70d5e41
+Description: Howl is a cross-platform implementation of Zeroconf networking.
+
+Package: libiconv-full
+Version: 1.11.1-2
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 742136
+Filename: bin/libiconv-full_1.11.1-2_g2.ipk
+Size: 716196
+MD5sum: 1c579d49addb785e4f368a9650b647db
+SHA256sum: b06509ef91fc3c92d418c0a5e85ace5036cd54320f578e9d51f79051fa5735c5
+Description: Character set conversion  library
+
+Package: libiconv
+Version: 4
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 168
+Filename: bin/libiconv_4_g2.ipk
+Size: 724
+MD5sum: 082e7e0c5c85fd1f87d5affddecf3b92
+SHA256sum: 2901ff2f29c42d60a2ff22d7d8a1f526b776b0fe852ebb919e81eb05bfab9a5d
+Description: Tiny drop-in replacement for the GNU Character set conversion library
+
+Package: libid3tag
+Version: 0.15.1b-3
+Depends: zlib
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 26090
+Filename: bin/libid3tag_0.15.1b-3_g2.ipk
+Size: 26574
+MD5sum: d298acdb0501391c6a53dfd102ddafa6
+SHA256sum: 1ba22f9dc4c6105f8143193f2c6070717ad4933fba8c5176197e74ed79c75bd7
+Description: libid3tag is a library for reading and (eventually) writing ID3 tags, both
+
+Package: libintl-full
+Version: 0.18.1.1-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 33749
+Filename: bin/libintl-full_0.18.1.1-1_g2.ipk
+Size: 34308
+MD5sum: f7b3cad82e914754ac99ff54f56d3b6e
+SHA256sum: da07898b01c6a06085fca0af91939cd8bf00d491755d3ce749d87764aeeb3c50
+Description: GNU Internationalization library
+
+Package: libintl
+Version: 2
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 167
+Filename: bin/libintl_2_g2.ipk
+Size: 710
+MD5sum: b35b1fb1080778c49a66f5ff5d8c8b6f
+SHA256sum: f47993aad515298b862a4f6303298f0f4ac016e2ec825cacc4140ec774e4ba62
+Description: Stub header for the GNU Internationalization library
+
+Package: libiptc
+Version: 1.4.10-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 15275
+Filename: bin/libiptc_1.4.10-1_g2.ipk
+Size: 15834
+MD5sum: c52e1d2ef0b59b4705e91ca4265ecb6a
+SHA256sum: ff50ebb0e81d207cfc4dcbf4850779da6d2537327681c52500eccdb79f079393
+Description: IPv4/IPv6 firewall - shared libiptc library
+
+Package: libiwinfo-lua
+Version: 18
+Depends: libiwinfo, liblua, lua
+Section: lang
+Priority: optional
+Maintainer: Jo-Philipp Wich <xm@subsignal.org>
+Architecture: g2
+Installed-Size: 5155
+Filename: bin/libiwinfo-lua_18_g2.ipk
+Size: 5706
+MD5sum: fafef0c91ad67d726d47760e4118e115
+SHA256sum: d620b53332ee39184c5c977259f1440b07d973c6b1a2f13eeac7569bd3f74e48
+Description: This is the Lua binding for the iwinfo library. It provides access to all enabled
+
+Package: libiwinfo
+Version: 18
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: Jo-Philipp Wich <xm@subsignal.org>
+Architecture: g2
+Installed-Size: 9356
+Filename: bin/libiwinfo_18_g2.ipk
+Size: 9936
+MD5sum: 0171c0d91b2195ce4f5d1c0b51adab31
+SHA256sum: e1fbbcebcc2079f752b1c9ea4652c9be2b60adf2d8c2fc02c65588cf7bc889e7
+Description: Wireless information library with consistent interface for proprietary Broadcom,
+
+Package: libjpeg
+Version: 6b-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 61729
+Filename: bin/libjpeg_6b-1_g2.ipk
+Size: 62342
+MD5sum: 8e20b003ec3b6debf447b15a162c2356
+SHA256sum: 5bd6d72f79806c22fb092263f18df368650e7d900ebbecb8b3e878c455cca592
+Description: The Independent JPEG Group's JPEG runtime library
+
+Package: liblua
+Version: 5.1.4-7
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 69025
+Filename: bin/liblua_5.1.4-7_g2.ipk
+Size: 69920
+MD5sum: e6693520379324d941abf218a8b23952
+SHA256sum: ccfd2ca8094909abfd696d42026449e6e4b8772a8eb6ea4d4721dc759d59764e
+Description: Lua is a powerful light-weight programming language designed for extending
+
+Package: liblzo
+Version: 2.04-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 42310
+Filename: bin/liblzo_2.04-1_g2.ipk
+Size: 43076
+MD5sum: ce6185c86cdf620f1a4d55c08457af18
+SHA256sum: e19c29066ae3a29f3bc88722bda3619cd069a6e6f90b7c04cccaea463bde647d
+Description: LZO is a data compression library which is suitable for data de-/compression in
+
+Package: libmad
+Version: 0.15.1b-3
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 62856
+Filename: bin/libmad_0.15.1b-3_g2.ipk
+Size: 61310
+MD5sum: cee8c3d5c328673c92161e0074069ee4
+SHA256sum: 3d03724058f023939b838bc7ef980a10bdc66f810c687626e0004c5edcffac8f
+Description: MAD is a high-quality MPEG audio decoder. It currently supports
+
+Package: libncurses
+Version: 5.7-3
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 121231
+Filename: bin/libncurses_5.7-3_g2.ipk
+Size: 121300
+MD5sum: d807494d47e092762a34a9baeb041dcd
+SHA256sum: 8f6f1e130aff43f6d164238d7978f29bb71e13d9954b492e0181455e0480c29f
+Description: Terminal handling library
+
+Package: libneon
+Version: 0.29.3-1
+Depends: libopenssl, libexpat
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 56437
+Filename: bin/libneon_0.29.3-1_g2.ipk
+Size: 56710
+MD5sum: caea22058e061176ccf4f18955cb8664
+SHA256sum: 0fc2e75bbc1a98ac1dc029b7db7647b654a6e7082e53f26f1af51018213b9dfb
+Description: HTTP and WebDAV client library
+
+Package: libnetfilter-conntrack
+Version: 0.9.0-1
+Depends: libnfnetlink, kmod-nf-conntrack-netlink
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 19821
+Filename: bin/libnetfilter-conntrack_0.9.0-1_g2.ipk
+Size: 20602
+MD5sum: f0af4534e7f77b4f0a844959e0ce4a3c
+SHA256sum: fff9da0b4044ad64a21b9b0693e79059d6f40d387f2e46d3999355f85c5fbee0
+Description: libnetfilter_conntrack is a userspace library providing a programming
+
+Package: libnetsnmp
+Version: 5.4.4-3
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 353691
+Filename: bin/libnetsnmp_5.4.4-3_g2.ipk
+Size: 355508
+MD5sum: c7370e4a1502f72260a6747347f8a63e
+SHA256sum: 32e8229371834af593b0c9e9aebcb13897a1d10a98b27244225cbe165f8e0336
+Description: Simple Network Management Protocol (SNMP) is a widely used protocol for
+
+Package: libnfnetlink
+Version: 1.0.0-2
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 9912
+Filename: bin/libnfnetlink_1.0.0-2_g2.ipk
+Size: 10568
+MD5sum: 75391023be162c9c14ca6b2cef8221d9
+SHA256sum: 9aac826004e17cf3dd940f8d2ed38501fd135f9bd2bddc85a64dc3d5cd61a4fc
+Description: libnfnetlink is is the low-level library for netfilter related kernel/userspace communication.
+
+Package: libnl
+Version: 1.1-4
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 91732
+Filename: bin/libnl_1.1-4_g2.ipk
+Size: 92042
+MD5sum: 9756327d980dfb4bb8784fcbbcdd15c3
+SHA256sum: e80b260b88c49bc9ae681028cfbf83ac33efe3dc9dc45bf8cd357fe0a872c7f6
+Description: This package contains a library for applications dealing with netlink sockets
+
+Package: libnspr
+Version: 4.10.6
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 98025
+Filename: bin/libnspr_4.10.6_g2.ipk
+Size: 99118
+MD5sum: ea92cfea320e3796ecbbe5eb974870e7
+SHA256sum: ef095ac5cb02394ed206b70e4fcbc8424d35df1cb621f5b23e89398c0f3e022f
+Description: a platform-neutral API for system level and libc-like functions
+
+Package: libnss
+Version: 3.16.3
+Depends: libsqlite3, libnspr, zlib, libunbound
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 3186901
+Filename: bin/libnss_3.16.3_g2.ipk
+Size: 3181732
+MD5sum: aac57af92d4ba9624dcc796966465cec
+SHA256sum: 4ab017a06479cc9b1e970bae0ae634c24e7bd1e0e86fa407824b5c7d8f56f652
+Description: cross-platform
+
+Package: libogg
+Version: 1.1.4-2
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 8663
+Filename: bin/libogg_1.1.4-2_g2.ipk
+Size: 9354
+MD5sum: d267b9b90e869f124384d2760af0ade6
+SHA256sum: 566a42e55400da7ca7af84dd402242c1e8415b03692a303fbb17148777296a5a
+Description: Ogg project codecs use the Ogg bitstream format to arrange the raw,
+
+Package: libopenldap
+Version: 2.4.23-4
+Depends: libopenssl, libsasl2
+Section: libs
+Priority: optional
+Maintainer: W. Michael Petullo <mike@flyn.org>
+Architecture: g2
+Installed-Size: 153495
+Filename: bin/libopenldap_2.4.23-4_g2.ipk
+Size: 153778
+MD5sum: 5e8ac3f9c75e189588b35750539ff696
+SHA256sum: 7b11192273b7787dbfef38cab95dfe2953d2aa0e2c2047f2ecaf72d474deb62a
+Description: OpenLDAP Software is an open source implementation of the
+
+Package: libopenssl
+Version: 1.0.2f-1
+Depends: zlib
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 665133
+Filename: bin/libopenssl_1.0.2f-1_g2.ipk
+Size: 664066
+MD5sum: 8e014567e01ac7f7b2ce9f83045e883b
+SHA256sum: 5b16ffaa3d45370f4b1e6cd8185c5c765c1ce2c5de72ff70733a0c633c8f5b11
+Description: The OpenSSL Project is a collaborative effort to develop a robust,
+
+Package: libpam
+Version: 1.1.3-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 316767
+Filename: bin/libpam_1.1.3-1_g2.ipk
+Size: 315066
+MD5sum: 21164fb2d04f9f519e6285e6393f94fc
+SHA256sum: 374306b7c19e37836194804043f993ed578db8e16bfaa76cdc335b3db120f021
+Description: Linux-PAM is a free implementation of the following DCE-RFC from Sunsoft.
+
+Package: libpcre
+Version: 8.11-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 60172
+Filename: bin/libpcre_8.11-1_g2.ipk
+Size: 60894
+MD5sum: efdd0dad532bec8ed684acc34605588e
+SHA256sum: 3a530693aabcc9ad29c175e5b85ad2aa432ce6b0f29f0597853b501377bc7b5c
+Description: A Perl Compatible Regular Expression library
+
+Package: libpng
+Version: 1.2.44-1
+Depends: zlib
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 122072
+Filename: bin/libpng_1.2.44-1_g2.ipk
+Size: 122828
+MD5sum: eb19444e0fee5a37b8cb1416a0593329
+SHA256sum: 97a022e8122a25df936a06770018cdb4b9ef0985bb977e55cff6e52059decde5
+Description: A PNG format files handling library
+
+Package: libpopt
+Version: 1.7-5
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 12476
+Filename: bin/libpopt_1.7-5_g2.ipk
+Size: 13006
+MD5sum: 210f955d8f4d0d52081766ebd25f282f
+SHA256sum: edb7244b8af59632196f7b9eef4f5f5b43096d84d915e6828cab5d044b80ef4a
+Description: A command line option parsing library
+
+Package: libpthread
+Version: 0.9.32-65
+Depends: librt
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 26725
+Filename: bin/libpthread_0.9.32-65_g2.ipk
+Size: 27344
+MD5sum: 86e679057e91b11b9bc92c11e9e4249e
+SHA256sum: cb2eee171ef8d38bd156449e4390405cf0bb73cd1bc86863783bf10936c79b37
+Description: POSIX thread library
+
+Package: libqcsapi
+Version: v36.6.0.23
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 342525
+Filename: bin/libqcsapi_v36.6.0.23_g2.ipk
+Size: 341058
+MD5sum: fe08ebd8dbf9de04bf9d14dd4644b0c0
+SHA256sum: b32ea38a0f89a56da41a57e4678fa2dabb25dcb3e15b61b1661517ff9eb492d8
+Description: library for Quantenna qcsapi tools
+
+Package: libreadline
+Version: 5.2-2
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 114301
+Filename: bin/libreadline_5.2-2_g2.ipk
+Size: 115322
+MD5sum: 38ce0e49b65a9afa9e4575f050e1e15c
+SHA256sum: c9302702ab74e9ba30ff01b84e93b3ca76289ad14d49249d9b8902299f422684
+Description: The Readline library provides a set of functions for use by applications
+
+Package: libreswan
+Version: 3.9-1
+Depends: kmod-libreswan, libgmp, ip, libunbound, libnss, libpam, libcap-ng, libcurl
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 901574
+Filename: bin/libreswan_3.9-1_g2.ipk
+Size: 901496
+MD5sum: 1d31e3939fec80c0dfe17b8b78dfbdbc
+SHA256sum: 942381d41f53604c104980397730f808dba9daa6ac7982b7a5c765bbebc94cef
+Description: Libreswan is an IPsec implementation for Linux.
+
+Package: librt
+Version: 0.9.32-65
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 4745
+Filename: bin/librt_0.9.32-65_g2.ipk
+Size: 5280
+MD5sum: 61cbf63cbf3b00bd00eb0dbd013dc5cf
+SHA256sum: 5582d4da8e12ff9d4e2edcc450df1fe7435cdeb9b673dc24e065197e21ae2d4c
+Description: POSIX.1b RealTime extension library
+
+Package: libsdl
+Version: 1.2.14-2
+Depends: directfb, zlib, libpthread, alsa-lib
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 108310
+Filename: bin/libsdl_1.2.14-2_g2.ipk
+Size: 109172
+MD5sum: 610437f18fa4926657893f30565143b9
+SHA256sum: 9699efec1e05b18881f1da391239807a945db350b97a88294c041e9d1f673a57
+Description: SDL is a library that allows programs portable low level access to a video
+
+Package: libsqlite3
+Version: 3130000-1
+Depends: libpthread
+Section: libs
+Priority: optional
+Maintainer: Etienne CHAMPETIER <champetier.etienne@gmail.com>
+Architecture: g2
+Installed-Size: 338406
+Filename: bin/libsqlite3_3130000-1_g2.ipk
+Size: 340208
+MD5sum: 3b8d76962561d7079b7ec54c13512d9c
+SHA256sum: c6873f4342c58708f61bcbabecc339d7339fb42e51f0da19daf7f6f059a4a999
+Description: SQLite is a small C library that implements a self-contained, embeddable,
+
+Package: libstdcpp
+Version: 4.5.1+l-65
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 232092
+Filename: bin/libstdcpp_4.5.1+l-65_g2.ipk
+Size: 229874
+MD5sum: b58b3c5fbf486fb7dfeff8e159cd4c26
+SHA256sum: b164a5fe4bf608b951882002c0e3a22f101d47c208f8b148a224a1d9a3a87217
+Description: GNU Standard C++ Library v3
+
+Package: libsysfs
+Version: 2.1.0-2
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 11261
+Filename: bin/libsysfs_2.1.0-2_g2.ipk
+Size: 11822
+MD5sum: 34e67914c180eed5fa61876e8fa9934f
+SHA256sum: eea057e9e7cd38bbe1e75b0b9f33b570daeb25821d272f4704bad3065c065abf
+Description: The library's purpose is to provide a consistant and stable interface for
+
+Package: libtheora
+Version: 1.2.0alpha1-1
+Depends: libogg
+Section: libs
+Priority: optional
+Maintainer: David Kuehling <dvdkhlng TA gmx TOD de>
+Architecture: g2
+Installed-Size: 336732
+Filename: bin/libtheora_1.2.0alpha1-1_g2.ipk
+Size: 336354
+MD5sum: f81fb525e8a0ae94cf84497e8a0361bf
+SHA256sum: 3a6c1679323e86dcd71be89b51fa26fb91cac8dfefaacab10c8ba297d6cd48bf
+Description: Theora is Xiph.Org\'s first publicly released video codec, intended
+
+Package: libtirpc
+Version: 0.2.3-1
+Depends: libpthread, libgssglue
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 55268
+Filename: bin/libtirpc_0.2.3-1_g2.ipk
+Size: 55764
+MD5sum: 537cafdbf08b9dfc26750db3c0c3a792
+SHA256sum: fbd99b6a4fb166931ee6741e6bbc0ddec68ff7ad360ccd363b325d86ed901b9a
+Description: Library TI RPC for RPC bindings
+
+Package: libuci-lua
+Version: 2011-01-19.1-1
+Depends: libuci, liblua
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 5632
+Filename: bin/libuci-lua_2011-01-19.1-1_g2.ipk
+Size: 6156
+MD5sum: 3b603c243e9b539bda704950ef15e2f4
+SHA256sum: 8eb6c6c124d6494657ea79cbc56be0344cefe32cdec8cf9ae762329acecbe74d
+Description: Lua plugin for UCI
+
+Package: libuci
+Version: 2011-01-19.1-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 17332
+Filename: bin/libuci_2011-01-19.1-1_g2.ipk
+Size: 17840
+MD5sum: 4d908b53ea335b50006de7910c9426e8
+SHA256sum: f7b846fbc37929e27fed0541f6cf483e4eefabda1c4f56247ca4d2e56f5c6aa5
+Description: C library for the Unified Configuration Interface (UCI)
+
+Package: libunbound
+Version: 1.4.22-1
+Depends: libopenssl
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 244884
+Filename: bin/libunbound_1.4.22-1_g2.ipk
+Size: 242332
+MD5sum: d75ba688d5d299635c3d6f4fbe1fa2aa
+SHA256sum: ec1c1788e29d31e84c895b4438fdf4db8c58897afe9e8a782a454adc353659af
+Description: This package contains the Unbound shared library.
+
+Package: libusb
+Version: 0.1.12-2
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 16904
+Filename: bin/libusb_0.1.12-2_g2.ipk
+Size: 17442
+MD5sum: c2c834e5c5f74cc0beb66a78af8bf971
+SHA256sum: cbac5a27b81d7798f3b43879c42d3b3c0b1a181f92060a0d2e9f682a6f38ea89
+Description: A library for accessing Linux USB devices
+
+Package: libuuid
+Version: 1.41.12-3
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 7222
+Filename: bin/libuuid_1.41.12-3_g2.ipk
+Size: 7784
+MD5sum: b94a7d74f646e16fff66f252b54558d9
+SHA256sum: 82334677581cb8040873f7cca42f5fc7e0251ea723c44c653a724b584a4ec09d
+Description: Library for generating DCE compatible Universally Unique Identifiers.
+
+Package: libvorbis
+Version: 1.2.3-1
+Depends: libogg
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 181378
+Filename: bin/libvorbis_1.2.3-1_g2.ipk
+Size: 182790
+MD5sum: 04d3ddb9998827d5d50c9133c9a9a5b9
+SHA256sum: 3b53349072fdbe1af9c17aff354eea5bcc07915e3d79d63c5688a55cf85ce0a5
+Description: Vorbis is a general purpose audio and music encoding format
+
+Package: libvpx
+Version: 20307c7-1
+Depends: 
+Section: multimedia
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 305889
+Filename: bin/libvpx_20307c7-1_g2.ipk
+Size: 306270
+MD5sum: b7c43d5dfcedc47947803e9471a0be9d
+SHA256sum: 2e0f0f004edb32e7fc5fb33f811a1254d34e0a78ecec1323eef7702a52bcd548
+Description: WebM VP8 Codec SDK
+
+Package: libwrap
+Version: 7.6-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 10525
+Filename: bin/libwrap_7.6-1_g2.ipk
+Size: 11040
+MD5sum: 496ffb941bf5dc22a67a6724b15b66fd
+SHA256sum: f1b6169275e17476a48653afb056715f5a43b5dfc1c052ff3c9f17106e9f70f4
+Description: Security wrapper library for TCP services
+
+Package: libxml2
+Version: 2.7.8-1
+Depends: libpthread, zlib
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 473630
+Filename: bin/libxml2_2.7.8-1_g2.ipk
+Size: 475782
+MD5sum: cd203d31dba37f7fad04cf3b2735145d
+SHA256sum: f1080c20adb3d815f68339322abb6c9b32e5646db84f8576c5f723347c90aa73
+Description: A library for manipulating XML and HTML resources.
+
+Package: libxtables
+Version: 1.4.10-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 11254
+Filename: bin/libxtables_1.4.10-1_g2.ipk
+Size: 11784
+MD5sum: 00febd856306365fea7f5d8da1605f9e
+SHA256sum: f372c0c6ddff69cb3db4e460cc34fee725b1e3f3dd0e0d7302026ad3da697208
+Description: IPv4/IPv6 firewall - shared xtables library
+
+Package: lighttpd-mod-alias
+Version: 1.4.28-1
+Depends: lighttpd
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 2893
+Filename: bin/lighttpd-mod-alias_1.4.28-1_g2.ipk
+Size: 3442
+MD5sum: 6746b2d9830398cdd72e83764bb24ac7
+SHA256sum: 1a488d8b3cd96d344430450c935f221730c94e37aa294c6f9a89e345ceb9b171
+Description: Directory alias module
+
+Package: lighttpd-mod-auth
+Version: 1.4.28-1
+Depends: lighttpd
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 11057
+Filename: bin/lighttpd-mod-auth_1.4.28-1_g2.ipk
+Size: 11584
+MD5sum: 56b5dd1d0b8361ce9739433e6618339c
+SHA256sum: c6061a2f680a85886b615062439b283d3f2df868b57967aad751912c4d302b40
+Description: Authentication module
+
+Package: lighttpd-mod-cgi
+Version: 1.4.28-1
+Depends: lighttpd
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 9134
+Filename: bin/lighttpd-mod-cgi_1.4.28-1_g2.ipk
+Size: 9632
+MD5sum: 37e9f58243eec0ba72d7395aceaebd15
+SHA256sum: 5af9da74f5a9a8a20a7c64a430d96f51c8d9752d3549e859ccabca3f7e7ae71a
+Description: CGI module
+
+Package: lighttpd-mod-fastcgi
+Version: 1.4.28-1
+Depends: lighttpd
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 21577
+Filename: bin/lighttpd-mod-fastcgi_1.4.28-1_g2.ipk
+Size: 22004
+MD5sum: bbfc09fec86913e733f19cd60e1183fd
+SHA256sum: 75e7b05bcdf34f743c63cfdd8a838814613934bd49308a0f08eb12ca8c2bc590
+Description: FastCGI module
+
+Package: lighttpd-mod-flv-streaming
+Version: 1.4.28-1
+Depends: lighttpd
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 3235
+Filename: bin/lighttpd-mod-flv-streaming_1.4.28-1_g2.ipk
+Size: 3788
+MD5sum: 484d8a7772ea61e15d9360976b6a8b96
+SHA256sum: 9728f66d39993e713fd373986ccac4ad78622f2ff1ba2f558d0794ff0ab281cd
+Description: flv streaming module
+
+Package: lighttpd-mod-redirect
+Version: 1.4.28-1
+Depends: lighttpd, libpcre
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 3596
+Filename: bin/lighttpd-mod-redirect_1.4.28-1_g2.ipk
+Size: 4102
+MD5sum: 07ccd5724d1bcdf5454a4a73b99eec6d
+SHA256sum: fd240078180d599068dd74fb0c4b944a1f12bcb21d9390ddfced3cff79f629c6
+Description: URL redirection module
+
+Package: lighttpd-mod-setenv
+Version: 1.4.28-1
+Depends: lighttpd
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 2822
+Filename: bin/lighttpd-mod-setenv_1.4.28-1_g2.ipk
+Size: 3380
+MD5sum: 8e162c58de61b130757f3fd0f7dae6b2
+SHA256sum: e6726bf47305ad15a8dbebb37699037316d5d4ac2b07bd10a8a1df134f4792e0
+Description: Environment variable setting module
+
+Package: lighttpd-mod-simple-vhost
+Version: 1.4.28-1
+Depends: lighttpd
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 3236
+Filename: bin/lighttpd-mod-simple-vhost_1.4.28-1_g2.ipk
+Size: 3798
+MD5sum: 4214476eb8f28f184af436dc0ba63854
+SHA256sum: 8001f73d5e250a518dde06d7651bbe72a4c968f7b681bb95d90e9de1d73941b5
+Description: Simple virtual hosting module
+
+Package: lighttpd-mod-status
+Version: 1.4.28-1
+Depends: lighttpd
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 8440
+Filename: bin/lighttpd-mod-status_1.4.28-1_g2.ipk
+Size: 8944
+MD5sum: 0e05fe01fdce32a9852b89dd166e1095
+SHA256sum: 2bf04062508cfe9858c009c502a5525e5ebeaa47bdbafa4cdb039050d78ca140
+Description: Server status display module
+
+Package: lighttpd-mod-userdir
+Version: 1.4.28-1
+Depends: lighttpd
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 3437
+Filename: bin/lighttpd-mod-userdir_1.4.28-1_g2.ipk
+Size: 3934
+MD5sum: 1c04e16e44b1a7665c052b526d0d7929
+SHA256sum: a671b01798c6720a52d2b57f2f42a45898cf04c179b9fee031c2a4a86d2f0c3d
+Description: User directory module
+
+Package: lighttpd-mod-webdav
+Version: 1.4.28-1
+Depends: lighttpd, libsqlite3, libuuid, libxml2
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 14395
+Filename: bin/lighttpd-mod-webdav_1.4.28-1_g2.ipk
+Size: 14924
+MD5sum: 2caa223a10be7af9803560abd11ce05d
+SHA256sum: e92d5354ae260596ebea03f8f475d532854532b1caf1fca9d40c5ac736b77496
+Description: WebDAV module
+
+Package: lighttpd
+Version: 1.4.28-1
+Depends: libopenssl, libpcre, libpthread, lighttpd-mod-status
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 84523
+Filename: bin/lighttpd_1.4.28-1_g2.ipk
+Size: 85378
+MD5sum: d8e463c6f66eb0cb21a6e7c783b45fcb
+SHA256sum: a389ee9fa2f772c8a67bdc95de6d88117fde9b6793a332ffa5da8bf6020e3ba4
+Description: A flexible and lightweight web server
+
+Package: logrotate
+Version: 3.8.1-1
+Depends: libpopt
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 21250
+Filename: bin/logrotate_3.8.1-1_g2.ipk
+Size: 21618
+MD5sum: c260c20cca795c5a6773bbf9d6c31773
+SHA256sum: bf0bea79ab2edb754ccb98b53fbef725e49acdb4afa98e16392eb641b165f2a7
+Description: logrotate is designed to ease administration of systems that generate large
+
+Package: losetup
+Version: 2.21-4
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 15217
+Filename: bin/losetup_2.21-4_g2.ipk
+Size: 15772
+MD5sum: f92bbf6f5329e99dbc360dfa0aa1bf4e
+SHA256sum: 10b62234eec2ced49edf7e2333f4bf96bd4d25abb4f30275578659814f5e23ae
+Description: This package contains a utility for managing loopback devices.
+
+Package: lsof
+Version: 4.81-1
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 54722
+Filename: bin/lsof_4.81-1_g2.ipk
+Size: 55460
+MD5sum: b5feaf20613af6471e2bb4d7f7154ba2
+SHA256sum: 45aeb48e80a1f116b43e26f76185706c77f5ba5e444378d4c4df9eae44d8e5c5
+Description: LiSt Open Files - a diagnostic tool
+
+Package: lsyncd
+Version: 2.1.5-2
+Depends: 
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 52093
+Filename: bin/lsyncd_2.1.5-2_g2.ipk
+Size: 52968
+MD5sum: 7051e66c58acec0ce1b1ec39d80f0a31
+SHA256sum: 9fa28898a5ad6ba18cf4e027f7e2ebe3c2faec8c5f2b340a614fc3b0b0bd1c2f
+Description: lsyncd
+
+Package: lua
+Version: 5.1.4-7
+Depends: liblua
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 5230
+Filename: bin/lua_5.1.4-7_g2.ipk
+Size: 5858
+MD5sum: 979d3a0c70f3111663582fac6b0636ae
+SHA256sum: d627700a3b77f9f4cc0599629fd25bda4c59277467dbff5d5b550dcf2c39fb5d
+Description: Lua is a powerful light-weight programming language designed for extending
+
+Package: luci-app-algapp
+Version: 0.1-1
+Depends: luci-mod-admin-core, algapp
+Section: luci
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 1370
+Filename: bin/luci-app-algapp_0.1-1_g2.ipk
+Size: 2084
+MD5sum: 1d6517fd341444d52639ac14d9af353a
+SHA256sum: 02a5e3c660c61793c49aab69d0aff4524462ec0a2c96ef94caddcb7f65a45fe3
+Description: This Luci package does algapp management
+
+Package: luci-app-davfs2
+Version: 0.1-1
+Depends: luci-mod-admin-core, davfs2
+Section: luci
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 1246
+Filename: bin/luci-app-davfs2_0.1-1_g2.ipk
+Size: 1962
+MD5sum: 5ce0865b60ddf5a8a3b05be9ca9942e5
+SHA256sum: 37e78a3ca6e45d34f87917f99151e260c1c548eb6bd7549424c08ef6a9a59b2c
+Description: This Luci package does davfs2 management
+
+Package: luci-app-ddns-simple
+Version: 0.1-1
+Depends: luci-mod-admin-core, ddns-scripts
+Section: luci
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 8588
+Filename: bin/luci-app-ddns-simple_0.1-1_g2.ipk
+Size: 9304
+MD5sum: 5bfba6e1b5a08246a474533d1bab77af
+SHA256sum: 24eae1284e53c287a2b9ad694482d74aef5b7ff3861037ec1ed4e31e8aa9cb25
+Description: A simplified screen for managing dynamic DNS.
+
+Package: luci-app-firewall-simple
+Version: 0.1-1
+Depends: luci-mod-admin-core, firewall, algapp
+Section: luci
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 15439
+Filename: bin/luci-app-firewall-simple_0.1-1_g2.ipk
+Size: 16462
+MD5sum: c574532f42106b32cae45845aa337b87
+SHA256sum: 1700b7a4a049c7771edb825a64d705f53b4d67b0324f95cc49f60b02dc7d828d
+Description: Simple firewall pages.
+
+Package: luci-app-firewall
+Version: trunk+svn8274-1
+Depends: firewall
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 37077
+Filename: bin/luci-app-firewall_trunk+svn8274-1_g2.ipk
+Size: 37536
+MD5sum: c20870825d073393e68013711655e91b
+SHA256sum: 67002e25887997b27baf3745042ca274167d44dd5e57ac29d3711e45a7d0a18b
+Description: Firmware and Portforwarding application
+
+Package: luci-app-g2qos
+Version: 1-1
+Depends: g2qos
+Section: luci
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 3651
+Filename: bin/luci-app-g2qos_1-1_g2.ipk
+Size: 4250
+MD5sum: 44bdc3ae3d9da140dbc1d1b78ecce79e
+SHA256sum: 3034300ee0180598b235c8ac5041b4d52a81a53cb6d2c2f87c5acbd8bc1cdc29
+Description: G2 QoS
+
+Package: luci-app-igmpproxy
+Version: trunk+svn8274-1
+Depends: igmpproxy
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 1305
+Filename: bin/luci-app-igmpproxy_trunk+svn8274-1_g2.ipk
+Size: 1908
+MD5sum: 3206d009cbac51aa0233bf7ec3017783
+SHA256sum: c661b0966f1211492dc731bf780a5eb35e169318da4798f2b5f00296fc8a8705
+Description: LuCI Support for igmpproxy
+
+Package: luci-app-minidlna
+Version: 0.1-1
+Depends: luci-mod-admin-core, minidlna
+Section: luci
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 2822
+Filename: bin/luci-app-minidlna_0.1-1_g2.ipk
+Size: 3236
+MD5sum: 9528a9e219261770df49606d4befa7c9
+SHA256sum: dc07d5be8a54ca0f111e6595e6d67b6c1ca0aee7673c69bfaee768ae2d80f30c
+Description: This Luci package does minidlna management
+
+Package: luci-app-miniupnpd
+Version: 0.1-1
+Depends: luci-mod-admin-core, miniupnpd
+Section: luci
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 1513
+Filename: bin/luci-app-miniupnpd_0.1-1_g2.ipk
+Size: 2248
+MD5sum: faac68d849297f6f72f76e31c3f52f67
+SHA256sum: bd8d564cb56759d27dd5018c1e1a84585bcf085a44925191e66b0f6085aaf1c7
+Description: This Luci package does miniupnpd management
+
+Package: luci-app-ntpc
+Version: trunk+svn8274-1
+Depends: ntpclient
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 6003
+Filename: bin/luci-app-ntpc_trunk+svn8274-1_g2.ipk
+Size: 6580
+MD5sum: 4fd880d19efee16758c390667f1ddd4b
+SHA256sum: 53a62959ad0810603e248d47c80d433a3d6209ed5bcb82c9741a759740cf1b97
+Description: NTP time synchronisation configuration module
+
+Package: luci-app-radvd
+Version: trunk+svn8274-1
+Depends: radvd
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 22404
+Filename: bin/luci-app-radvd_trunk+svn8274-1_g2.ipk
+Size: 22742
+MD5sum: 2f5a7f07b7852e434f41802061a57a2c
+SHA256sum: 94c228c12d2d2936df199d84f950a81122d551ea5f1a3d261d27fa90cbb760b2
+Description: LuCI Support for Radvd
+
+Package: luci-app-transmission
+Version: 0.1-1
+Depends: luci-mod-admin-core, transmission-daemon, transmission-web
+Section: luci
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 4974
+Filename: bin/luci-app-transmission_0.1-1_g2.ipk
+Size: 5268
+MD5sum: ac80f68b34156d1107bbd944d3e47eaa
+SHA256sum: c18c83d30791d0081539cbb037154ffe8e1a828eb0988637c07381b28a4db227
+Description: This Luci package does transmission management
+
+Package: luci-app-vpn
+Version: 0.1-1
+Depends: luci-mod-admin-core, libreswan, pptpd, xl2tpd, kmod-mppe
+Section: luci
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 5899
+Filename: bin/luci-app-vpn_0.1-1_g2.ipk
+Size: 6438
+MD5sum: f09fc18bb7477e20d97ac08780fbb4fc
+SHA256sum: 17c750364790a61a741b1c9917d21d3ef46b95254822c005b7ca065013394b8c
+Description: This Luci package does vpn management
+
+Package: luci-app-webdav
+Version: 0.1-1
+Depends: luci-mod-admin-core, webdav
+Section: luci
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 2281
+Filename: bin/luci-app-webdav_0.1-1_g2.ipk
+Size: 2666
+MD5sum: c75ebf3651818dbbf5381869223afbcb
+SHA256sum: de3d7b541e32607bf729d0c162478f70f4d49143365c8d32a85d19eb5a35f5a9
+Description: Web gui for the webdav package.  Allows you to set up virtual
+
+Package: luci-i18n-english
+Version: trunk+svn8274-1
+Depends: 
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 8134
+Filename: bin/luci-i18n-english_trunk+svn8274-1_g2.ipk
+Size: 8658
+MD5sum: 0a88c07819a15bb45fc3c6a4119ef814
+SHA256sum: 819ca5632f0fb183882a3ade5483d15c7be1ed391eef2a371802e9ae63679d8d
+Description: English
+
+Package: luci-lib-core
+Version: trunk+svn8274-1
+Depends: lua, libuci-lua
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 28980
+Filename: bin/luci-lib-core_trunk+svn8274-1_g2.ipk
+Size: 29516
+MD5sum: a2d65bd644a422c6ce32414e6b0df9ea
+SHA256sum: ebaac9f4937e2ab734de74a4f5212d0c0533adf14465ec489b14e4e9ead43d7b
+Description: LuCI core libraries
+
+Package: luci-lib-ipkg
+Version: trunk+svn8274-1
+Depends: 
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 2305
+Filename: bin/luci-lib-ipkg_trunk+svn8274-1_g2.ipk
+Size: 2776
+MD5sum: 91e04adcb73e7c78b61d136e6c3e6ee8
+SHA256sum: 1fc50c993b7d3bff22214d4f12e89edbde273bf86b05c0d6a9629ae054c0c4d4
+Description: LuCI IPKG/OPKG call abstraction library
+
+Package: luci-lib-json
+Version: trunk+svn8274-1
+Depends: 
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 3969
+Filename: bin/luci-lib-json_trunk+svn8274-1_g2.ipk
+Size: 4468
+MD5sum: 4c150a34e84e8dc3e5fbd7dd64b7e864
+SHA256sum: c402224edefc459070464a79343f77002f0d10b2d16b9a1aa69780f8127fcfa2
+Description: LuCI JSON library
+
+Package: luci-lib-lmo
+Version: trunk+svn8274-1
+Depends: 
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 4363
+Filename: bin/luci-lib-lmo_trunk+svn8274-1_g2.ipk
+Size: 4826
+MD5sum: 3b59cba77544700af1ea2c43a6ccb47f
+SHA256sum: d70683e4a4d523a6c312e76e6a2744b7b2678801d7a8a3f3fb329b0cf67aa12e
+Description: LuCI LMO I18N library
+
+Package: luci-lib-nixio
+Version: trunk+svn8274-1
+Depends: luci-lib-core
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 31232
+Filename: bin/luci-lib-nixio_trunk+svn8274-1_g2.ipk
+Size: 31612
+MD5sum: e6fa17a915b62d30d9214e617e237552
+SHA256sum: 657ad53bcb3a2071115c2e9c07b9eac95da98aada8a4779063cc61e150b6c3c2
+Description: NIXIO POSIX library
+
+Package: luci-lib-sys
+Version: trunk+svn8274-1
+Depends: 
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 15247
+Filename: bin/luci-lib-sys_trunk+svn8274-1_g2.ipk
+Size: 15822
+MD5sum: 6552cd39d9202b147d3416e09b693ab7
+SHA256sum: a8c21710f9213ac09937f1b92dac0d3cde5ad621ec58fa77987f95725bdf88e0
+Description: LuCI Linux/POSIX system library
+
+Package: luci-lib-web
+Version: trunk+svn8274-1
+Depends: luci-lib-core, luci-lib-sys, luci-lib-nixio, luci-lib-core, luci-sgi-cgi, luci-lib-lmo
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 62652
+Filename: bin/luci-lib-web_trunk+svn8274-1_g2.ipk
+Size: 61086
+MD5sum: 05600a188b78c49bdc869ee726c7b749
+SHA256sum: b82e7f65f54e888ee6850f19209394d59c96312e1471dfc920a07594b08b35b3
+Description: MVC Webframework
+
+Package: luci-mod-admin-core
+Version: trunk+svn8274-1
+Depends: luci-lib-web, luci-proto-core, luci-i18n-english
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 4590
+Filename: bin/luci-mod-admin-core_trunk+svn8274-1_g2.ipk
+Size: 5080
+MD5sum: 52f90940d40685cf81a0c30f416b794e
+SHA256sum: b63c1da3973e3107478f4c61c5b44f23039b11d4d5d1ad013f4dd024ef67988b
+Description: Web UI Core module
+
+Package: luci-mod-admin-full
+Version: trunk+svn8274-1
+Depends: luci-mod-admin-core, luci-lib-ipkg
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 70557
+Filename: bin/luci-mod-admin-full_trunk+svn8274-1_g2.ipk
+Size: 71262
+MD5sum: 298f1b74372ece61ed1790c82e8d9152
+SHA256sum: 55f500a08a7c2fbcde5066f5e82443ea3656d4cabf95bfec870375c01dfcfe91
+Description: LuCI Administration - full-featured for full control
+
+Package: luci-mod-jquery
+Version: 1-1
+Depends: 
+Section: luci
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 389480
+Filename: bin/luci-mod-jquery_1-1_g2.ipk
+Size: 389594
+MD5sum: b4d170703e7ee219c0a8664f231837d7
+SHA256sum: f711bb49ce7321d33779b68db95fac1df3cb994bce69e5de902c89702ec1acb3
+Description: Add <%+jQuery%> to a page template or header.htm to include
+
+Package: luci-proto-core
+Version: trunk+svn8274-1
+Depends: 
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 1792
+Filename: bin/luci-proto-core_trunk+svn8274-1_g2.ipk
+Size: 2276
+MD5sum: 638400e2ab033e6a2176789d87e07cf5
+SHA256sum: 5a74d6dd317b97922c9e0295a66f9c88bdd585534ca106c7704d5921ccb70ef1
+Description: Support for static/dhcp/none
+
+Package: luci-proto-ppp
+Version: trunk+svn8274-1
+Depends: 
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 2737
+Filename: bin/luci-proto-ppp_trunk+svn8274-1_g2.ipk
+Size: 3220
+MD5sum: bf2f367f8956320bd69583d5fd2f4e3f
+SHA256sum: a289cd81e384019115a4ca7648073cafaa3a13fc2dac1491cb27f717a0cfa337
+Description: Support for PPP/PPPoE/PPPoA
+
+Package: luci-proto-pptp
+Version: trunk+svn8274-1
+Depends: pptp
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 990
+Filename: bin/luci-proto-pptp_trunk+svn8274-1_g2.ipk
+Size: 1492
+MD5sum: 30102136a8f7cce04a4976ad558d1614
+SHA256sum: 3d5371dddbb073914d4bf13eff178743e12616472e6b043d1ba5aa4c73ad74c7
+Description: Support for PPtP
+
+Package: luci-server-lighttpd
+Version: 0.1-1
+Depends: lighttpd, mini-httpd-htpasswd, lighttpd-mod-alias, lighttpd-mod-auth, lighttpd-mod-cgi, lighttpd-mod-fastcgi, lighttpd-mod-flv-streaming, lighttpd-mod-redirect, lighttpd-mod-setenv, lighttpd-mod-simple-vhost, lighttpd-mod-userdir, lighttpd-mod-webdav
+Section: luci
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 645
+Filename: bin/luci-server-lighttpd_0.1-1_g2.ipk
+Size: 1388
+MD5sum: b5aa4e13830a6bea437c423bda5a37c8
+SHA256sum: 4abbb554a57a4736afa0cd6fecff24d547755c21b11777a33d41e74ccb9fc17b
+Description: Select this package to use lighttpd as the web server for LuCI
+
+Package: luci-sgi-cgi
+Version: trunk+svn8274-1
+Depends: 
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 1768
+Filename: bin/luci-sgi-cgi_trunk+svn8274-1_g2.ipk
+Size: 2308
+MD5sum: 18e840f498fdcac17a2ed5a82bcb5492
+SHA256sum: 45f23b665d6911a8ab36073d3484fc27d64ff50b6ef6a8118f068fa2083ce3ae
+Description: CGI Gateway behind existing Webserver
+
+Package: luci-theme-base
+Version: trunk+svn8274-1
+Depends: 
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 25926
+Filename: bin/luci-theme-base_trunk+svn8274-1_g2.ipk
+Size: 25000
+MD5sum: cec1d45f697de3f2c330567e6a70de67
+SHA256sum: d5adf8a1d55237484f52300ba46c342c7caed60e8bdb8657b20891129a419757
+Description: Common base for all themes
+
+Package: luci-theme-cortina
+Version: 1.0.0-1
+Depends: luci-mod-admin-core, luci-theme-base, luci-mod-jquery
+Section: luci
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 86600
+Filename: bin/luci-theme-cortina_1.0.0-1_g2.ipk
+Size: 87400
+MD5sum: 69a7bd2dfafdf2bdc5057853c2626de8
+SHA256sum: ab40766072fda1feb6dafec38dead107fbbc3226a404d301276337b6800939f2
+Description: Cortina Systems Demo Theme
+
+Package: luci-theme-openwrt
+Version: trunk+svn8274-1
+Depends: luci-theme-base
+Section: luci
+Priority: optional
+Maintainer: LuCI Development Team <luci@lists.subsignal.org>
+Architecture: g2
+Installed-Size: 6951
+Filename: bin/luci-theme-openwrt_trunk+svn8274-1_g2.ipk
+Size: 7660
+MD5sum: c345b28b2789b50306163fd48d2e064d
+SHA256sum: 9e28f23f20fd7a87209aa23815afebc2c463cc09f7481693e37da8e408db85c8
+Description: OpenWrt.org (default)
+
+Package: lvm2
+Version: 2.02.64-3
+Depends: libdevmapper, libreadline, libncurses
+Section: utils
+Priority: optional
+Maintainer: Stefan Monnier <monnier@iro.umontreal.ca>
+Architecture: g2
+Installed-Size: 290978
+Filename: bin/lvm2_2.02.64-3_g2.ipk
+Size: 291930
+MD5sum: 8db2fa18cee1cdf613e502cdbc5f84bb
+SHA256sum: a129ba91798e29ac1af49c6736e5ee4e6faa6c1fe86b1c99be4e72114dbfaec2
+Description: This is LVM2, the rewrite of The Linux Logical Volume Manager.  LVM
+
+Package: management
+Version: 1.0-1
+Depends: yajl, lpthread, lm, ldl, lssl, lcrypto, python2.7, libiconv, libiconv-full
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 26894
+Filename: bin/management_1.0-1_g2.ipk
+Size: 26958
+MD5sum: c767dd3e6514eefbdb8819d9fd7dc6ef
+SHA256sum: e3f065a9393a3c06a64bbf6e03c8f5ac56aae0b2e28dce796cd74e4731937884
+Description: Back end management folder interface uses jason files to communicate
+
+Package: mdadm
+Version: 2.6.7.2-1
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 105743
+Filename: bin/mdadm_2.6.7.2-1_g2.ipk
+Size: 106030
+MD5sum: 666459f707eabc799ee085a29e050c46
+SHA256sum: 2a06e5d0b6dd18efd26f6453b352a955fb354e4c71bb37c512a432e5d25976ee
+Description: A tool for managing Soft RAID under Linux
+
+Package: media-server-cgi
+Version: 0.9-0
+Depends: perl, perl-tt, perl-www, perl-www-tmdb, perl-xml-simple, perl-yaml, perl-exiftool, perlbase-cgi, perlbase-config, perlbase-filehandle, perlbase-integer, perlbase-socket, perlbase-time, perlbase-sys, perlbase-timelocal, nginx, perl-fcgi, perl-cgi-fast, fcgiwrap, perl-json, perl-data-dumper, perl-digest-md5, perl-data-uuid
+Section: multimedia
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 468611
+Filename: bin/media-server-cgi_0.9-0_g2.ipk
+Size: 470338
+MD5sum: 7815de7fe434f23ea2160635714c3008
+SHA256sum: 287a9857c039b4faf16d85fa11939092861b0495a06501739bd7202cc3e5a6c3
+Description: This is a perl-based CGI application that implements a front
+
+Package: microperl
+Version: 5.10.0-5
+Depends: 
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 391101
+Filename: bin/microperl_5.10.0-5_g2.ipk
+Size: 392404
+MD5sum: 75a9712e224907b880f7bf53c02dad96
+SHA256sum: 4b21cdd999a63f52afcfff3e92510bbeda28c8540c8e3f810046f4c9f89000d1
+Description: A perl package without operating-specific functions such as readdir.
+
+Package: mii-tool
+Version: 1.9.1.1-1
+Depends: 
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 5250
+Filename: bin/mii-tool_1.9.1.1-1_g2.ipk
+Size: 5900
+MD5sum: 1117f73c22dd19e7736f92cd664b0f0f
+SHA256sum: 98e6e53f9ec283001a9be46e023e086767261c2261f857cfe076747224a5c6be
+Description: The mii-tool command allows you to set or autodetect the media type
+
+Package: mini-httpd-htpasswd
+Version: 1.19-1
+Depends: 
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 3464
+Filename: bin/mini-httpd-htpasswd_1.19-1_g2.ipk
+Size: 4370
+MD5sum: 4dfa0ff7bb625424f18897115c3f80e0
+SHA256sum: 15c5c849f7bda6203253f4e66f6014934819c706093f1f7269109f6b0755761a
+Description: mini_httpd is a small HTTP server. Its performance is not great, but for
+
+Package: minidlna
+Version: 1.0.18-1
+Depends: libintl, libiconv, libpthread, libexif, libjpeg, libsqlite3, libffmpeg, libid3tag, libflac, libvorbis, libuuid, libintl-full
+Section: multimedia
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 138759
+Filename: bin/minidlna_1.0.18-1_g2.ipk
+Size: 139302
+MD5sum: c29c561cb1304060aee8831bebc449bd
+SHA256sum: 653045380bebfedda29592770790c2728f57115cefd2c819bc54d7b1127b3398
+Description: MiniDLNA (aka ReadyDLNA) is server software with the aim of
+
+Package: miniupnpd
+Version: 1.5-5
+Depends: iptables
+Section: net
+Priority: optional
+Maintainer: Daniel Dickinson <openwrt@cshore.neomailbox.net>
+Architecture: g2
+Installed-Size: 28187
+Filename: bin/miniupnpd_1.5-5_g2.ipk
+Size: 28424
+MD5sum: 1ccf05f86502451bf99fa1510881e65b
+SHA256sum: dec8c7d09fb87d263c4886a35849066db4be1cb4c40422d66982575c6f43ccb7
+Description: Lightweight UPnP daemon
+
+Package: mkdosfs
+Version: 3.0.27-1
+Depends: libiconv-full
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 13929
+Filename: bin/mkdosfs_3.0.27-1_g2.ipk
+Size: 14488
+MD5sum: f6cf41f277eb4855a9d81c3a182b4663
+SHA256sum: 0f0e9c13f8e8fb1593c3e252ac5da166ce382a9dfb30a9772fbb57b6f207acee
+Description: Utilities to create and check MS-DOS FAT filesystems.
+
+Package: mkhfs
+Version: 332.25-1
+Depends: libopenssl
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 25486
+Filename: bin/mkhfs_332.25-1_g2.ipk
+Size: 26022
+MD5sum: 0e6db40a29856e6b3c07b30ed48f2097
+SHA256sum: cbf132ded6cb1e51cd007a978e7160feeb0fd92c752927da877058d2fee81b7f
+Description: Utilities to create and check HFS/HFS+ filesystems.
+
+Package: mount-utils
+Version: 2.21-4
+Depends: libblkid, libuuid
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 56277
+Filename: bin/mount-utils_2.21-4_g2.ipk
+Size: 56648
+MD5sum: e57d46ae3b71a9b267e4fd52a44e29df
+SHA256sum: 1a06946f6a3a53e0068d2083ea8b439a1cba967ed5838eaeaf8c7f7cc2118499
+Description: This package contains utilities to mount/unmount devices.
+
+Package: mtd-utils
+Version: 20090227-1
+Depends: zlib, liblzo, libuuid
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 296518
+Filename: bin/mtd-utils_20090227-1_g2.ipk
+Size: 289776
+MD5sum: 976f43bc37027f010494dcc97633f8e7
+SHA256sum: de433d070a1fb1b6ceaa99ed9da1908579650bbd92b4e726d329cfe27b75ca9b
+Description: Utilities for manipulating memory technology devices.
+
+Package: mtd
+Version: 15
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 8463
+Filename: bin/mtd_15_g2.ipk
+Size: 9054
+MD5sum: f7b30812873807882c36b3197ee3b81c
+SHA256sum: ec3b181046171fa89fb36c64ec8a937a8b1053bd9477abc2e0d38cc731e4ff41
+Description: This package contains an utility useful to upgrade from other firmware or
+
+Package: mtools
+Version: 4.0.17-1
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 141887
+Filename: bin/mtools_4.0.17-1_g2.ipk
+Size: 141928
+MD5sum: d42faef01b65e1b0ecee1fa8937ef464
+SHA256sum: a2e918a610acbdfcb2f019155ce5cc39d908267aa5a66b0612606a3b0693bdcb
+Description: mtools MS-DOS utils utils
+
+Package: nasNavi
+Version: 2.0-3
+Depends: lpthread, ldl
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 5997
+Filename: bin/nasNavi_2.0-3_g2.ipk
+Size: 6534
+MD5sum: e209e6660d43badb572aa302e917abfc
+SHA256sum: a6524f21ce7259cdb7dc33f25362edef76fad9ecb3b4385ef738967270494c9b
+Description: Back end for Nas Navigator
+
+Package: nasmiruagentD
+Version: 1.0-1
+Depends: python
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 7664
+Filename: bin/nasmiruagentD_1.0-1_g2.ipk
+Size: 8228
+MD5sum: b0968ba2457580fe6316ee9bd3864b3c
+SHA256sum: 9a2460b28a19d2417dc7fcafb2e8880bbff189d1ee755d6ad40d5d89f0d7e57b
+Description: Back end for nasmiru
+
+Package: netatalk
+Version: 3.0.1-1
+Depends: libdb47, howl-mdnsresponder, libgcrypt, libopenssl, avahi-daemon, libavahi-client, libpam, libpam, libavahi-client
+Section: net
+Priority: optional
+Maintainer: W. Michael Petullo <mike@flyn.org>
+Architecture: g2
+Installed-Size: 1057815
+Filename: bin/netatalk_3.0.1-1_g2.ipk
+Size: 1058060
+MD5sum: 3cd12ee60df062cb02e2ebe9bb8f2561
+SHA256sum: 90518206080fa37030b1b99aeb81f35ada4194b1dbc63ba7dc0aab614d4a83d5
+Description: netatalk
+
+Package: netengine_config
+Version: 0.99-1
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 36169
+Filename: bin/netengine_config_0.99-1_g2.ipk
+Size: 36398
+MD5sum: 3c587c1d7cfcc6f817c13b710346eed4
+SHA256sum: e04249454971a0476d3edc09e7a84f88b57af23c8aebda56823765d2b83fab3e
+Description: Cortina G2 net engine configure utilities
+
+Package: nfs-kernel-server-utils
+Version: 1.2.6-1
+Depends: nfs-kernel-server
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 14051
+Filename: bin/nfs-kernel-server-utils_1.2.6-1_g2.ipk
+Size: 14548
+MD5sum: 192c41715c8af3bc04f976782c20f9cc
+SHA256sum: 10f504a8c59c90d814d6488853c09ede8cff281b9d773c44163c2134cd5f69f3
+Description: NFS server utils
+
+Package: nfs-kernel-server
+Version: 1.2.6-1
+Depends: libwrap, libblkid, libuuid, kmod-fs-nfsd, kmod-fs-nfs, portmap
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 91511
+Filename: bin/nfs-kernel-server_1.2.6-1_g2.ipk
+Size: 92440
+MD5sum: 350e49d8fecb0feb3cf2a1baeaef4e64
+SHA256sum: f2125b6407cf92843b9f336f83702d768644a0f53c3fbd17ad226175518db7bb
+Description: Kernel NFS server support
+
+Package: nfs-utils
+Version: 1.2.6-1
+Depends: libwrap, libblkid, libuuid, libevent, librpc
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 34009
+Filename: bin/nfs-utils_1.2.6-1_g2.ipk
+Size: 34562
+MD5sum: d34bca332f14cad2329fec9e06f06f3d
+SHA256sum: 0b2415c962899afae75f3d3678827751e340d83e1a120852a79a359178c2ad47
+Description: Updated mount.nfs command - allows mounting nfs4 volumes
+
+Package: nginx
+Version: 0.7.67-3
+Depends: libpcre, zlib
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 188066
+Filename: bin/nginx_0.7.67-3_g2.ipk
+Size: 189534
+MD5sum: 7c69e489ed86e23d85d46dc110096c74
+SHA256sum: 2e758bcc6b249a87ee450fc842452bc9e5f1b1ae60863e81f8ce394f124dd75c
+Description: Nginx is a free, open-source, high-performance HTTP server
+
+Package: ntfs-3g-low
+Version: 2015.3.14-1-fuseext
+Depends: ntfs-3g
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 23979
+Filename: bin/ntfs-3g-low_2015.3.14-1-fuseext_g2.ipk
+Size: 24886
+MD5sum: 5a1a436b658c8809ccd6ab9af991bd3d
+SHA256sum: b320e87088b35ece00ef1840d434d08867e6ac07137f51ff63ec69bee414cdab
+Description: Contains:
+
+Package: ntfs-3g-utils
+Version: 2015.3.14-1-fuseext
+Depends: ntfs-3g
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 27106
+Filename: bin/ntfs-3g-utils_2015.3.14-1-fuseext_g2.ipk
+Size: 27710
+MD5sum: 92111a89d62c93d34c65a47387745001
+SHA256sum: 3f6be284cd740bfd693208ac53af12d24e5eec5bed8bc6ae1435b081e65d6c96
+Description: Additional ntfs-3g utilities. Not included by default for size
+
+Package: ntfs-3g
+Version: 2015.3.14-1-fuseext
+Depends: kmod-fuse, libfuse, libpthread
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 184155
+Filename: bin/ntfs-3g_2015.3.14-1-fuseext_g2.ipk
+Size: 185392
+MD5sum: d38b44faca56229791fd664cd2130d31
+SHA256sum: ff09296d419913a1272d86bf58799895551e136061c5d47421d9f3e86b042124
+Description: Ntfs-3g is a NTFS driver, which can create, remove, rename,
+
+Package: ntfsprogs
+Version: 2.0.0-1
+Depends: libgcrypt
+Section: utils
+Priority: optional
+Maintainer: Gianluigi Tiesi <sherpya@netfarm.it>
+Architecture: g2
+Installed-Size: 207612
+Filename: bin/ntfsprogs_2.0.0-1_g2.ipk
+Size: 206104
+MD5sum: 500ba7ee7d3cf1b6b946dc5f366081e4
+SHA256sum: 7d9bcef83462d69e2afca846ca82fb299114c93507c674195e769d11f80895d6
+Description: Tools for managing NTFS volumes from Linux
+
+Package: ntfsprogs_ntfs-3g
+Version: 2015.3.14-1-fuseext
+Depends: ntfs-3g, libgcrypt, libuuid
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 210644
+Filename: bin/ntfsprogs_ntfs-3g_2015.3.14-1-fuseext_g2.ipk
+Size: 180282
+MD5sum: b25f1a84a2642d0e7e00436935b27a69
+SHA256sum: 6ff09d200581fe9e39b41b742747944e03e9762be830a3fb59c34e5e696c0b9c
+Description: Suite of NTFS utilities for doing neat things with NTFS.
+
+Package: ntpclient
+Version: 2007_365-4
+Depends: librt
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 10615
+Filename: bin/ntpclient_2007_365-4_g2.ipk
+Size: 11168
+MD5sum: 5100e9ba12ce8086a4e8b6de4002b30d
+SHA256sum: 62093b5bd4b9cf8293a5aaac7624da94d8635b2bbb835579cd50442be0ea1a65
+Description: NTP client for setting system time from NTP servers.
+
+Package: ntpdate
+Version: 4.2.6-4
+Depends: 
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 42199
+Filename: bin/ntpdate_4.2.6-4_g2.ipk
+Size: 42696
+MD5sum: 072ec2d8677b77a421863ffbd3b12096
+SHA256sum: 726568eb970f94943391a727f2bbb051e9fc299fb8bbc94dc183174fd42b451d
+Description: The ISC ntp suite is a collection of tools used to synchronize
+
+Package: nut
+Version: 2.7.2-1
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 179403
+Filename: bin/nut_2.7.2-1_g2.ipk
+Size: 179268
+MD5sum: 910c7de0bf96ade24002f989009ab9bf
+SHA256sum: b7bb11e9e00872cda3a67232a569a4854d2a63c0807898871e4e284cf0fc11b4
+Description: Network UPS Tools (NUT) utils
+
+Package: objdump
+Version: 2.20.1-3
+Depends: zlib
+Section: devel
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 365187
+Filename: bin/objdump_2.20.1-3_g2.ipk
+Size: 366048
+MD5sum: 05479b91d51dee1fcc870b56016c14bf
+SHA256sum: baa072aa68598ab7a899d7d8be72094b33df2c3fe4b4cc5597a625e51a3781f6
+Description: objdump
+
+Package: openldap-server
+Version: 2.4.23-4
+Depends: libopenldap, libuuid
+Section: net
+Priority: optional
+Maintainer: W. Michael Petullo <mike@flyn.org>
+Architecture: g2
+Installed-Size: 396263
+Filename: bin/openldap-server_2.4.23-4_g2.ipk
+Size: 391988
+MD5sum: 730baec77424aff0fe8acc069f21f360
+SHA256sum: 7c5d797b5f77ef3a856bcf64f0af63a2a16f0e6fd51da02b0ffdf66629cb0728
+Description: OpenLDAP Software is an open source implementation of the
+
+Package: openssh-client-utils
+Version: 5.8p1-1
+Depends: openssh-client, openssh-keygen
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 254669
+Filename: bin/openssh-client-utils_5.8p1-1_g2.ipk
+Size: 254144
+MD5sum: f28035be34220a267996c4b3aeb17178
+SHA256sum: caa81804c4554dbc30b65dfbf5382cf8a73fce3aa3fcfd642cc3f56b91dab8d0
+Description: OpenSSH client utilities.
+
+Package: openssh-client
+Version: 5.8p1-1
+Depends: libopenssl, zlib
+Section: net
+Priority: optional
+Maintainer: Peter Wagner <tripolar@gmx.at>
+Architecture: g2
+Installed-Size: 164069
+Filename: bin/openssh-client_5.8p1-1_g2.ipk
+Size: 164568
+MD5sum: 2108b24c272f85b7ead7f7645d810d05
+SHA256sum: cbd9d614b72c1008bb7a6fbf335a198ca5211807b15cdbfbed905140e3807c8a
+Description: OpenSSH client.
+
+Package: openssh-keygen
+Version: 5.8p1-1
+Depends: libopenssl, zlib
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 68228
+Filename: bin/openssh-keygen_5.8p1-1_g2.ipk
+Size: 68438
+MD5sum: 2de73fd42abfb58a14cd6be0cab253ad
+SHA256sum: 44fe1074025bea660b6189a6bd9cc501fcd60e8af2f071e926d3e7392e994d80
+Description: OpenSSH keygen.
+
+Package: openssh-server
+Version: 5.8p1-1
+Depends: libopenssl, zlib, openssh-keygen
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 157582
+Filename: bin/openssh-server_5.8p1-1_g2.ipk
+Size: 156844
+MD5sum: 8cb0112d72c7ce71b57dfdc42a92cd65
+SHA256sum: 49e9172d4ba97baf5c662cd579ff3b535dd424cac6ec4b337a1583ea94565d91
+Description: OpenSSH server.
+
+Package: openssh-sftp-client
+Version: 5.8p1-1
+Depends: libopenssl, zlib
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 39668
+Filename: bin/openssh-sftp-client_5.8p1-1_g2.ipk
+Size: 40040
+MD5sum: c47869126a4075ed3b8b89fd66d57d4f
+SHA256sum: a4e7e758e89d6d2baa56e43a8ae3f7f5af392bf93b961e26466aff3a587f4f4a
+Description: OpenSSH SFTP client.
+
+Package: openssh-sftp-server
+Version: 5.8p1-1
+Depends: 
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 22570
+Filename: bin/openssh-sftp-server_5.8p1-1_g2.ipk
+Size: 23114
+MD5sum: 10901d9acbb977d4e2f5e7f1a8a84359
+SHA256sum: 55682fa08fe54f6153ec85865e3ce0a6e4b863a4744dbe42698f96e4c94bf170
+Description: OpenSSH SFTP server.
+
+Package: openssl-util
+Version: 1.0.2f-1
+Depends: libopenssl
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 218331
+Filename: bin/openssl-util_1.0.2f-1_g2.ipk
+Size: 218934
+MD5sum: 878e41c2df453a0b9ffd52ab4afb705e
+SHA256sum: e52b7f86c9a91a293f3598b7357d04135a7174636463f5e8b1b325ae385f3428
+Description: The OpenSSL Project is a collaborative effort to develop a robust,
+
+Package: openvpn-easy-rsa
+Version: 2.1.3-4
+Depends: openvpn, openssl-util
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 9904
+Filename: bin/openvpn-easy-rsa_2.1.3-4_g2.ipk
+Size: 10456
+MD5sum: a02a6e541444f3853bae8e3b03a727b9
+SHA256sum: 0c11be6640a4c539f8e3e4113bf45fbf5783db5034ec11bb7e05466b76cfada0
+Description: Simple shell scripts to manage a Certificate Authority
+
+Package: openvpn
+Version: 2.1.3-4
+Depends: kmod-tun, libopenssl, liblzo
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 156847
+Filename: bin/openvpn_2.1.3-4_g2.ipk
+Size: 157490
+MD5sum: 8d9a22f0f2df76d88d2309f2d745f17c
+SHA256sum: 9aaf48519dae1f9532f956f3f6b0c4040a875b763bf3258521b166817869e51a
+Description: Open source VPN solution using SSL
+
+Package: opkg
+Version: 576-1
+Depends: 
+Section: base
+Priority: optional
+Maintainer: Jo-Philipp Wich <xm@subsignal.org>
+Architecture: g2
+Installed-Size: 55231
+Filename: bin/opkg_576-1_g2.ipk
+Size: 55482
+MD5sum: 5e236de7ccdb79b6e237adb1fea18f42
+SHA256sum: 260c40054c9758507d06902576b25eae1270f235e9b6eb9d3e00025d58d56914
+Description: Lightweight package management system
+
+Package: p910nd
+Version: 0.94-1
+Depends: 
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 5442
+Filename: bin/p910nd_0.94-1_g2.ipk
+Size: 6532
+MD5sum: 162841acf0965702186933873343241a
+SHA256sum: a31962f03503c9189b42d0903cc204d3d0c6ec89e08c0435810b21e83eb9b378
+Description: p910nd is a small daemon that copies any data received on
+
+Package: parted
+Version: 2.3-1
+Depends: libuuid, libreadline, libncurses, libdevmapper
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 429237
+Filename: bin/parted_2.3-1_g2.ipk
+Size: 431238
+MD5sum: 54d27c5dbe88375c9fac927279ee3862
+SHA256sum: 1144cdbdf883e23ac1bdd5ee2878a312174ff1c554f749f8139b3db8ab53e849
+Description: GNU Parted manipulates partition tables. This is useful for creating
+
+Package: passlib
+Version: 1.6.5-1
+Depends: python, python-setuptools
+Section: language-python
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 276879
+Filename: bin/passlib_1.6.5-1_g2.ipk
+Size: 277366
+MD5sum: 648278918e43fc37918e3d82d009e22c
+SHA256sum: 1a8c83d7436f4a11f005b27b900c6bdfd558775b3a1b56f8f47c0ac6a031adca
+Description: Helping you remember to do the stupid little things to improve your
+
+Package: pciutils
+Version: 3.1.7-2
+Depends: zlib
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 227872
+Filename: bin/pciutils_3.1.7-2_g2.ipk
+Size: 307286
+MD5sum: 41a0762bf3bced7071599c51f20a0e93
+SHA256sum: 9103c19640a607f6c7e939ff19f0b3778491305a5083fe27b31f07ad43b15386
+Description: This package contains various utilities for inspecting and setting of
+
+Package: pe_ath_wifi
+Version: 3.0-0
+Depends: 
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 76804
+Filename: bin/pe_ath_wifi_3.0-0_g2.ipk
+Size: 76470
+MD5sum: 15e0229ca072fea0374600b1c6afce8d
+SHA256sum: 0a37d57fcb0e65633053a07b15d8298109420941274afd8e9c616addeb515a73
+Description: WiFi Offload firmware for Atheros
+
+Package: pe_vpn_offload
+Version: 1.0-0
+Depends: 
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 388663
+Filename: bin/pe_vpn_offload_1.0-0_g2.ipk
+Size: 384376
+MD5sum: 4b2e8122dd712149b406b5185aa4ddde
+SHA256sum: d4d1b98817c3fd2b16c9681336eda1b5cc6b892f8e8f33733415ded7350a2967
+Description: VPN Offload firmware for dual PEs
+
+Package: perl-appconfig
+Version: 1.66-1
+Depends: perl, perlbase-essential
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 11813
+Filename: bin/perl-appconfig_1.66-1_g2.ipk
+Size: 12462
+MD5sum: 24320605a1e95ff0647f7a8c637fc65a
+SHA256sum: cbffd6026629749ab0987fc67b01e65e610c02a1451ec7ee60429469d51a0327
+Description: Perl5 module for reading configuration files and parsing command line arguments
+
+Package: perl-cgi-fast
+Version: 3.55-1
+Depends: perl, perl-fcgi
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 12006
+Filename: bin/perl-cgi-fast_3.55-1_g2.ipk
+Size: 12026
+MD5sum: 0ba06e5f14184a3f8dbede113a61c8f6
+SHA256sum: 8dc21e79c3a56009ce79c38b1a770c1de55678f4e9846c156cc28d5df75bc65b
+Description: CGI Interface for Fast CGI
+
+Package: perl-data-dumper
+Version: 2.131-1
+Depends: perl, perlbase-essential, perlbase-extutils, perlbase-file, perl-xml-sax
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 19469
+Filename: bin/perl-data-dumper_2.131-1_g2.ipk
+Size: 20156
+MD5sum: 11841d7e39a48c1278e3c471f4a488e1
+SHA256sum: 7a4ece2f8ae1fcddf6c44c6dc3a68d775df666fac263dd149c7a2eddba4ecd4c
+Description: stringified perl data structures, suitable for both printing and eval
+
+Package: perl-data-uuid
+Version: 1.217-1
+Depends: perl, perlbase-essential, perlbase-extutils, perlbase-file, perl-xml-sax
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 8258
+Filename: bin/perl-data-uuid_1.217-1_g2.ipk
+Size: 8836
+MD5sum: ca510fa9837990ccd191c544208a4601
+SHA256sum: f012c688f9e1c0cfa42bfa259f1623b9b6539bd6aafe63238fea6e8da4e965d9
+Description: Perl extension for generating Globally/Universally Unique Identifiers
+
+Package: perl-digest-md5
+Version: 2.52-1
+Depends: perl, perlbase-essential, perlbase-extutils, perlbase-file, perl-xml-sax
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 7839
+Filename: bin/perl-digest-md5_2.52-1_g2.ipk
+Size: 8418
+MD5sum: 5154e2ccf7e1214ad7e44aee7718192b
+SHA256sum: e93f30405e76adc41b9316ac3f7e61b4c517fb426149bc2a4512061a6d02b905
+Description: Perl interface to the MD5 Algorithm
+
+Package: perl-exiftool
+Version: 8.65-1
+Depends: perl, perlbase-essential, perlbase-extutils, perlbase-xsloader
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 1689425
+Filename: bin/perl-exiftool_8.65-1_g2.ipk
+Size: 1686728
+MD5sum: 3532799bc51324ef49dce197610f4f3c
+SHA256sum: 1e7978500e5ef8ac5196ded88fb844f526a10c4103402db6ed2757c1492a716c
+Description: Read and write meta information in files
+
+Package: perl-fcgi
+Version: 0.74-1
+Depends: perl, perlbase-essential, perlbase-extutils, perlbase-dynaloader, perlbase-autoloader
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 20902
+Filename: bin/perl-fcgi_0.74-1_g2.ipk
+Size: 21476
+MD5sum: 088ff698ddd34db48b72dd095c1ae3d5
+SHA256sum: 6b32f6f0f31d6bb5e7d6c5451e2d5a968b72189c1c959347bcb819c040fa4309
+Description: Fast CGI module
+
+Package: perl-html-parser
+Version: 3.56-1
+Depends: perl, perl-html-tagset, perl-uri
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 27752
+Filename: bin/perl-html-parser_3.56-1_g2.ipk
+Size: 27762
+MD5sum: c8556c645c51a586ef7ef6b8e96ac04b
+SHA256sum: 92fe22cdc993ea929c1c106bba0691c94ad1a3cceedfeec45456253f7f9a95b8
+Description: A collection of modules that parse HTML text documents
+
+Package: perl-html-tagset
+Version: 3.20-1
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 1853
+Filename: bin/perl-html-tagset_3.20-1_g2.ipk
+Size: 2408
+MD5sum: c9a8a64fc48c4ab5f7dacd4c267aed73
+SHA256sum: 39b5668cf9a196a745fb4212bb9127d9c05396b4b1a38181a025ba518210f326
+Description: Data tables pertaining to HTML
+
+Package: perl-json
+Version: 2.53-1
+Depends: perl, perlbase-essential, perlbase-extutils, perlbase-filter, perlbase-b, perlbase-xsloader, perlbase-re, perlbase-utf8, perlbase-unicore
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 15097
+Filename: bin/perl-json_2.53-1_g2.ipk
+Size: 15716
+MD5sum: c47fdf9546d6dc824899870598ef88cd
+SHA256sum: 9e7474343d9cc24f998321ff794a9c811b1908a71c734b8e248a577ac93d5e67
+Description: JSON - JavaScript Object Notation - encoder/decoder
+
+Package: perl-tt
+Version: 2.22-1
+Depends: perl, perlbase-essential, perlbase-extutils, perlbase-file, perlbase-scalar, perlbase-base, perlbase-bytes, perlbase-list, perlbase-cwd, perlbase-encode, perl-appconfig
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 70772
+Filename: bin/perl-tt_2.22-1_g2.ipk
+Size: 71208
+MD5sum: e93635bbfa057e2b1205ffa000c81b92
+SHA256sum: 2333224603aac5877ac60302d0d03cc266d043dba06906b14c32477a8f932e2b
+Description: Template Toolkit
+
+Package: perl-uri
+Version: 1.36-1
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 19636
+Filename: bin/perl-uri_1.36-1_g2.ipk
+Size: 20056
+MD5sum: b9b5bf9e92a19a97d0c21a953321c1cf
+SHA256sum: 93399a8b09630c79c9a2b2e64a4e4072a07d67e9e96e4bcf4739469b83b38d98
+Description: Manipulates and accesses URI strings
+
+Package: perl-www-tmdb
+Version: 0.03-1
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 1555
+Filename: bin/perl-www-tmdb_0.03-1_g2.ipk
+Size: 2068
+MD5sum: 02879927d5d1ee7136bc13d97b878faf
+SHA256sum: 03ca7c94f21080ca65418ecf20eea58e9efdd908849623c5d6ee9a25d037a778
+Description: Perl client to the TMDb API
+
+Package: perl-www
+Version: 5.812-1
+Depends: perl, perl-html-parser, perl-uri
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 75669
+Filename: bin/perl-www_5.812-1_g2.ipk
+Size: 76908
+MD5sum: 55e6d279f93c3ff1694c260250ec6b63
+SHA256sum: a558e25f0500a3aa3534f9293fc0a2367167d744e27bbcca27a2b3b9c1dafc18
+Description: WWW client/server library for Perl (aka LWP)
+
+Package: perl-xml-namespacesupport
+Version: 1.11-1
+Depends: perl, perlbase-essential, perlbase-extutils, perlbase-file
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 2259
+Filename: bin/perl-xml-namespacesupport_1.11-1_g2.ipk
+Size: 2810
+MD5sum: cdbf90a40116f4ef6e0dc7f4a0256cee
+SHA256sum: 817995d15d2966b2445ef16beda07d4978acffa85d8750fd1e0afb4ddcd65fd5
+Description: a simple generic namespace support class
+
+Package: perl-xml-sax-base
+Version: 1.08-1
+Depends: perl, perlbase-essential, perlbase-extutils, perlbase-file, perlbase-symbol, perl-xml-namespacesupport
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 7754
+Filename: bin/perl-xml-sax-base_1.08-1_g2.ipk
+Size: 8370
+MD5sum: 09a4227afb50c621469629c0966c443e
+SHA256sum: 55bc96fb7460f1edc066e6ef020aabfcb1d1c036f201222d4e1c22c38020709d
+Description: Base class SAX Drivers and Filters
+
+Package: perl-xml-sax
+Version: 0.99-1
+Depends: perl, perlbase-essential, perlbase-extutils, perlbase-file, perlbase-symbol, perlbase-fcntl, perlbase-io, perlbase-selectsaver, perlbase-errno, perlbase-perlio, perl-xml-sax-base, perl-xml-namespacesupport
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 17004
+Filename: bin/perl-xml-sax_0.99-1_g2.ipk
+Size: 17420
+MD5sum: 9b7fd0507722ff650ebeec2479e61f0a
+SHA256sum: 4cf937e08060d5550861d4ac6a074d2e817db8ee18cf85de44b14f5c0c4ea762
+Description: Simple API for XML
+
+Package: perl-xml-simple
+Version: 2.18-1
+Depends: perl, perlbase-essential, perlbase-extutils, perlbase-file, perl-xml-sax
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 9340
+Filename: bin/perl-xml-simple_2.18-1_g2.ipk
+Size: 9932
+MD5sum: 36c947445b38aea0c466e073c6b82f5b
+SHA256sum: c58273280e4305c0583430ec6c7512c5e7f48e6da3d120c6d6605e707eef8154
+Description: Easy API to maintain XML (esp config files)
+
+Package: perl-yaml
+Version: 0.77-1
+Depends: perl, perlbase-essential, perlbase-extutils, perlbase-filter, perlbase-b, perlbase-xsloader, perlbase-re, perlbase-utf8, perlbase-unicore
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 15802
+Filename: bin/perl-yaml_0.77-1_g2.ipk
+Size: 16474
+MD5sum: ab4ced480e947fee8849fea3e07021ac
+SHA256sum: 01cadcefe900b208ec4e33360ed055a3ca75dc439e3755e51dfb70736b13f787
+Description: YAML Aint Markup Language (tm)
+
+Package: perl
+Version: 5.10.0-5
+Depends: 
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 520153
+Filename: bin/perl_5.10.0-5_g2.ipk
+Size: 521696
+MD5sum: 4d7c021b277e8f69c748b01b4b9eaaa9
+SHA256sum: 7f93b4c8059d93475a96b5b192bdb791aca1bfca9b208b080652d4689a56d444
+Description: Perl is a stable, cross platform programming language.
+
+Package: perlbase-autoloader
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 2280
+Filename: bin/perlbase-autoloader_5.10.0-5_g2.ipk
+Size: 2822
+MD5sum: 4d3716e113922b77f3631a5475f0bc14
+SHA256sum: 49591c0e89ef4086da20242fe19caa4ad19315c92f1ed55206974d33a1285058
+Description: AutoLoader perl module
+
+Package: perlbase-b
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 88483
+Filename: bin/perlbase-b_5.10.0-5_g2.ipk
+Size: 88176
+MD5sum: 326074b696822970202a4510aa4fbee1
+SHA256sum: a95fc578df756159de4fc5e865f0ed684a510ea4989646507b3d1d8a38580f29
+Description: B perl module
+
+Package: perlbase-base
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 2058
+Filename: bin/perlbase-base_5.10.0-5_g2.ipk
+Size: 2588
+MD5sum: fb3ffb7fd4a091766b3d55aa3740fe73
+SHA256sum: 219b5e5b53c4de3207fc03fe1bcce8588790e13e7f3edfa55a4092ab1a1fdf78
+Description: base perl module
+
+Package: perlbase-bytes
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 626
+Filename: bin/perlbase-bytes_5.10.0-5_g2.ipk
+Size: 1146
+MD5sum: adad3767db018592faf952095efe6ba3
+SHA256sum: 5ae26486e23c31dc640565fbf95344352e8d271fb4a09140f99501217e42ee74
+Description: bytes perl module
+
+Package: perlbase-cgi
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 39648
+Filename: bin/perlbase-cgi_5.10.0-5_g2.ipk
+Size: 40152
+MD5sum: 460f5f53d0c75720b5d3446421a36c7d
+SHA256sum: d2b424edaf02358971a8a3ed8c20a7a0470117804dd16d3d0be11c1cade4ee82
+Description: CGI perl module
+
+Package: perlbase-config
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 10549
+Filename: bin/perlbase-config_5.10.0-5_g2.ipk
+Size: 11134
+MD5sum: 560344ec135905867de77c21cb56056b
+SHA256sum: f191b1782fb1edea8addf2a1ed3cc98e6c0fdc60fd28a7091af77e5bcc326fcc
+Description: Config perl module
+
+Package: perlbase-cwd
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 8308
+Filename: bin/perlbase-cwd_5.10.0-5_g2.ipk
+Size: 8866
+MD5sum: ac5db4be2b36e462751728b78cdeecc2
+SHA256sum: 67901fba7b093871d8bf20fac7e7fff0ea72c89ce849cb3c15219ed96369d9bf
+Description: Cwd perl module
+
+Package: perlbase-dynaloader
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 4222
+Filename: bin/perlbase-dynaloader_5.10.0-5_g2.ipk
+Size: 4712
+MD5sum: 680b77ac39ae0e0807d0541ea0cca71a
+SHA256sum: a6028de9106ae2b955c474c8688711c8f917f27a35f19ef91b0786f69f6b8d0b
+Description: DynaLoader perl module
+
+Package: perlbase-encode
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 1903351
+Filename: bin/perlbase-encode_5.10.0-5_g2.ipk
+Size: 1842574
+MD5sum: a1e8183f4c2e4ef98dbdeb3258b0acec
+SHA256sum: b530727751864033b6b6642b58f8a80cc9f660946bd743eeae3737aeb305f47c
+Description: Encode perl module
+
+Package: perlbase-errno
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 2560
+Filename: bin/perlbase-errno_5.10.0-5_g2.ipk
+Size: 3048
+MD5sum: 7dc9c57f1e3203e8820944ac41f18fc8
+SHA256sum: e98026e32a749a8c3a48d9dbd077b0a7837edbe90753517abb6442fff971f73f
+Description: Errno perl module
+
+Package: perlbase-essential
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 12739
+Filename: bin/perlbase-essential_5.10.0-5_g2.ipk
+Size: 13262
+MD5sum: 05ffe002b9c66ea15ef774642346715f
+SHA256sum: ebd5c0ecc3f20071670662e2d5e2745e60b61834682d6548ba88d7dc75394b9c
+Description: essential perl module
+
+Package: perlbase-extutils
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 141834
+Filename: bin/perlbase-extutils_5.10.0-5_g2.ipk
+Size: 142414
+MD5sum: 702be8037b09d1f19dc3efe2f875275f
+SHA256sum: 55f1b08f37739c2e11ee7c0f37e40ace496898c11358bfaac06478b7296d5d47
+Description: ExtUtils perl module
+
+Package: perlbase-fcntl
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 6197
+Filename: bin/perlbase-fcntl_5.10.0-5_g2.ipk
+Size: 6700
+MD5sum: 073ad4804c581abecfa7674b94465378
+SHA256sum: 7832d8aa9027599076426c4765e8d40a0ac10e60b03d8020935fb8f51314dae6
+Description: Fcntl perl module
+
+Package: perlbase-file
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 58130
+Filename: bin/perlbase-file_5.10.0-5_g2.ipk
+Size: 58576
+MD5sum: bcbe3064355b98bf306590d0bb06325a
+SHA256sum: fda5a4264ad5c77510972216a64aadc0d8310dbd4562fa75722af9d4eea74b3a
+Description: File perl module
+
+Package: perlbase-filehandle
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 1003
+Filename: bin/perlbase-filehandle_5.10.0-5_g2.ipk
+Size: 1528
+MD5sum: d4f3a46ceb3f804222ab33d7702d9a34
+SHA256sum: 857e62a485e9afc4530a95d7ddac57791b2307e1a8a589ee1c4272b07e81881b
+Description: FileHandle perl module
+
+Package: perlbase-filter
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 7875
+Filename: bin/perlbase-filter_5.10.0-5_g2.ipk
+Size: 8536
+MD5sum: 15a88bf441b29ee9b8a8b6b731801516
+SHA256sum: 60cf61417ba591990004d285131d6bfda1d3deef017ad1997778b48309bd076b
+Description: Filter perl module
+
+Package: perlbase-integer
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 318
+Filename: bin/perlbase-integer_5.10.0-5_g2.ipk
+Size: 834
+MD5sum: 03cfe7a2793978c2d61dc12cc636adde
+SHA256sum: fe9aaf104523df66055075ad938f1d332c2477b33c6c516b00e5bbc3974d0589
+Description: integer perl module
+
+Package: perlbase-io
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 55744
+Filename: bin/perlbase-io_5.10.0-5_g2.ipk
+Size: 56118
+MD5sum: 52fe99ce9f3f65f87971f78942807eb5
+SHA256sum: cf3ef317c070834e6c05d4d0d1b4135be54b7748464f81b58f5b7d22f5938460
+Description: IO perl module
+
+Package: perlbase-list
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 9628
+Filename: bin/perlbase-list_5.10.0-5_g2.ipk
+Size: 10138
+MD5sum: 5c1153956c7fb9ee43a7b6fedfcadbd3
+SHA256sum: 3b5b87d0a492e0dc24ac47e556e0832b4f4425d873ee1fece5b3248a1e80ed41
+Description: List perl module
+
+Package: perlbase-perlio
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 18879
+Filename: bin/perlbase-perlio_5.10.0-5_g2.ipk
+Size: 19542
+MD5sum: 390141d7e480a043447422c7dd436ac7
+SHA256sum: c391140b96561c40d9a884360ee323f558e664a858571ea0bd545211dc9d3b6e
+Description: PerlIO perl module
+
+Package: perlbase-re
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 128547
+Filename: bin/perlbase-re_5.10.0-5_g2.ipk
+Size: 129122
+MD5sum: 16bd282b8f8ba773af08f2379a80c516
+SHA256sum: e4d7eb3e1761589d7373d28d7948fd514c4c06065e15fd697516ba76aa8e59d4
+Description: re perl module
+
+Package: perlbase-scalar
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 1569
+Filename: bin/perlbase-scalar_5.10.0-5_g2.ipk
+Size: 2098
+MD5sum: 8a9825d63856bc1d035d9d5e6339f5fe
+SHA256sum: f2c9038b386100d5faf79af36433d6704033e759e3faf129b27af811a3c75cb2
+Description: Scalar perl module
+
+Package: perlbase-selectsaver
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 434
+Filename: bin/perlbase-selectsaver_5.10.0-5_g2.ipk
+Size: 960
+MD5sum: 81b430192d3bf213078189788c148bbc
+SHA256sum: af0171d62659915534b7ca92871fc37d092c65b05d3de3c0d7bbe10b7aded6b4
+Description: SelectSaver perl module
+
+Package: perlbase-socket
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 9118
+Filename: bin/perlbase-socket_5.10.0-5_g2.ipk
+Size: 9630
+MD5sum: 8e1659f54220517f61c4aaa0da8fc5eb
+SHA256sum: d27d8b8f9513d84e19329fc2987f5d307edfa301a6a743e80af9d0085b6daea3
+Description: Socket perl module
+
+Package: perlbase-symbol
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 1118
+Filename: bin/perlbase-symbol_5.10.0-5_g2.ipk
+Size: 1636
+MD5sum: efddfe9374a1256e893a33bee6f0f116
+SHA256sum: b8726242f67bcf97c3a98f51b630ccab11106a8f87c184540e0dc0cefa62ee3c
+Description: Symbol perl module
+
+Package: perlbase-sys
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 15204
+Filename: bin/perlbase-sys_5.10.0-5_g2.ipk
+Size: 15716
+MD5sum: c4c6c12d1b9cff41234f1a758ea422b9
+SHA256sum: fd7c61608d574c3baab9a44d20b30ae0bbd8b6c8db76171552e547d582852297
+Description: Sys perl module
+
+Package: perlbase-termcap
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 1663
+Filename: bin/perlbase-termcap_5.10.0-5_g2.ipk
+Size: 2192
+MD5sum: c71fcf6d325afa8f3be48dee1b160f12
+SHA256sum: 7282f89e31f4897f19fe1bb94217537b7d00b9ad529b2c499fc23573631f3281
+Description: termcap perl module
+
+Package: perlbase-time
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 19623
+Filename: bin/perlbase-time_5.10.0-5_g2.ipk
+Size: 20220
+MD5sum: 1901de775793d32ecd265f47cdd9e2a8
+SHA256sum: 2f5f22b3f3a1e4178ea2e8002dd65256e759c193dc2cfd7070863ca75821fe74
+Description: Time perl module
+
+Package: perlbase-timelocal
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 599
+Filename: bin/perlbase-timelocal_5.10.0-5_g2.ipk
+Size: 1116
+MD5sum: e81d1a2400f2479580b8173f9084e78c
+SHA256sum: 8538bfd0d5c7d9f774ad1f70dd3b3b804704b600b225aed1717f36edcc60bc5b
+Description: timelocal perl module
+
+Package: perlbase-unicore
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 1012983
+Filename: bin/perlbase-unicore_5.10.0-5_g2.ipk
+Size: 996228
+MD5sum: 396fde3a2b4d0ca435e6a58fb79cd53a
+SHA256sum: 14f109eab5777195aba0f873bb93bea0f16d1d3cf3a33ace0296772c982f8b7c
+Description: unicore perl module
+
+Package: perlbase-utf8
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 3376
+Filename: bin/perlbase-utf8_5.10.0-5_g2.ipk
+Size: 3880
+MD5sum: 19b6a7107b6e5e019a8a97b432fdbee1
+SHA256sum: e1e21a7f16e8d2ba35e7fd139484d236c6846cbf99aaf04cfcc35d82e5f57e7b
+Description: utf8 perl module
+
+Package: perlbase-xsloader
+Version: 5.10.0-5
+Depends: perl
+Section: lang
+Priority: optional
+Maintainer: Peter Colberg <peter@petercolberg.org>
+Architecture: g2
+Installed-Size: 1417
+Filename: bin/perlbase-xsloader_5.10.0-5_g2.ipk
+Size: 1942
+MD5sum: 8fbe0d431e90cbcc2898163a05ec787c
+SHA256sum: 1a6bd70cf2ea3b938b3a53bd16e65e550ea75216c427207326ffb6c49dfefb85
+Description: XSLoader perl module
+
+Package: portmap
+Version: 6.0-2
+Depends: libwrap
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 6732
+Filename: bin/portmap_6.0-2_g2.ipk
+Size: 7338
+MD5sum: 3874f5ea771c099bf2852e9bce668c5e
+SHA256sum: cab7dcd97b923ba5fd5952fb88e744e2b58d2015b1a4039ec5f56d4801c21fc6
+Description: Portmap is a server that converts RPC (Remote Procedure Call) program
+
+Package: ppp-mod-pppoe
+Version: 2.4.5-10
+Depends: kmod-pppoe
+Section: net
+Priority: optional
+Maintainer: Jo-Philipp Wich <xm@subsignal.org>
+Architecture: g2
+Installed-Size: 9243
+Filename: bin/ppp-mod-pppoe_2.4.5-10_g2.ipk
+Size: 9774
+MD5sum: 764ca22e6828d2a62022afa420b7bddb
+SHA256sum: 299b68db31fd4bfb0965d015ab8ccc5a6eb73e9a2d0658b194f1c3f7be992a5f
+Description: This package contains a PPPoE (PPP over Ethernet) plugin for ppp.
+
+Package: ppp-mod-pppol2tp
+Version: 2.4.5-10
+Depends: kmod-pppol2tp
+Section: net
+Priority: optional
+Maintainer: Jo-Philipp Wich <xm@subsignal.org>
+Architecture: g2
+Installed-Size: 4881
+Filename: bin/ppp-mod-pppol2tp_2.4.5-10_g2.ipk
+Size: 5416
+MD5sum: 611c8a5d295398733a2d5d9ded001ef0
+SHA256sum: 6c9aee465a106a94efe37828df5cb4cf6492ddcb74ebd7449e275d82bf8c7e82
+Description: This package contains a PPPoL2TP (PPP over L2TP) plugin for ppp.
+
+Package: ppp
+Version: 2.4.5-10
+Depends: kmod-ppp
+Section: net
+Priority: optional
+Maintainer: Jo-Philipp Wich <xm@subsignal.org>
+Architecture: g2
+Installed-Size: 104253
+Filename: bin/ppp_2.4.5-10_g2.ipk
+Size: 104652
+MD5sum: 3cf6ef258e190997506637ac0e36664e
+SHA256sum: cc6691a613ab4c0062d49573955147d112b21c652d70ed08fd8ae810c4d086d7
+Description: This package contains the PPP (Point-to-Point Protocol) daemon.
+
+Package: pptp
+Version: 1.7.1-3
+Depends: ppp, kmod-gre
+Section: net
+Priority: optional
+Maintainer: Jo-Philipp Wich <xm@subsignal.org>
+Architecture: g2
+Installed-Size: 28155
+Filename: bin/pptp_1.7.1-3_g2.ipk
+Size: 28760
+MD5sum: a6c05a1a14cf4e00f66452626d08e180
+SHA256sum: 8c2194ea4579004d0a111e508193c003537bc037ec9c1f5f826fc1258213a7a5
+Description: This package contains a PPTP (Point-to-Point Tunneling Protocol) client.
+
+Package: pptpd
+Version: 1.3.4-2
+Depends: kmod-ppp, kmod-gre, ppp
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 26920
+Filename: bin/pptpd_1.3.4-2_g2.ipk
+Size: 27620
+MD5sum: 6cdd3efd5af059a0b8583442665ee7bb
+SHA256sum: 8190e92f25814cae13fc95efa43db1c2a191909270c97c9ac7ad5e1e400f6e93
+Description: PopTop pptp server
+
+Package: procps
+Version: 3.2.8-1
+Depends: libncurses
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 128717
+Filename: bin/procps_3.2.8-1_g2.ipk
+Size: 124962
+MD5sum: 9f1959ed380cd90b27a4cd59ea7d7e53
+SHA256sum: d64ad575cbdd1657c8592083240c7fb082b46d42f40e0bcb4dcac74888bf8b95
+Description: procps is the package that has a bunch of small useful utilities that give
+
+Package: proftpd
+Version: 1.3.3-1
+Depends: libiconv-full, libopenssl
+Section: net
+Priority: optional
+Maintainer: Cezary Jackiewicz <cezary@eko.one.pl>
+Architecture: g2
+Installed-Size: 247784
+Filename: bin/proftpd_1.3.3-1_g2.ipk
+Size: 245816
+MD5sum: c81dfe5b523ad7b9976b2019b03acd66
+SHA256sum: f72f7c733768ee90b5720bac7f5746778b489a1edea49527f6b441dc8dc220f1
+Description: ProFTPD FTP server
+
+Package: psmisc
+Version: 22.13-1
+Depends: libncurses
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 26375
+Filename: bin/psmisc_22.13-1_g2.ipk
+Size: 20890
+MD5sum: 92ca1c52702abc23e17b3b5d18473cda
+SHA256sum: f55ae3d50b9f41f9ceedd180d0712e8d7bba724f97a706b5c34685949e5e0541
+Description: psmisc is a set of additional small useful utilities that use
+
+Package: pyinotify
+Version: 0.9.6-1
+Depends: python
+Section: lang-python
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 24166
+Filename: bin/pyinotify_0.9.6-1_g2.ipk
+Size: 24726
+MD5sum: 498304be02be0d4361555cc520a2b78b
+SHA256sum: 8b0b001da5d6824fa626557dce619273f75abcd6447d2b684f5a101f5454c272
+Description: Python 2 and 3 compatibility utilities
+
+Package: python-base
+Version: 2.7.10-6
+Depends: libpthread, zlib
+Section: lang
+Priority: optional
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: g2
+Installed-Size: 704825
+Filename: bin/python-base_2.7.10-6_g2.ipk
+Size: 704698
+MD5sum: d4193909e5f8be077f618b469ebecb4b
+SHA256sum: 4a8b145e785e2d2b75e483494eb7d475ca63afe89642f907edadfdb47e461c92
+Description: This package contains only the interpreter and the bare minimum
+
+Package: python-codecs
+Version: 2.7.10-6
+Depends: python-light
+Section: lang
+Priority: optional
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: g2
+Installed-Size: 836078
+Filename: bin/python-codecs_2.7.10-6_g2.ipk
+Size: 824016
+MD5sum: 079490b9704ac089a0a118db94b5a27c
+SHA256sum: bf7a0023a6843ed8443ef7c0b87a91d528b6f4658cfc3704e897e267078d5e9f
+Description: Python 2.7 codecs + unicode support
+
+Package: python-compiler
+Version: 2.7.10-6
+Depends: python-light
+Section: lang
+Priority: optional
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: g2
+Installed-Size: 38004
+Filename: bin/python-compiler_2.7.10-6_g2.ipk
+Size: 38308
+MD5sum: bee98b027f77cbbe5a14f78011739cf5
+SHA256sum: 33f8700cae4fa064d3537961230afbbd85269a162388d6cfb51688ca9815bc5a
+Description: Python 2.7 compiler module
+
+Package: python-crontab
+Version: 1.9.3-1
+Depends: python
+Section: lang-python
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 13673
+Filename: bin/python-crontab_1.9.3-1_g2.ipk
+Size: 14572
+MD5sum: 0ff74cd6d30eb6876d7f5c66ad7e5dea
+SHA256sum: f073e22904721f5c103d12840cb4b5c4996a76324212aaf74540343f5856d75f
+Description: Crontab module for read and writing crontab files
+
+Package: python-ctypes
+Version: 2.7.10-6
+Depends: python-light
+Section: lang
+Priority: optional
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: g2
+Installed-Size: 102564
+Filename: bin/python-ctypes_2.7.10-6_g2.ipk
+Size: 103260
+MD5sum: 73f815631ced291c35d2babaaa2288b5
+SHA256sum: ed4892e3a7cd757a19ebc455077dcece0b338edccc6af5a54b36b4904f8e4e2f
+Description: Python 2.7 ctypes module
+
+Package: python-dateutil
+Version: 2.4.2-1
+Depends: python
+Section: lang-python
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 186746
+Filename: bin/python-dateutil_2.4.2-1_g2.ipk
+Size: 186326
+MD5sum: d1bec81f94eabd1900dd32d6f904781e
+SHA256sum: 279c6e35d4ca6fb1fe83a92bcc01569c5a2ec01796471d8a42bbbc9b483e75cb
+Description: Python 2 and 3 compatibility utilities
+
+Package: python-db
+Version: 2.7.10-6
+Depends: python-light, libdb47
+Section: lang
+Priority: optional
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: g2
+Installed-Size: 109787
+Filename: bin/python-db_2.7.10-6_g2.ipk
+Size: 109426
+MD5sum: f98dfeba4987842ec58a3ad94b0109fe
+SHA256sum: 3e0c0981d9d5c89f0606d3bd2778dc7e1e71f685aa89b8210801e55976fdb735
+Description: Python 2.7 db module
+
+Package: python-decimal
+Version: 2.7.10-6
+Depends: python-light
+Section: lang
+Priority: optional
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: g2
+Installed-Size: 47101
+Filename: bin/python-decimal_2.7.10-6_g2.ipk
+Size: 47704
+MD5sum: 76ef241ea46eb1a02d7e9ce9be2c67c1
+SHA256sum: 0f93ced15d6e005e0e48deb694936453e3e609b53b5f4f27c324745a62be66db
+Description: Python 2.7 decimal module
+
+Package: python-distutils
+Version: 2.7.10-6
+Depends: python-light
+Section: lang
+Priority: optional
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: g2
+Installed-Size: 542354
+Filename: bin/python-distutils_2.7.10-6_g2.ipk
+Size: 538596
+MD5sum: 94913c0710ab1852c035b25667ada784
+SHA256sum: 9a673e5b3ac45056fc4b6fcf35f05f520324c5cf52a0532b878facd459678314
+Description: Python 2.7 distutils
+
+Package: python-django
+Version: 1.8.3-1
+Depends: python, python-setuptools
+Section: language-python
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 3536637
+Filename: bin/python-django_1.8.3-1_g2.ipk
+Size: 3537434
+MD5sum: a22cfddb1b1943fc798b03c4b99a31ac
+SHA256sum: 057cff6b66235cc118fee9070a95e385e299159a037a28738e703b9e139a006f
+Description: Django is a high-level Python Web framework that encourages rapid
+
+Package: python-djangorestframework
+Version: 3.3.3-1
+Depends: python, python-setuptools
+Section: language-python
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 430777
+Filename: bin/python-djangorestframework_3.3.3-1_g2.ipk
+Size: 424748
+MD5sum: 90e3d8c7c040eb6c23086a973954fb6d
+SHA256sum: 44e4d673808ddf71ae0bcc8ae501c928412f329aea6c52bcd8b360dbfe0713c7
+Description: Django REST framework is a powerful and flexible toolkit for
+
+Package: python-email
+Version: 2.7.10-6
+Depends: python-light
+Section: lang
+Priority: optional
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: g2
+Installed-Size: 145795
+Filename: bin/python-email_2.7.10-6_g2.ipk
+Size: 143038
+MD5sum: 1004f815bd6764938eb08d74b728c501
+SHA256sum: b1461a3a26b611c88b056e67c6049f1db1302308efbd397427b37302f8c1cc75
+Description: Python 2.7 email module
+
+Package: python-gdbm
+Version: 2.7.10-6
+Depends: python-light, libgdbm
+Section: lang
+Priority: optional
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: g2
+Installed-Size: 5752
+Filename: bin/python-gdbm_2.7.10-6_g2.ipk
+Size: 6288
+MD5sum: 586d4e568b2e9f35a18941b2022f4a0c
+SHA256sum: ff86573ae17bfb130b307e9368c6a999ec953577d52396c238bc0ce0f90fdf45
+Description: Python 2.7 gdbm module
+
+Package: python-light
+Version: 2.7.10-6
+Depends: python-base, libffi, libbz2
+Section: lang
+Priority: optional
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: g2
+Installed-Size: 1231503
+Filename: bin/python-light_2.7.10-6_g2.ipk
+Size: 1232580
+MD5sum: 4b99c785f836f0f22e754678b78cad39
+SHA256sum: 8d9bb688549af3febb83170ee35c5bc3938fc7efbe241765b2d1f11094a79d60
+Description: This package is essentially the python-base package plus
+
+Package: python-logging
+Version: 2.7.10-6
+Depends: python-light
+Section: lang
+Priority: optional
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: g2
+Installed-Size: 37299
+Filename: bin/python-logging_2.7.10-6_g2.ipk
+Size: 37852
+MD5sum: 49e976ffe62aeb8c4b4f2ee0044324a1
+SHA256sum: 1b09d5505b2146e6d9db6afa4b3972e2123a4ae18d64625940ddb8064a1cf12f
+Description: Python 2.7 logging module
+
+Package: python-multiprocessing
+Version: 2.7.10-6
+Depends: python-light
+Section: lang
+Priority: optional
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: g2
+Installed-Size: 45804
+Filename: bin/python-multiprocessing_2.7.10-6_g2.ipk
+Size: 46306
+MD5sum: 921327d16e25f6e2565e0f8f28f4a9d7
+SHA256sum: 3e660ec4b39a0b9a5434cb94ce57609f3c10697e79e960d388dd3731d61d4e23
+Description: Python 2.7 multiprocessing
+
+Package: python-ncurses
+Version: 2.7.10-6
+Depends: python-light, libncurses
+Section: lang
+Priority: optional
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: g2
+Installed-Size: 30160
+Filename: bin/python-ncurses_2.7.10-6_g2.ipk
+Size: 31208
+MD5sum: 6603a2756f27e8a861b0f806758277a3
+SHA256sum: 2076db373037aa68bab8815da0777a6cc44cefb12b3cf4575ed0d1f035aef69e
+Description: Python 2.7 ncurses module
+
+Package: python-openssl
+Version: 2.7.10-6
+Depends: python-light, libopenssl
+Section: lang
+Priority: optional
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: g2
+Installed-Size: 33909
+Filename: bin/python-openssl_2.7.10-6_g2.ipk
+Size: 34458
+MD5sum: 003d46ac6df461d8142c9f15591a7cff
+SHA256sum: dbdd906cd504d2df6009daf26993a20c43a4da134e9751251fe86de817f6fd10
+Description: Python 2.7 SSL module
+
+Package: python-pexpect-u
+Version: 2.5.1-1
+Depends: python, python-setuptools
+Section: language-python
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 64980
+Filename: bin/python-pexpect-u_2.5.1-1_g2.ipk
+Size: 65518
+MD5sum: 6f4bd7a52ce6fefffa6e6a841154232b
+SHA256sum: 02c5e55b3cf00994c333898623c407c702078c224d616bc8ad969f148b030835
+Description: Pexpect-U is a fork of Pexpect, a pure-Python module to
+
+Package: python-pydoc
+Version: 2.7.10-6
+Depends: python-light
+Section: lang
+Priority: optional
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: g2
+Installed-Size: 164599
+Filename: bin/python-pydoc_2.7.10-6_g2.ipk
+Size: 165278
+MD5sum: c6521ee39e16f1221c2749a117517f01
+SHA256sum: b858ac13627367f8f5352bddbedb4a3e67377fe1b758c0dc33052a8b9e99d5dc
+Description: Python 2.7 pydoc module
+
+Package: python-setuptools
+Version: 18.2-1
+Depends: python
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 153076
+Filename: bin/python-setuptools_18.2-1_g2.ipk
+Size: 154022
+MD5sum: ca73fcf613baf464480990b8abcb9212
+SHA256sum: 9bdd6af9021ad1d37099fa15b275ce58b268a020dd093b4583ce90f2f4c9e6e6
+Description: Easily download, build, install, upgrade, and uninstall Python packages
+
+Package: python-six
+Version: 1.10.0-1
+Depends: python
+Section: lang-python
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 8635
+Filename: bin/python-six_1.10.0-1_g2.ipk
+Size: 9206
+MD5sum: d31c3bd8e9b6d4efc122abd6155ab1dd
+SHA256sum: a0d6f5c168257b7f490eaedc73285d98be97934e6ee2a49fdb033d15bb5227e7
+Description: Python 2 and 3 compatibility utilities
+
+Package: python-sqlite3
+Version: 2.7.10-6
+Depends: python-light, libsqlite3
+Section: lang
+Priority: optional
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: g2
+Installed-Size: 41686
+Filename: bin/python-sqlite3_2.7.10-6_g2.ipk
+Size: 42322
+MD5sum: 485aad04bd9cc0a05596f82b4c4ca1dd
+SHA256sum: bf5187f69523d10a98304a033787a8ed516feb5f924da0c4c4eb77ec6b907569
+Description: Python 2.7 sqlite3 module
+
+Package: python-unicodecsv
+Version: 0.14.1-1
+Depends: python, python-setuptools
+Section: language-python
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 9068
+Filename: bin/python-unicodecsv_0.14.1-1_g2.ipk
+Size: 9582
+MD5sum: 109496ace9a5b103fa1920ffb8acc831
+SHA256sum: 0e9f2546d844042534ed2adf277f62730b66edc527d1a47a189b73dbfd4fbacb
+Description: Python2's stdlib csv module is nice, but it doesn't support unicode.
+
+Package: python-unittest
+Version: 2.7.10-6
+Depends: python-light
+Section: lang
+Priority: optional
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: g2
+Installed-Size: 54308
+Filename: bin/python-unittest_2.7.10-6_g2.ipk
+Size: 54962
+MD5sum: da9841273ae11c2cbb6823672b606854
+SHA256sum: 7925ff66946dec04c746e4f4d718b837cb4e02b395efcfed6b149ba58e31ff61
+Description: Python 2.7 unittest module
+
+Package: python-xml
+Version: 2.7.10-6
+Depends: python-light
+Section: lang
+Priority: optional
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: g2
+Installed-Size: 153385
+Filename: bin/python-xml_2.7.10-6_g2.ipk
+Size: 154192
+MD5sum: 3f4c34a13b31c6e1627bd303f2525736
+SHA256sum: 84d64f43c3990d171638d45bf09da787456fed89372e5944cbfece4b0ffd00ff
+Description: Python 2.7 xml libs
+
+Package: python-xmltodict
+Version: 0.9.2-1
+Depends: python
+Section: lang-python
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 4471
+Filename: bin/python-xmltodict_0.9.2-1_g2.ipk
+Size: 4998
+MD5sum: d1d4de2a3c90f901df17b77583d31592
+SHA256sum: 18cfeb2c45ae43f3b8d27e65fd851fa1efb7691ee0ea152dcee5293a36f3d4d5
+Description: Makes working with XML feel like you are working with JSON
+
+Package: qcsapi
+Version: v36.6.0.23
+Depends: libqcsapi
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 6419
+Filename: bin/qcsapi_v36.6.0.23_g2.ipk
+Size: 6978
+MD5sum: e0e6641d9584d87f41762506dd50fbcf
+SHA256sum: 724f2707a0d1c9a6a29d3dc7d42f090db59101953a51b518224c0c1541a15bb2
+Description: Quantenna qcsapi tools
+
+Package: quota
+Version: 4.01-1
+Depends: libwrap, libext2fs, libcom_err
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 92496
+Filename: bin/quota_4.01-1_g2.ipk
+Size: 93902
+MD5sum: 8fa56af5a15b6b057295c85bf753f4b2
+SHA256sum: e7790b3f24dad3d7146583d9073b311203360c140acf6ed6f2e321729372f093
+Description: Tools and patches for the Linux Diskquota system
+
+Package: racoon2
+Version: 20100526a
+Depends: libpthread, libopenssl
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 408917
+Filename: bin/racoon2_20100526a_g2.ipk
+Size: 410110
+MD5sum: 0c0dd70de3a3e216211ee3e26ef2e8f9
+SHA256sum: eecb6ecf64cfb9f47ad3bc6cfda841043723a966cf8061db7837e32dc8592707
+Description: Provides an implementation of key management system for IPsec
+
+Package: radvd
+Version: 1.7-2
+Depends: kmod-ipv6
+Section: ipv6
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 106610
+Filename: bin/radvd_1.7-2_g2.ipk
+Size: 103988
+MD5sum: d3ab8f67a4bc1c6350c693066e2a2e11
+SHA256sum: 75cd36a8a5b20b4566181c4d3d7cb837dec4a0e1c178c0ed3624b9e27e806ee6
+Description: IPv6 Routing Advertisement Daemon.
+
+Package: rboot
+Version: 0.99-1
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 3213
+Filename: bin/rboot_0.99-1_g2.ipk
+Size: 3754
+MD5sum: 3301d8c13bcd3fe55bfa1eaca8a9a0e5
+SHA256sum: fed2be972431152682aca9160826a3a43671f064922420452c3988ac242c2766
+Description: Cortina G2 RCPU boot utility
+
+Package: rp-pppoe-client
+Version: 3.10-1
+Depends: ppp
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 20801
+Filename: bin/rp-pppoe-client_3.10-1_g2.ipk
+Size: 21128
+MD5sum: e7cdb4a46cd433e453c6677e1d9099d7
+SHA256sum: 44f6d65be3629672f8da31819fea25271e3f6ae1b3aa2df7b9084d9408d6ba90
+Description: Dubbed RP-PPPoE, this open-source product is ideal for Linux users with
+
+Package: rp-pppoe-server
+Version: 3.10-1
+Depends: ppp
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 30730
+Filename: bin/rp-pppoe-server_3.10-1_g2.ipk
+Size: 31110
+MD5sum: c4952470516170a53e8a9b4d41d9efbe
+SHA256sum: 4b266a121a2650a2aaffe055227ffbee608616242a5313d87f6dad65e75aa206
+Description: Dubbed RP-PPPoE, this open-source product is ideal for Linux users with
+
+Package: rsync
+Version: 3.1.1-2
+Depends: libpopt, libattr, libacl, zlib
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 165796
+Filename: bin/rsync_3.1.1-2_g2.ipk
+Size: 166800
+MD5sum: 2d4f1748258ca06d7d77b21b56e2f0ad
+SHA256sum: 829acaacb4968217b37791c206dc22664426d7dab97c6041bedfa4b94a4b25a7
+Description: rsync is a program that allows files to be copied to and from remote machines
+
+Package: rsyncd
+Version: 3.1.1-2
+Depends: rsync
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 622
+Filename: bin/rsyncd_3.1.1-2_g2.ipk
+Size: 978
+MD5sum: 28d9ebe87bbdaf0013f6cab9c9739bf5
+SHA256sum: f8ab8f12c706bf1957427f23f7c809956fd7456612e80c02c6781b20d805e02a
+Description: rsyncd is a configuration file and initscript to utilize rsync as a daemon. It
+
+Package: rtl8192ee-utils
+Version: 1.0.0
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 2343
+Filename: bin/rtl8192ee-utils_1.0.0_g2.ipk
+Size: 2880
+MD5sum: 8a3246caf06c355b6a4f617629c4b932
+SHA256sum: cd5d3d28737fb129b30ad7ab9ba7d4ff6af2342072c8e9d7f58c4284d14fe927
+Description: Utilties needed for RTL8192x Wi-Fi
+
+Package: samba35
+Version: 3.5.6-13
+Depends: libopenldap, krb5, krb5-mit-client-libs, libpthread, libiconv, libiconv-full
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 53931400
+Filename: bin/samba35_3.5.6-13_g2.ipk
+Size: 53738020
+MD5sum: 41c411229e2c58d39c85e76af3c474d8
+SHA256sum: 4f924365fdcc6099cfa4eb6ee29f199df20a3e087fad6f085c6ab758ad0d7d35
+Description: samba35
+
+Package: scheduleTimer
+Version: 1.0-1
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 2309
+Filename: bin/scheduleTimer_1.0-1_g2.ipk
+Size: 2862
+MD5sum: c0f88c2aaa3a04b3cc1c5532f9373e98
+SHA256sum: 2ef6941557707ea0d5b13566091016314070ec81a738f7cebf24ec124690cb11
+Description: Back end for scheduleTimer
+
+Package: shadow-common
+Version: 4.1.4-2
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 4704
+Filename: bin/shadow-common_4.1.4-2_g2.ipk
+Size: 5208
+MD5sum: 936c80254c994c0fd1039cf5c70fe592
+SHA256sum: 9507c38ee7611b16a4e635a04807c311a7534046f4523dc1b7d7a5b5ae142552
+Description: Shared definitions for the shadow utilities
+
+Package: shadow-gpasswd
+Version: 4.1.4-2
+Depends: shadow-common
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 18985
+Filename: bin/shadow-gpasswd_4.1.4-2_g2.ipk
+Size: 19626
+MD5sum: aa086eda4afb6a84c7f00cba004f60b4
+SHA256sum: 52e5e82ba6d73548ae50bf58676aca2386108efe3f421aa82402fde139971684
+Description: Full version of standard gpasswd utility. Normally, you would not use this
+
+Package: shadow-groupadd
+Version: 4.1.4-2
+Depends: shadow-common
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 14210
+Filename: bin/shadow-groupadd_4.1.4-2_g2.ipk
+Size: 14824
+MD5sum: 5b96fef83c82c0ae31d330b74a1cba9f
+SHA256sum: eaac1303eb7cf84fb1b5c937f7acaf387b1e643908ee6bac0d34832a9e8b50f9
+Description: Full version of standard groupadd utility. Normally, you would not use this
+
+Package: shadow-groupdel
+Version: 4.1.4-2
+Depends: shadow-common
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 12598
+Filename: bin/shadow-groupdel_4.1.4-2_g2.ipk
+Size: 13222
+MD5sum: c5e347065e6e9169ff8b2398a6d4217c
+SHA256sum: 9671ff18f9394fe83c8c14060a58a10d96482c954dc9b06f0d306c71a993e9c9
+Description: Full version of standard groupdel utility. Normally, you would not use this
+
+Package: shadow-groupmod
+Version: 4.1.4-2
+Depends: shadow-common
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 15467
+Filename: bin/shadow-groupmod_4.1.4-2_g2.ipk
+Size: 16078
+MD5sum: 9a4a9628430f6ea0b02356a82206346c
+SHA256sum: 82f1f4c9dd3c13c5b834016ed5df377f858d81fc917ba39cf865aeb40bee6daa
+Description: Full version of standard groupmod utility. Normally, you would not use this
+
+Package: shadow-groups
+Version: 4.1.4-2
+Depends: shadow-common
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 3623
+Filename: bin/shadow-groups_4.1.4-2_g2.ipk
+Size: 4216
+MD5sum: 7f75d3584bdc77031cda9070dc6424e8
+SHA256sum: e6d122129f2083320ce1402c0f0cfacf506f170a0d4f8f54acc8f338b0c32bb7
+Description: Full version of standard groups utility. Normally, you would not use this
+
+Package: shadow-passwd
+Version: 4.1.4-2
+Depends: shadow-common
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 17117
+Filename: bin/shadow-passwd_4.1.4-2_g2.ipk
+Size: 17634
+MD5sum: 719554f5ff3e73c855fd80edaeed55a8
+SHA256sum: fa80c436b0e23336d1230eaff66c5d9c62ecdcf1ae4d06ad955a62d993ca13c1
+Description: Full version of standard passwd utility. Normally, you would not use this
+
+Package: shadow-su
+Version: 4.1.4-2
+Depends: shadow-common
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 19000
+Filename: bin/shadow-su_4.1.4-2_g2.ipk
+Size: 19560
+MD5sum: 6234fae8847a0dee23bd3d3417406e60
+SHA256sum: c5c101c61658c3474b36bdad9806d91e01174022f0887400c2b411d4b7656a92
+Description: Full version of standard su utility. Normally, you would not use this
+
+Package: shadow-useradd
+Version: 4.1.4-2
+Depends: shadow-common
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 27441
+Filename: bin/shadow-useradd_4.1.4-2_g2.ipk
+Size: 28056
+MD5sum: 5a70f3510adf4abad554ff497abcb542
+SHA256sum: ab90fd52f1a9e74b670c44f0042778cc331b6d3ecd05cc5269437e167e0e4a18
+Description: Full version of standard useradd utility. Normally, you would not use this
+
+Package: shadow-userdel
+Version: 4.1.4-2
+Depends: shadow-common
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 17063
+Filename: bin/shadow-userdel_4.1.4-2_g2.ipk
+Size: 17700
+MD5sum: f1793bb0844fc45d1db0fc28edd783c9
+SHA256sum: afe575051d6c67d9085cad474ac1bd5157f150282c34e98bffc1392a344916d8
+Description: Full version of standard userdel utility. Normally, you would not use this
+
+Package: shadow-usermod
+Version: 4.1.4-2
+Depends: shadow-common
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 26507
+Filename: bin/shadow-usermod_4.1.4-2_g2.ipk
+Size: 27112
+MD5sum: c2b67b827f8a8fcfd38af2e1fa7eb874
+SHA256sum: e0677052c59565b81a93a51f63fff0ff33d2e5bf3e46cb7f0645c7c5691b82b4
+Description: Full version of standard usermod utility. Normally, you would not use this
+
+Package: simplejson
+Version: 3.6.5-1
+Depends: python
+Section: lang
+Priority: optional
+Maintainer: Gergely Kiss <mail.gery@gmail.com>
+Architecture: g2
+Installed-Size: 50688
+Filename: bin/simplejson_3.6.5-1_g2.ipk
+Size: 50120
+MD5sum: 9aaab2edf291393fb67f652034fa0cbc
+SHA256sum: 05c6e8350b262f4d2ba998dcafaff3bda1f9a039f7cca091df3d076c383fdd05
+Description: Simple, fast, extensible JSON encoder/decoder for Python
+
+Package: smartmontools
+Version: 5.40-1
+Depends: uclibcxx
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 237969
+Filename: bin/smartmontools_5.40-1_g2.ipk
+Size: 238128
+MD5sum: ffc6fbc0db979a1a8be0d0f9f63b4728
+SHA256sum: 3267b090d31a3f1d52c9f9f1df26ff5a8a50edc5d3660be27e180b62896bba75
+Description: smartmontools contains utility programs (smartctl, smartd) to
+
+Package: snmp-utils
+Version: 5.4.4-3
+Depends: libnetsnmp
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 26171
+Filename: bin/snmp-utils_5.4.4-3_g2.ipk
+Size: 27398
+MD5sum: 13d145f49a4da824ab04ca55d6c76520
+SHA256sum: b8e422da564495039b79c2ba7a2e2514c88d648cd49e165d5345946ff87168a6
+Description: Simple Network Management Protocol (SNMP) is a widely used protocol for
+
+Package: snmpd
+Version: 5.4.4-3
+Depends: libnetsnmp
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 9416
+Filename: bin/snmpd_5.4.4-3_g2.ipk
+Size: 10118
+MD5sum: 71e0e2e7df5f6257a068eb29e47754b3
+SHA256sum: c7e5dba8f51ae19481281fa980272bdd83562a736b90b706c5668d16af071dbb
+Description: Simple Network Management Protocol (SNMP) is a widely used protocol for
+
+Package: squashfs-tools-unsquashfs
+Version: 4.2-5
+Depends: libpthread, zlib, liblzo, liblzma
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 27261
+Filename: bin/squashfs-tools-unsquashfs_4.2-5_g2.ipk
+Size: 27836
+MD5sum: af2dde6682269148aa26645a0b4de334
+SHA256sum: 9ddc37a973947c3adbc2e6ec24c0856559fd04c329731fcab5c3534ccb0d6fa5
+Description: squashfs-tools unsquashfs
+
+Package: sshpass
+Version: 1.05-1
+Depends: 
+Section: base
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 3868
+Filename: bin/sshpass_1.05-1_g2.ipk
+Size: 4460
+MD5sum: 936fbbcd1d548821de46effcbcd52908
+SHA256sum: 801a860b6fde72e7ccb3a569ed86f1efe48bcd4ef31d580a32e5796c81b8c028
+Description: Sshpass is a tool for non-interactivly performing password
+
+Package: strace
+Version: 4.5.20-1
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 81169
+Filename: bin/strace_4.5.20-1_g2.ipk
+Size: 81264
+MD5sum: f68d814ee1d70252195ce93035c8c387
+SHA256sum: 83000afe7053e3592e8acae76570bea8f8db8dfa5ce1c264e6f3f9bf98fece6a
+Description: A useful diagnostic, instructional, and debugging tool. Allows you to track what
+
+Package: stunnel
+Version: 5.20-1
+Depends: libopenssl
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 63765
+Filename: bin/stunnel_5.20-1_g2.ipk
+Size: 64170
+MD5sum: 5b07a695631469c1c11e493269047e79
+SHA256sum: 603269f5fea60e456984fd475b952ccf95d5497c926eb0802ef20ce37e841762
+Description: Stunnel is a program that allows you to encrypt arbitrary TCP
+
+Package: switch_config
+Version: 1.00-1
+Depends: kmod-rtl83xx
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 61330
+Filename: bin/switch_config_1.00-1_g2.ipk
+Size: 59954
+MD5sum: d98bc6d3e1314754ffd30efccfd41691
+SHA256sum: 7e044d606160aafde4506b167f0f25e689e06c8c58d5053b6ca29abddeffc230
+Description: switch_config - Cortina Systems switch configure utilities
+
+Package: sysfsutils
+Version: 2.1.0-2
+Depends: libsysfs
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 7298
+Filename: bin/sysfsutils_2.1.0-2_g2.ipk
+Size: 7892
+MD5sum: 411648b98381219c8c00a3d3a863c7fb
+SHA256sum: b771fa2d18cb06720af34452787f92c4a5b27b2df996a3bd7239d9dac4397728
+Description: A utility built upon libsysfs that lists devices by bus, class, and topology.
+
+Package: sysstat
+Version: 9.0.6-1
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 159115
+Filename: bin/sysstat_9.0.6-1_g2.ipk
+Size: 158886
+MD5sum: 5be9f1599195e0a035e4189fb446be9b
+SHA256sum: da888483997d9e9d76512b7e8826b173ebb0f857d2343e47e06bb6e001992502
+Description: The sysstat utilities are a collection of performance monitoring tools for
+
+Package: tc
+Version: 2.6.35-3
+Depends: kmod-sched
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 96069
+Filename: bin/tc_2.6.35-3_g2.ipk
+Size: 96572
+MD5sum: 9b7058919e9973611e80731064463beb
+SHA256sum: 82acc773ce10cd93995098eb87633fedae36f96b2baea1f60b88b828e2199637
+Description: Traffic control utility
+
+Package: tcl
+Version: 8.5.8-1
+Depends: 
+Section: lang
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 459476
+Filename: bin/tcl_8.5.8-1_g2.ipk
+Size: 461102
+MD5sum: f5ceea88f62dd1ab7ea785dfeb52988d
+SHA256sum: 51fdc98bbe60a45462487b571f221a131b1f57c1e09417bf3e97529b93f16120
+Description: Tcl (Tool Command Language) is a very powerful but easy to learn dynamic
+
+Package: tclreadline
+Version: 2.1.0-1
+Depends: tcl, libreadline, libncurses
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 529197
+Filename: bin/tclreadline_2.1.0-1_g2.ipk
+Size: 525178
+MD5sum: c4bd23798f261914b7038957d6980f9c
+SHA256sum: f22119e3dc7791803175f74f6c316ed9d5d80b28dc526c63590e392248793d10
+Description: The Tclreadline library used by TCL
+
+Package: transmission-daemon
+Version: 2.20-1
+Depends: libcurl, libopenssl, libpthread, libevent2
+Section: net
+Priority: optional
+Maintainer: Cezary Jackiewicz <cezary@eko.one.pl>
+Architecture: g2
+Installed-Size: 159613
+Filename: bin/transmission-daemon_2.20-1_g2.ipk
+Size: 160326
+MD5sum: 51c26353080b6079bd6282600ff37e9c
+SHA256sum: 766cab062c2c246fd6a0e9d8364ed151bb18730dd86cfd5d5e62e88b5862a39b
+Description: Transmission is a simple BitTorrent client.
+
+Package: transmission-web
+Version: 2.20-1
+Depends: transmission-daemon
+Section: net
+Priority: optional
+Maintainer: Cezary Jackiewicz <cezary@eko.one.pl>
+Architecture: g2
+Installed-Size: 161323
+Filename: bin/transmission-web_2.20-1_g2.ipk
+Size: 160544
+MD5sum: 64ea001db772cf5b5f37c93d154dd34f
+SHA256sum: 6c43060ad6056d2729f8caea7bc6a34855cdb88b07dc2e45e7ecb89c7d5f15fa
+Description: Webinterface resources for transmission.
+
+Package: uboot-envtools
+Version: 20081215-2
+Depends: zlib
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 7157
+Filename: bin/uboot-envtools_20081215-2_g2.ipk
+Size: 7728
+MD5sum: d3da8aaa982526297870f9b263ce419f
+SHA256sum: b7364a61b30349fc50498b45c6651c414448c41f1975cbb5022b5690e4b2f7ae
+Description: This package includes tools to read and modify U-Boot bootloader environment.
+
+Package: uci-precommit
+Version: 1.0.0-1
+Depends: libuci, libuci-lua, lua
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 3671
+Filename: bin/uci-precommit_1.0.0-1_g2.ipk
+Size: 4218
+MD5sum: f80dce61e55fd10914806e9ea4d06d8f
+SHA256sum: fb6a9419acb7c9f881d16e0a2aaa1e4d68155cf038a95d395366f72a5ed618e7
+Description: UCI precommiter extension and support
+
+Package: uci
+Version: 2011-01-19.1-1
+Depends: libuci
+Section: base
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 6544
+Filename: bin/uci_2011-01-19.1-1_g2.ipk
+Size: 7128
+MD5sum: e65600d0802f862a5bf2a881d59eb2db
+SHA256sum: 44297419fefcaac470416570d8b9cc50b47b3b2ef41d7989b930d584fcafc404
+Description: Utility for the Unified Configuration Interface (UCI)
+
+Package: ucitrigger
+Version: 2011-01-19.1-1
+Depends: libuci-lua, lua
+Section: base
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 5889
+Filename: bin/ucitrigger_2011-01-19.1-1_g2.ipk
+Size: 6422
+MD5sum: f0ac42f3471d0cabb5adc496bf741b1f
+SHA256sum: 836cde2aa96259fd563dd4f90bdcac03614a7b3d79ff20c29247d4e3ab00d036
+Description: Automatic triggers for applying system config changes
+
+Package: uclibcxx
+Version: 0.2.2-3
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 54678
+Filename: bin/uclibcxx_0.2.2-3_g2.ipk
+Size: 55336
+MD5sum: 900a499a9a1fc54229cc90399d3008e3
+SHA256sum: fdf880e467c23229af96477f1a124ffe88a438cfb0abe0145de7c763e7648e12
+Description: C++ library for embedded systems
+
+Package: udev
+Version: 142-1
+Depends: 
+Section: base
+Priority: optional
+Maintainer: Geoff Levand <geoffrey.levand@am.sony.com>
+Architecture: g2
+Installed-Size: 164131
+Filename: bin/udev_142-1_g2.ipk
+Size: 162674
+MD5sum: 73cd8684584263f5c19ba8be6f57d21e
+SHA256sum: 42ba2ad54e6950a1b8ed6995667e8b2ec5c1972ee1bba2472a61545af11e3fe4
+Description: udev allows Linux users to have a dynamic /dev directory and it
+
+Package: udevtrigger
+Version: 106-1
+Depends: 
+Section: base
+Priority: optional
+Maintainer: Geoff Levand <geoffrey.levand@am.sony.com>
+Architecture: g2
+Installed-Size: 8520
+Filename: bin/udevtrigger_106-1_g2.ipk
+Size: 9034
+MD5sum: 511367b782048b4c04bdbd308140aa19
+SHA256sum: 1fea37d49f12e6a4ec8ae9d0e7a40e05e0da4abe1b60a7c9c8aa078a38ff2e36
+Description: Small utility to request kernel devices events for coldplug
+
+Package: uhttpd
+Version: 22
+Depends: 
+Section: net
+Priority: optional
+Maintainer: Jo-Philipp Wich <xm@subsignal.org>
+Architecture: g2
+Installed-Size: 20709
+Filename: bin/uhttpd_22_g2.ipk
+Size: 21164
+MD5sum: a357019723819d5e4838ce97b13f9758
+SHA256sum: da334b6e52702a310e5cf2ee5853f40f7e853226734f509c9fe87a86bf2c8c6f
+Description: uHTTPd is a tiny single threaded HTTP server with TLS, CGI and Lua
+
+Package: vendor-extra-config
+Version: 2026.12.09-1
+Depends: base-files
+Section: base
+Priority: optional
+Maintainer: nsmr0604
+Architecture: g2
+Installed-Size: 
+Filename: bin/vendor-extra-config_2026.12.09-1_g2.ipk
+Size: 7936
+MD5sum: 0c4870f7a6ba8183a2fa546cc0d68b0a
+SHA256sum: 1530cc5540a95a2298e031fbb1cd20d52fbd7cdb2c52ce8a11f5b004ab3b80c2
+Description: Vendor factory /etc defaults not owned by any opkg package (extracted from /rom).
+
+Package: vsftpd-tls
+Version: 3.0.2-8
+Depends: libopenssl, libcrypto
+Section: net
+Priority: optional
+Maintainer: Cezary Jackiewicz <cezary@eko.one.pl>
+Architecture: g2
+Installed-Size: 46462
+Filename: bin/vsftpd-tls_3.0.2-8_g2.ipk
+Size: 45230
+MD5sum: 47f508b0aceafd271e4c7dae04ab28a2
+SHA256sum: fed6ee43782f54941606f2c215287e02f0d67782da499ee9f70bebd4f4fe0c8a
+Description: A fast and secure FTP server (TLS)
+
+Package: webdav
+Version: 0.1-1
+Depends: luci-server-lighttpd
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 1773
+Filename: bin/webdav_0.1-1_g2.ipk
+Size: 2834
+MD5sum: 1eed7047d6df6f9ea194f390c45aaf64
+SHA256sum: 831e7c034cdeab24a90e0ef7503a51f2e872dfe274e26570ae4e84c1389b0f1b
+Description: Adds WebDav access capabilities to the web server.  You
+
+Package: wfo-ipc-test
+Version: 1.0-1
+Depends: 
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 4654
+Filename: bin/wfo-ipc-test_1.0-1_g2.ipk
+Size: 5198
+MD5sum: d6b38c4d7c03d353897fd639c3f5b642
+SHA256sum: 73d70ff5e88f99aff1bbb13205bc9dbb77dc15057f8198be86f9def258bcee00
+Description: Tool for test Wi-Fi Offload IPC
+
+Package: wide-dhcpv6-client
+Version: 20080615-5
+Depends: kmod-ipv6
+Section: ipv6
+Priority: optional
+Maintainer: Andrew Byrne <openwrt@andy.id.au>
+Architecture: g2
+Installed-Size: 59533
+Filename: bin/wide-dhcpv6-client_20080615-5_g2.ipk
+Size: 59936
+MD5sum: 1bd6c8f7d41931db5baae16ba37d2f54
+SHA256sum: f2fa410697c84b05ec7d08b82ee5ac996a26b0d9b12ae82f679614eb9a7b0d58
+Description: WIDE-DHCPv6 is an open-source implementation of Dynamic Host Configuration Protocol
+
+Package: wide-dhcpv6-control
+Version: 20080615-5
+Depends: kmod-ipv6
+Section: ipv6
+Priority: optional
+Maintainer: Andrew Byrne <openwrt@andy.id.au>
+Architecture: g2
+Installed-Size: 7419
+Filename: bin/wide-dhcpv6-control_20080615-5_g2.ipk
+Size: 8134
+MD5sum: 711eb14631cf667b97480f5879a5fae2
+SHA256sum: 45cd31e8d42985f767ccc65c36978e29e8b69acfef696e55300f99fee478b4b9
+Description: WIDE-DHCPv6 is an open-source implementation of Dynamic Host Configuration Protocol
+
+Package: wide-dhcpv6-relay
+Version: 20080615-5
+Depends: kmod-ipv6
+Section: ipv6
+Priority: optional
+Maintainer: Andrew Byrne <openwrt@andy.id.au>
+Architecture: g2
+Installed-Size: 21863
+Filename: bin/wide-dhcpv6-relay_20080615-5_g2.ipk
+Size: 22404
+MD5sum: 2bb0fa9b083aa661efd8869cf7523727
+SHA256sum: 5b61b3c9d63811a767cc426f9bbf78fea46a68f9209ecb640a34b475a1c8bb14
+Description: WIDE-DHCPv6 is an open-source implementation of Dynamic Host Configuration Protocol
+
+Package: wide-dhcpv6-server
+Version: 20080615-5
+Depends: kmod-ipv6
+Section: ipv6
+Priority: optional
+Maintainer: Andrew Byrne <openwrt@andy.id.au>
+Architecture: g2
+Installed-Size: 55227
+Filename: bin/wide-dhcpv6-server_20080615-5_g2.ipk
+Size: 56160
+MD5sum: 9abd10c2e55b6936348ebf68069464c9
+SHA256sum: 7fbb053cb989b9b3b0d9a2a2bf5824c3fb327093bf5fd133418e62a9a649f53c
+Description: WIDE-DHCPv6 is an open-source implementation of Dynamic Host Configuration Protocol
+
+Package: wireless-tools
+Version: 29-4
+Depends: 
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 26076
+Filename: bin/wireless-tools_29-4_g2.ipk
+Size: 26520
+MD5sum: bd2a0faecb2aff40385474be0c15322e
+SHA256sum: 46842fc7acc921e6c07726b331634c7d19e2f6a7dbb9b7dc99c5950f662342c7
+Description: This package contains a collection of tools for configuring wireless
+
+Package: x264
+Version: master-0
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 324855
+Filename: bin/x264_master-0_g2.ipk
+Size: 326126
+MD5sum: 2a545b33c1ca5a0a475073c094e29498
+SHA256sum: 26f504e6c92f1a75c867e37dc58e23f64b6334f557b57b8f7b5a870eba1ffc48
+Description: H.264 Codec Library
+
+Package: xfs-fsck
+Version: 3.1.7-1
+Depends: libuuid, libpthread, librt
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 418353
+Filename: bin/xfs-fsck_3.1.7-1_g2.ipk
+Size: 419502
+MD5sum: 1eac9eba98570c2c188f87893b3a6723
+SHA256sum: 046138cfb33f375a4c0d9a0f949cf0d898c4e4441525ebfced150bd023895c7e
+Description: Utilities for checking and repairing XFS filesystems
+
+Package: xfs-growfs
+Version: 3.1.7-1
+Depends: libuuid, libpthread, librt
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 114307
+Filename: bin/xfs-growfs_3.1.7-1_g2.ipk
+Size: 115190
+MD5sum: 0d408da2034aad97c349d1889a6f1d76
+SHA256sum: 94ca9b32fa70607141b4265a7e02956d767a4f6ca8185d1583fc43bdfc5729ff
+Description: Utility for increasing the size of XFS filesystems
+
+Package: xfs-mkfs
+Version: 3.1.7-1
+Depends: libuuid, libpthread, librt
+Section: utils
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 135365
+Filename: bin/xfs-mkfs_3.1.7-1_g2.ipk
+Size: 136132
+MD5sum: f9e4da72a3354b44064372c48fdbeb10
+SHA256sum: f2aa2a3949ef197c7409422822c87dfe599686cfcdd9a8f212d0a8458ef5bb58
+Description: Utility for creating XFS filesystems
+
+Package: xl2tpd
+Version: 1.3.2-pre-1
+Depends: ppp
+Section: net
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 49564
+Filename: bin/xl2tpd_1.3.2-pre-1_g2.ipk
+Size: 49910
+MD5sum: ea8b9c94973daddc0398fa5df8ea83ff
+SHA256sum: 8ab247ce22f3662d62cb628cbcda1b819d05ab4fc75722ba848391742965cd06
+Description: This package contains a L2TP (Layer Two Tunneling Protocol) daemon
+
+Package: yajl
+Version: 2.1.0-2
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 25606
+Filename: bin/yajl_2.1.0-2_g2.ipk
+Size: 27442
+MD5sum: 2ca193f3732cbd5e4198d06bacd70616
+SHA256sum: 752df7e814880fcd57b3ebd1094a2b366715ecac464a278239c310c8c3c61348
+Description: Yet Another JSON Library. YAJL is a small event-driven (SAX-style)
+
+Package: zlib
+Version: 1.2.5-1
+Depends: 
+Section: libs
+Priority: optional
+Maintainer: OpenWrt Developers Team <openwrt-devel@openwrt.org>
+Architecture: g2
+Installed-Size: 41237
+Filename: bin/zlib_1.2.5-1_g2.ipk
+Size: 40624
+MD5sum: 13c0e2cd91a028a8d0672e8794006c91
+SHA256sum: d0cca7a5a8403ca2acedab8a374aad43c8c877377c12eb52e76bf557f4593885
+Description: Library implementing the deflate compression method
