@@ -1,3 +1,17 @@
+Package: e2fsprogs-modern
+Version: 1.47.4-1
+Depends: musl-runtime
+Section: utils
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 5320
+Filename: bin/e2fsprogs-modern_1.47.4-1_arm_cortex-a9_neon.ipk
+Size: 2875010
+MD5sum: d4ac2e44c51843ce32669a82abf576c5
+SHA256sum: 028e86d45824c441d714a70a836d14f3c862696f07e57d12cdb3200fbd825eb7
+Description: e2fsprogs 1.47.4 (e2fsck/mke2fs/tune2fs/resize2fs, musl static) in /opt. OpenWrt-style build.
+
 Package: hello-nas
 Version: 1.0-1
 Depends: 
@@ -124,6 +138,20 @@ MD5sum: cceb3e0341c6cbf3a54c16ad11abcbee
 SHA256sum: 5752452fa872a78c6c89622182062c1d11b6defb12a261cf5ed5fd840012ab0d
 Description: Modern responsive theme for LuCI 0.11 on Elecom NSB-3NR (cards, mobile drawer, dark mode).
 
+Package: mdadm-modern
+Version: 4.3-1
+Depends: musl-runtime
+Section: utils
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 684
+Filename: bin/mdadm-modern_4.3-1_arm_cortex-a9_neon.ipk
+Size: 360008
+MD5sum: a083bbc1c8bf8dc0fa54ce442ff41c4e
+SHA256sum: f14a88f2b39962352505e0b65dccb38cb6fd62a31bfa78e024ff24fb251f96c1
+Description: mdadm 4.3 (musl static) in /opt/sbin. OpenWrt package/utils/mdadm equivalent.
+
 Package: musl-libsqlite3
 Version: 3.50.4-1
 Depends: musl-runtime
@@ -222,6 +250,20 @@ MD5sum: 374b04d7832a4e66670c5e31e980aee0
 SHA256sum: ed56d05ad9fa05ba8fc87778168855a359d99e7a6ab24d42a3b86f45c5460af1
 Description: nginx 1.28.0 static musl build with http_ssl and http_v2, OpenSSL 3.5.10, PCRE2 10.45 JIT, zlib 1.3.1; OpenWrt-style modules
 
+Package: openssh-client-modern
+Version: 10.2p1-1
+Depends: musl-runtime
+Section: net
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 4452
+Filename: bin/openssh-client-modern_10.2p1-1_arm_cortex-a9_neon.ipk
+Size: 2189396
+MD5sum: 5ce63d4b377f3e401433419de1ce8f27
+SHA256sum: 41c5ff6e3bdf1efc582fd9aa178acbdf3797271ec9088cbd4d3e4c78ebeeabfd
+Description: OpenSSH 10.2p1 client (ssh/scp/sftp, musl static) in /opt/openssh/bin, with /opt/bin symlinks. Reuses openssh-modern build.
+
 Package: openssh-modern
 Version: 10.2p1-3
 Depends: 
@@ -278,6 +320,48 @@ MD5sum: 2ac51e4af9399780a49e1b940653d441
 SHA256sum: d2a486ee961e60049314ba08bd1f6505bf4df17eb099290db2c57f19ccbebf3f
 Description: QuickJS-ng 0.18.0 (dynamic musl ARM, /opt/bin). std/os/bjson enabled by default.
 
+Package: rsync-modern
+Version: 3.5.2-1
+Depends: musl-runtime
+Section: net
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 680
+Filename: bin/rsync-modern_3.5.2-1_arm_cortex-a9_neon.ipk
+Size: 358816
+MD5sum: 363333ac658fbbceebd68168f41798ce
+SHA256sum: a009f76a442ebdcfead6728af0a155851e9da15692a62c9f8b843b307fa80173
+Description: rsync 3.5.2 (musl static) in /opt/bin + rsyncd init. Fixes CVE-2024-12084/12085.
+
+Package: smartmontools-modern
+Version: 7.5-2
+Depends: musl-runtime
+Section: utils
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 3108
+Filename: bin/smartmontools-modern_7.5-2_arm_cortex-a9_neon.ipk
+Size: 1250706
+MD5sum: 94a8d2d9881ffef5976ddb1059a368a5
+SHA256sum: 993df88a4ff3539e3a0ea38097e73b3d3cb4f774b7e5f81740931df1d151f5f2
+Description: smartmontools 7.5 (smartctl/smartd, musl static) in /opt/sbin. OpenWrt-style build for the 4TB XFS disk.
+
+Package: stunnel-modern
+Version: 5.75-1
+Depends: musl-runtime, musl-openssl
+Section: net
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 212
+Filename: bin/stunnel-modern_5.75-1_arm_cortex-a9_neon.ipk
+Size: 92982
+MD5sum: 1e05c397f3aa2bffb9fb1d00b423fe22
+SHA256sum: e5ab1c46752ff315547d2f464cb49fa92693ef21120edf9551ced3065448a4ed
+Description: stunnel 5.75 (musl + OpenSSL 3.5.10) in /opt/bin. TLS terminator; OpenWrt net/stunnel equivalent.
+
 Package: tailscale
 Version: 1.106.4-8
 Depends: 
@@ -291,3 +375,17 @@ Size: 18971574
 MD5sum: b0d596bb217b397af944e4bb5b3fdf87
 SHA256sum: d0d18e216ac9f9cbcef62fb7bce0bdf5c9e109908436e9f55b7ce9d657a68a36
 Description: Tailscale 1.106.4 (official static arm build; /opt/bin, state /etc/tailscale; auto-up init)
+
+Package: xfsprogs-modern
+Version: 7.2.1-1
+Depends: musl-runtime
+Section: utils
+Priority: optional
+Maintainer: nsmr0604
+Architecture: arm_cortex-a9_neon
+Installed-Size: 3736
+Filename: bin/xfsprogs-modern_7.2.1-1_arm_cortex-a9_neon.ipk
+Size: 1916102
+MD5sum: 72277d51dd4e2b1ed39fd9146316e764
+SHA256sum: 989a39480c52bfea9cc341b718f4f2c1d2fd76b771c708b737170361799c9d95
+Description: xfsprogs 7.2.1 (musl static) in /opt/sbin: xfs_repair/mkfs.xfs/xfs_db/xfs_growfs. OpenWrt utils/xfsprogs equivalent.

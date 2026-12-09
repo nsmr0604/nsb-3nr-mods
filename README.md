@@ -19,6 +19,7 @@ Elecom **NSB-3NR** (Cortina CS752x / ARMv7 Cortex-A9 / OpenWrt 系 / uClibc 0.9.
 | `nasmiru/` | **NASみるエージェントを無効化する同名パッケージ**（`nasmiruagentD` 1.0-2、自前スタブ） |
 | `musl/` | **musl 静的スタック**（OpenSSH 10.2p1 / busybox 1.36.1 / bash 5.2 / curl 8.11.1）のビルドと ipk 化 |
 | `opt-bind/` | **`/opt` を HDD へ bind して overlay を節約**する設定（`opt-bind.sh` / `tailscale.init` / `install.sh`） |
+| `smartmontools/` `rsync/` `mdadm/` `e2fsprogs/` `xfsprogs/` `stunnel/` `openssh-client/` `util-linux/` `liburcu/` | **Batch 1 の現代化ビルド**（OpenWrt レシピ + musl 静的）。詳細は `docs/b1-modernization.md` |
 | `idle3/` | idle3-tools (idle3ctl) の静的ビルドと ipk 化（読み取り専用の利用を推奨） |
 | `ssl/` | OpenSSL 1.0.2u + Debian LTS バックポートのビルド、監査スクリプト、stunnel/lighttpd 設定、ipk |
 | `nginx/` | nginx / lighttpd の実機設定と proxy 設定例 |
@@ -43,6 +44,13 @@ Elecom **NSB-3NR** (Cortina CS752x / ARMv7 Cortex-A9 / OpenWrt 系 / uClibc 0.9.
 | `openssh-modern` | 10.2p1-3 | OpenSSH 10.2p1（musl 静的、OpenWrt 相当の configure）。**2222 で起動** |
 | `musl-tools` | 1.0-5 | busybox 1.36.1 / bash 5.2 / curl 8.11.1（libssl 3.5.10）を `/opt/bin` に |
 | `libatomic` | 1.0-1 | GCC libatomic ランタイム（`/opt/lib`）。quickjs-ng / python3 が使用 |
+| `smartmontools-modern` | 7.5-2 | SMART 監視（`/opt/sbin/smartctl` `smartd`）。ベンダー版は `/usr/sbin` に残す |
+| `rsync-modern` | 3.5.2-1 | rsync/rsyncd 3.5.2（CVE-2024-12084/12085 修正）。`/opt/bin` |
+| `mdadm-modern` | 4.3-1 | mdadm 4.3（RAID 監視）。`/opt/sbin`、ベンダーは `/sbin` に残す |
+| `e2fsprogs-modern` | 1.47.4-1 | e2fsck/mke2fs/tune2fs/resize2fs。`/opt/sbin` |
+| `xfsprogs-modern` | 7.2.1-1 | xfs_repair/mkfs.xfs/xfs_db/xfs_growfs。`/opt/sbin` |
+| `openssh-client-modern` | 10.2p1-1 | ssh/scp/sftp 10.2p1（musl 静的）。`/opt/bin` に symlink |
+| `stunnel-modern` | 5.75-1 | stunnel 5.75（OpenSSL 3.5.10）。`/opt/bin` |
 | `musl-runtime` | 1.2.5-1 | musl のローダ + libc（`/lib`、uClibc とは別 soname） |
 | `idle3-tools` | 0.9.1-1 | `idle3ctl`（読み取り推奨） |
 | `openssl-uclibc-bp` | 1.0.2u-2 | システム libssl の soname 互換バックポート |

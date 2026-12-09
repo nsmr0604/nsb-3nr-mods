@@ -35,11 +35,23 @@ wait_disk() {
   return 1
 }
 
+start_if_enabled() {
+  # $1 = init name, $2 = process name
+  ls /etc/rc.d/S*"$1" >/dev/null 2>&1 || return 0
+  pidof "$2" >/dev/null 2>&1 || /etc/init.d/"$1" start >/dev/null 2>&1
+}
+
 restart_services() {
   pidof tailscaled >/dev/null 2>&1 || /etc/init.d/tailscale start >/dev/null 2>&1
   if ! ps w 2>/dev/null | grep -q '[o]pt/openssh/sbin/sshd'; then
     /etc/init.d/sshd restart >/dev/null 2>&1
   fi
+  start_if_enabled smartd smartd
+  start_if_enabled rsyncd rsync
+  start_if_enabled stunnel stunnel
+  # RAID 監視 (rc.local の行は bind 前に走って失敗するため)
+  mkdir -p /var/run/mdadm
+  pidof mdadm >/dev/null 2>&1 || /opt/sbin/mdadm --monitor --scan --daemonize >/dev/null 2>&1
 }
 
 if [ "$ACTION" = status ]; then

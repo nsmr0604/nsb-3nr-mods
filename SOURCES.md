@@ -30,6 +30,13 @@
 | `liblzma` 5.6.4-1 | XZ Utils 5.6.4 (tukaani.org) | 0BSD / LGPL-2.1 | なし | 同上 |
 | `libbz2` 1.0.8-1 | bzip2 1.0.8 (sourceware.org) | BSD-like | なし | 同上 |
 | `quickjs-ng` 0.18.0-6 | quickjs-ng 0.18.0 (github.com/quickjs-ng/quickjs) | MIT | `qjs.c` の `load_std` 既定を 1 に変更（std/os/bjson を既定で有効） | `quickjs-ng/build.sh` |
+| `smartmontools-modern` 7.5-2 | smartmontools 7.5 (`utils/smartmontools`) | GPL-2.0-or-later | なし（musl 静的） | `smartmontools/build.sh` |
+| `rsync-modern` 3.5.2-1 | rsync 3.5.2 (`net/rsync`) | GPL-3.0-or-later | なし（bundled popt/zlib） | `rsync/build.sh` |
+| `mdadm-modern` 4.3-1 | mdadm 4.3 (`package/utils/mdadm`) | GPL-2.0 | `udev.c` の include ガード + `/run` を `/var/run` に変更 | `mdadm/build.sh` |
+| `e2fsprogs-modern` 1.47.4-1 | e2fsprogs 1.47.4 (`package/utils/e2fsprogs`) | GPL-2.0 | なし（bundled uuid/blkid） | `e2fsprogs/build.sh` |
+| `xfsprogs-modern` 7.2.1-1 | xfsprogs 7.2.1 (`utils/xfsprogs`) | GPL-2.0-only | OpenWrt の 4 パッチ適用 | `xfsprogs/build.sh` |
+| `openssh-client-modern` 10.2p1-1 | OpenSSH 10.2p1 (`net/openssh`) | ISC/BSD | なし（openssh-modern の成果物を再利用） | `openssh-client/pack.sh` |
+| `stunnel-modern` 5.75-1 | stunnel 5.75 (`net/stunnel`) | GPL-2.0-or-later | なし（musl + OpenSSL 3.5.10） | `stunnel/build.sh` |
 
 ## 上流 tarball とハッシュ (SHA-256)
 
